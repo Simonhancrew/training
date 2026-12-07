@@ -1,0 +1,325 @@
+{
+  "res": {
+    "schema": "train_open_api_v2",
+    "schema_version": "train_open_api_v2",
+    "version": 2,
+    "mode": "full",
+    "includeFullData": true,
+    "include_full_data": true,
+    "datestr": "2026-04-14",
+    "movementCatalogUrl": "/api_movement_catalog_for_llm_v2",
+    "movement_catalog_url": "/api_movement_catalog_for_llm_v2",
+    "limits": {
+      "maxTrainsPerDay": 4,
+      "maxMovesPerTrain": 40,
+      "maxSetsPerMove": 60,
+      "maxWriteMovesPerTrain": 15,
+      "maxWriteSetsPerMove": 20,
+      "maxPayloadBytes": 131072,
+      "maxResponseBytes": 196608,
+      "readRateLimitSeconds": 30,
+      "readRateLimitSecondsLight": 15,
+      "readRateLimitSecondsFull": 30,
+      "writeRateLimitSeconds": 45
+    },
+    "truncated": false,
+    "trains": [
+      {
+        "localid": 1776139004663,
+        "datestr": "2026-04-14",
+        "title": "",
+        "note": "calorie:3",
+        "start": 1776139004789,
+        "end": 1776139085403,
+        "started_at": 1776139004789,
+        "ended_at": 1776139085403,
+        "movements": [
+          {
+            "index": 1,
+            "name": "杠铃卧推",
+            "type": "",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": false,
+                "weight": "60",
+                "unit": "kg",
+                "reps": "8",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              },
+              {
+                "index": 2,
+                "done": false,
+                "weight": "80",
+                "unit": "kg",
+                "reps": "5",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              },
+              {
+                "index": 3,
+                "done": false,
+                "weight": "80",
+                "unit": "kg",
+                "reps": "5",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              },
+              {
+                "index": 4,
+                "done": false,
+                "weight": "90",
+                "unit": "kg",
+                "reps": "1",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              },
+              {
+                "index": 5,
+                "done": false,
+                "weight": "80",
+                "unit": "kg",
+                "reps": "5",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": "",
+            "restTime": 120,
+            "warn_restTime": 60
+          },
+          {
+            "index": 2,
+            "name": "双杠臂屈伸",
+            "type": "胸",
+            "exetype": "plus_weight",
+            "sets": [
+              {
+                "index": 1,
+                "done": false,
+                "weight": "",
+                "unit": "kg",
+                "reps": "",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": ""
+          },
+          {
+            "index": 3,
+            "name": "绳索十字夹胸",
+            "type": "胸",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": false,
+                "weight": "",
+                "unit": "kg",
+                "reps": "",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": ""
+          },
+          {
+            "index": 4,
+            "name": "绳索臂屈伸",
+            "type": "",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": false,
+                "weight": "22.5",
+                "unit": "kg",
+                "reps": "10",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              },
+              {
+                "index": 2,
+                "done": false,
+                "weight": "27.5",
+                "unit": "kg",
+                "reps": "10",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": "",
+            "restTime": 60
+          }
+        ],
+        "truncated": false
+      },
+      {
+        "localid": 1776331539803,
+        "datestr": "2026-04-14",
+        "title": "做力量训练",
+        "note": "",
+        "start": 1776144677000,
+        "end": 1776146482000,
+        "started_at": 1776144677000,
+        "ended_at": 1776146482000,
+        "movements": [
+          {
+            "index": 1,
+            "name": "TraditionalStrengthTraining",
+            "type": "",
+            "exetype": "cardio",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "",
+                "unit": "",
+                "reps": "",
+                "time": 1804,
+                "timeLabel": "",
+                "selfWeight": false,
+                "metrics": {
+                  "distance": "0",
+                  "calories": "151",
+                  "workoutTime": "1804",
+                  "avgHeartRate": "104",
+                  "maxHeartRate": "128",
+                  "minHeartRate": "83"
+                },
+                "distance": "0",
+                "calories": "151",
+                "workoutTime": "1804",
+                "avgHeartRate": "104",
+                "maxHeartRate": "128",
+                "minHeartRate": "83",
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": "",
+                "heartRate": {
+                  "avg": 104,
+                  "max": 128,
+                  "min": 83,
+                  "duration": 1804,
+                  "count": 3,
+                  "step": 37,
+                  "values": [
+                    104,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null
+                  ],
+                  "peak": [
+                    1,
+                    128
+                  ]
+                }
+              }
+            ],
+            "truncated": false,
+            "note": ""
+          }
+        ],
+        "truncated": false
+      }
+    ]
+  }
+}

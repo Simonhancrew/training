@@ -1,0 +1,402 @@
+{
+  "res": {
+    "schema": "train_open_api_v2",
+    "schema_version": "train_open_api_v2",
+    "version": 2,
+    "mode": "full",
+    "includeFullData": true,
+    "include_full_data": true,
+    "datestr": "2026-09-07",
+    "movementCatalogUrl": "/api_movement_catalog_for_llm_v2",
+    "movement_catalog_url": "/api_movement_catalog_for_llm_v2",
+    "limits": {
+      "maxTrainsPerDay": 4,
+      "maxMovesPerTrain": 40,
+      "maxSetsPerMove": 60,
+      "maxWriteMovesPerTrain": 15,
+      "maxWriteSetsPerMove": 20,
+      "maxPayloadBytes": 131072,
+      "maxResponseBytes": 196608,
+      "readRateLimitSeconds": 30,
+      "readRateLimitSecondsLight": 15,
+      "readRateLimitSecondsFull": 30,
+      "writeRateLimitSeconds": 45
+    },
+    "truncated": false,
+    "trains": [
+      {
+        "localid": 1788755049135,
+        "datestr": "2026-09-07",
+        "title": "平推日",
+        "note": "calorie:159 personalworkout_id:1788755047817 personalplanid:195595",
+        "start": 1788755051122,
+        "end": 1788757647448,
+        "started_at": 1788755051122,
+        "ended_at": 1788757647448,
+        "movements": [
+          {
+            "index": 1,
+            "name": "杠铃卧推",
+            "type": "",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "20",
+                "unit": "kg",
+                "reps": "8",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": "热"
+              },
+              {
+                "index": 2,
+                "done": true,
+                "weight": "60",
+                "unit": "kg",
+                "reps": "8",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": "热"
+              },
+              {
+                "index": 3,
+                "done": true,
+                "weight": "85",
+                "unit": "kg",
+                "reps": "3",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": "热"
+              },
+              {
+                "index": 4,
+                "done": true,
+                "weight": "95",
+                "unit": "kg",
+                "reps": "1",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": "热"
+              },
+              {
+                "index": 5,
+                "done": true,
+                "weight": "85",
+                "unit": "kg",
+                "reps": "5",
+                "time": 240,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              },
+              {
+                "index": 6,
+                "done": true,
+                "weight": "85",
+                "unit": "kg",
+                "reps": "5",
+                "time": 240,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              },
+              {
+                "index": 7,
+                "done": true,
+                "weight": "90",
+                "unit": "kg",
+                "reps": "3",
+                "time": 240,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              },
+              {
+                "index": 8,
+                "done": true,
+                "weight": "80",
+                "unit": "kg",
+                "reps": "6",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": "",
+            "restTime": 240,
+            "warn_restTime": 60
+          },
+          {
+            "index": 2,
+            "name": "俯卧撑",
+            "type": "胸",
+            "exetype": "plus_weight",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "0",
+                "unit": "kg",
+                "reps": "12",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              },
+              {
+                "index": 2,
+                "done": true,
+                "weight": "0",
+                "unit": "kg",
+                "reps": "12",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              },
+              {
+                "index": 3,
+                "done": false,
+                "weight": "0",
+                "unit": "kg",
+                "reps": "12",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": "",
+            "restTime": 60
+          },
+          {
+            "index": 3,
+            "name": "双杠臂屈伸（辅助）",
+            "type": "",
+            "exetype": "help",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "34",
+                "unit": "kg",
+                "reps": "10",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              },
+              {
+                "index": 2,
+                "done": true,
+                "weight": "25",
+                "unit": "kg",
+                "reps": "11",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              },
+              {
+                "index": 3,
+                "done": true,
+                "weight": "0",
+                "unit": "kg",
+                "reps": "5",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": "",
+            "restTime": 60
+          },
+          {
+            "index": 4,
+            "name": "上斜哑铃卧推",
+            "type": "胸",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "30",
+                "unit": "kg",
+                "reps": "6",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              },
+              {
+                "index": 2,
+                "done": true,
+                "weight": "30",
+                "unit": "kg",
+                "reps": "6",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              },
+              {
+                "index": 3,
+                "done": true,
+                "weight": "30",
+                "unit": "kg",
+                "reps": "6",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": "",
+            "restTime": 60
+          },
+          {
+            "index": 5,
+            "name": "站姿器械下夹",
+            "type": "胸",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": false,
+                "weight": "13.75",
+                "unit": "kg",
+                "reps": "8",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              },
+              {
+                "index": 2,
+                "done": false,
+                "weight": "13.75",
+                "unit": "kg",
+                "reps": "8",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": ""
+          },
+          {
+            "index": 6,
+            "name": "绳索三头下压_SZ杆",
+            "type": "三头",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": false,
+                "weight": "32.5",
+                "unit": "kg",
+                "reps": "8",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              },
+              {
+                "index": 2,
+                "done": false,
+                "weight": "32.5",
+                "unit": "kg",
+                "reps": "8",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": "",
+            "restTime": 60
+          }
+        ],
+        "truncated": false
+      }
+    ]
+  }
+}

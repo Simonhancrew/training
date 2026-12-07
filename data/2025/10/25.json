@@ -1,0 +1,327 @@
+{
+  "res": {
+    "schema": "train_open_api_v2",
+    "schema_version": "train_open_api_v2",
+    "version": 2,
+    "mode": "full",
+    "includeFullData": true,
+    "include_full_data": true,
+    "datestr": "2025-10-25",
+    "movementCatalogUrl": "/api_movement_catalog_for_llm_v2",
+    "movement_catalog_url": "/api_movement_catalog_for_llm_v2",
+    "limits": {
+      "maxTrainsPerDay": 4,
+      "maxMovesPerTrain": 40,
+      "maxSetsPerMove": 60,
+      "maxWriteMovesPerTrain": 15,
+      "maxWriteSetsPerMove": 20,
+      "maxPayloadBytes": 131072,
+      "maxResponseBytes": 196608,
+      "readRateLimitSeconds": 30,
+      "readRateLimitSecondsLight": 15,
+      "readRateLimitSecondsFull": 30,
+      "writeRateLimitSeconds": 45
+    },
+    "truncated": false,
+    "trains": [
+      {
+        "localid": 1761579754031,
+        "datestr": "2025-10-25",
+        "title": "功能性",
+        "note": "calorie:4",
+        "start": 1761579767211,
+        "end": 1761579816707,
+        "started_at": 1761579767211,
+        "ended_at": 1761579816707,
+        "movements": [
+          {
+            "index": 1,
+            "name": "哥本哈根支撑",
+            "type": "核心稳定",
+            "exetype": "weight",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "",
+                "unit": "kg",
+                "reps": "10",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              },
+              {
+                "index": 2,
+                "done": true,
+                "weight": "",
+                "unit": "kg",
+                "reps": "10",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": "",
+            "restTime": 60
+          },
+          {
+            "index": 2,
+            "name": "死虫",
+            "type": "腹部",
+            "exetype": "plus_weight",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "",
+                "unit": "kg",
+                "reps": "40",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              },
+              {
+                "index": 2,
+                "done": true,
+                "weight": "",
+                "unit": "kg",
+                "reps": "40",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              },
+              {
+                "index": 3,
+                "done": true,
+                "weight": "",
+                "unit": "kg",
+                "reps": "40",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              },
+              {
+                "index": 4,
+                "done": true,
+                "weight": "",
+                "unit": "kg",
+                "reps": "40",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": ""
+          },
+          {
+            "index": 3,
+            "name": "肩胛骨后缩灵活性",
+            "type": "热身动作",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "",
+                "unit": "kg",
+                "reps": "15",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              },
+              {
+                "index": 2,
+                "done": true,
+                "weight": "",
+                "unit": "kg",
+                "reps": "15",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              },
+              {
+                "index": 3,
+                "done": true,
+                "weight": "",
+                "unit": "kg",
+                "reps": "15",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": ""
+          },
+          {
+            "index": 4,
+            "name": "肩胛骨上回旋灵活性",
+            "type": "热身动作",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "",
+                "unit": "kg",
+                "reps": "15",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              },
+              {
+                "index": 2,
+                "done": true,
+                "weight": "",
+                "unit": "kg",
+                "reps": "10",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              },
+              {
+                "index": 3,
+                "done": true,
+                "weight": "",
+                "unit": "kg",
+                "reps": "10",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": ""
+          },
+          {
+            "index": 5,
+            "name": "肩胛骨下回旋灵活性",
+            "type": "热身动作",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "",
+                "unit": "kg",
+                "reps": "15",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              },
+              {
+                "index": 2,
+                "done": true,
+                "weight": "",
+                "unit": "kg",
+                "reps": "15",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              },
+              {
+                "index": 3,
+                "done": true,
+                "weight": "",
+                "unit": "kg",
+                "reps": "15",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": ""
+          },
+          {
+            "index": 6,
+            "name": "绳索肩外旋",
+            "type": "功能性",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": false,
+                "weight": "",
+                "unit": "kg",
+                "reps": "",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": ""
+          }
+        ],
+        "truncated": false
+      }
+    ]
+  }
+}

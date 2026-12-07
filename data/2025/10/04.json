@@ -1,0 +1,585 @@
+{
+  "res": {
+    "schema": "train_open_api_v2",
+    "schema_version": "train_open_api_v2",
+    "version": 2,
+    "mode": "full",
+    "includeFullData": true,
+    "include_full_data": true,
+    "datestr": "2025-10-04",
+    "movementCatalogUrl": "/api_movement_catalog_for_llm_v2",
+    "movement_catalog_url": "/api_movement_catalog_for_llm_v2",
+    "limits": {
+      "maxTrainsPerDay": 4,
+      "maxMovesPerTrain": 40,
+      "maxSetsPerMove": 60,
+      "maxWriteMovesPerTrain": 15,
+      "maxWriteSetsPerMove": 20,
+      "maxPayloadBytes": 131072,
+      "maxResponseBytes": 196608,
+      "readRateLimitSeconds": 30,
+      "readRateLimitSecondsLight": 15,
+      "readRateLimitSecondsFull": 30,
+      "writeRateLimitSeconds": 45
+    },
+    "truncated": false,
+    "trains": [
+      {
+        "localid": 1759998175594,
+        "datestr": "2025-10-04",
+        "title": "做力量训练",
+        "note": "",
+        "start": 1759575699000,
+        "end": 1759580871000,
+        "started_at": 1759575699000,
+        "ended_at": 1759580871000,
+        "movements": [
+          {
+            "index": 1,
+            "name": "TraditionalStrengthTraining",
+            "type": "",
+            "exetype": "cardio",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "",
+                "unit": "",
+                "reps": "",
+                "time": 5165,
+                "timeLabel": "",
+                "selfWeight": false,
+                "metrics": {
+                  "distance": "0",
+                  "calories": "547",
+                  "workoutTime": "5165",
+                  "avgHeartRate": "112",
+                  "maxHeartRate": "143",
+                  "minHeartRate": "84"
+                },
+                "distance": "0",
+                "calories": "547",
+                "workoutTime": "5165",
+                "avgHeartRate": "112",
+                "maxHeartRate": "143",
+                "minHeartRate": "84",
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": "",
+                "heartRate": {
+                  "avg": 112,
+                  "max": 143,
+                  "min": 84,
+                  "duration": 5165,
+                  "count": 3,
+                  "step": 104,
+                  "values": [
+                    112,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null
+                  ],
+                  "peak": [
+                    1,
+                    143
+                  ]
+                }
+              }
+            ],
+            "truncated": false,
+            "note": ""
+          }
+        ],
+        "truncated": false
+      },
+      {
+        "localid": 1759507603481,
+        "datestr": "2025-10-04",
+        "title": "",
+        "note": "",
+        "start": 1759575761267,
+        "end": 1759579745671,
+        "started_at": 1759575761267,
+        "ended_at": 1759579745671,
+        "movements": [
+          {
+            "index": 1,
+            "name": "杠铃划船",
+            "type": "",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": false,
+                "weight": "",
+                "unit": "kg",
+                "reps": "",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": ""
+          },
+          {
+            "index": 2,
+            "name": "反手杠铃划船",
+            "type": "",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": false,
+                "weight": "",
+                "unit": "kg",
+                "reps": "",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": ""
+          },
+          {
+            "index": 3,
+            "name": "半程硬拉",
+            "type": "",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "60",
+                "unit": "kg",
+                "reps": "10",
+                "time": 60,
+                "timeLabel": "1m0s",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              },
+              {
+                "index": 2,
+                "done": true,
+                "weight": "100",
+                "unit": "kg",
+                "reps": "5",
+                "time": 60,
+                "timeLabel": "1m0s",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": "",
+            "restTime": 60
+          },
+          {
+            "index": 4,
+            "name": "V-bar下拉",
+            "type": "",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": false,
+                "weight": "50",
+                "unit": "kg",
+                "reps": "10",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              },
+              {
+                "index": 2,
+                "done": false,
+                "weight": "60",
+                "unit": "kg",
+                "reps": "6",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              },
+              {
+                "index": 3,
+                "done": false,
+                "weight": "60",
+                "unit": "kg",
+                "reps": "5",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": ""
+          },
+          {
+            "index": 5,
+            "name": "V-bar划船",
+            "type": "",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": false,
+                "weight": "50",
+                "unit": "kg",
+                "reps": "10",
+                "time": 60,
+                "timeLabel": "1m0s",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              },
+              {
+                "index": 2,
+                "done": false,
+                "weight": "50",
+                "unit": "kg",
+                "reps": "10",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              },
+              {
+                "index": 3,
+                "done": false,
+                "weight": "42.5",
+                "unit": "kg",
+                "reps": "10",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": "",
+            "restTime": 60
+          },
+          {
+            "index": 6,
+            "name": "分动式高位划船",
+            "type": "",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": false,
+                "weight": "",
+                "unit": "kg",
+                "reps": "",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": ""
+          },
+          {
+            "index": 7,
+            "name": "悍马机大剪刀",
+            "type": "背",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "40",
+                "unit": "kg",
+                "reps": "10",
+                "time": 60,
+                "timeLabel": "1m0s",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              },
+              {
+                "index": 2,
+                "done": true,
+                "weight": "40",
+                "unit": "kg",
+                "reps": "8",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              },
+              {
+                "index": 3,
+                "done": true,
+                "weight": "40",
+                "unit": "kg",
+                "reps": "6",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": "",
+            "restTime": 60
+          },
+          {
+            "index": 8,
+            "name": "对握引体向上",
+            "type": "",
+            "exetype": "plus_weight",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "",
+                "unit": "kg",
+                "reps": "8",
+                "time": 60,
+                "timeLabel": "1m0s",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              },
+              {
+                "index": 2,
+                "done": true,
+                "weight": "",
+                "unit": "kg",
+                "reps": "5",
+                "time": 60,
+                "timeLabel": "1m0s",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              },
+              {
+                "index": 3,
+                "done": true,
+                "weight": "",
+                "unit": "kg",
+                "reps": "3",
+                "time": 60,
+                "timeLabel": "1m0s",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": "",
+            "restTime": 60
+          },
+          {
+            "index": 9,
+            "name": "悍马机划船（版本2）",
+            "type": "",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "38.5",
+                "unit": "kg",
+                "reps": "8",
+                "time": 60,
+                "timeLabel": "1m0s",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              },
+              {
+                "index": 2,
+                "done": true,
+                "weight": "46",
+                "unit": "kg",
+                "reps": "10",
+                "time": 60,
+                "timeLabel": "1m0s",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              },
+              {
+                "index": 3,
+                "done": true,
+                "weight": "60",
+                "unit": "kg",
+                "reps": "10",
+                "time": 60,
+                "timeLabel": "1m0s",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": "",
+            "restTime": 60
+          },
+          {
+            "index": 10,
+            "name": "T杆划船（宽）",
+            "type": "背",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "40",
+                "unit": "kg",
+                "reps": "10",
+                "time": 60,
+                "timeLabel": "1m0s",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              },
+              {
+                "index": 2,
+                "done": true,
+                "weight": "40",
+                "unit": "kg",
+                "reps": "10",
+                "time": 60,
+                "timeLabel": "1m0s",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              },
+              {
+                "index": 3,
+                "done": true,
+                "weight": "50",
+                "unit": "kg",
+                "reps": "4",
+                "time": 60,
+                "timeLabel": "1m0s",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": "",
+            "restTime": 60
+          }
+        ],
+        "truncated": false
+      }
+    ]
+  }
+}

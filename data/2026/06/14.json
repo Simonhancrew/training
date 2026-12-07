@@ -1,0 +1,878 @@
+{
+  "res": {
+    "schema": "train_open_api_v2",
+    "schema_version": "train_open_api_v2",
+    "version": 2,
+    "mode": "full",
+    "includeFullData": true,
+    "include_full_data": true,
+    "datestr": "2026-06-14",
+    "movementCatalogUrl": "/api_movement_catalog_for_llm_v2",
+    "movement_catalog_url": "/api_movement_catalog_for_llm_v2",
+    "limits": {
+      "maxTrainsPerDay": 4,
+      "maxMovesPerTrain": 40,
+      "maxSetsPerMove": 60,
+      "maxWriteMovesPerTrain": 15,
+      "maxWriteSetsPerMove": 20,
+      "maxPayloadBytes": 131072,
+      "maxResponseBytes": 196608,
+      "readRateLimitSeconds": 30,
+      "readRateLimitSecondsLight": 15,
+      "readRateLimitSecondsFull": 30,
+      "writeRateLimitSeconds": 45
+    },
+    "truncated": false,
+    "trains": [
+      {
+        "localid": 1781348128424,
+        "datestr": "2026-06-14",
+        "title": "休息日",
+        "note": "",
+        "start": 0,
+        "end": 0,
+        "started_at": 0,
+        "ended_at": 0,
+        "movements": [
+          {
+            "index": 1,
+            "name": "未知动作",
+            "type": "",
+            "exetype": "",
+            "sets": [],
+            "truncated": false,
+            "note": ""
+          }
+        ],
+        "truncated": false
+      },
+      {
+        "localid": 1781429099939,
+        "datestr": "2026-06-14",
+        "title": "筋膜梳理日",
+        "note": "calorie:120",
+        "start": 1781438880889,
+        "end": 1781440285050,
+        "started_at": 1781438880889,
+        "ended_at": 1781440285050,
+        "movements": [
+          {
+            "index": 1,
+            "name": "泡沫轴上背部放松滚动",
+            "type": "",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "",
+                "unit": "kg",
+                "reps": "",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": ""
+          },
+          {
+            "index": 2,
+            "name": "侧卧背阔肌泡沫轴放松",
+            "type": "",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "",
+                "unit": "kg",
+                "reps": "",
+                "time": 240,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": "",
+            "restTime": 240
+          },
+          {
+            "index": 3,
+            "name": "仰卧胸腰椎泡沫轴放松_背部训练",
+            "type": "",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "",
+                "unit": "kg",
+                "reps": "",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": ""
+          },
+          {
+            "index": 4,
+            "name": "平躺跪姿转体",
+            "type": "腹部",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "",
+                "unit": "kg",
+                "reps": "",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": ""
+          },
+          {
+            "index": 5,
+            "name": "俯身猫式",
+            "type": "",
+            "exetype": "stretch",
+            "sets": [
+              {
+                "index": 1,
+                "done": false,
+                "weight": "",
+                "unit": "kg",
+                "reps": "",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": "",
+                "trainedSeconds": 34
+              }
+            ],
+            "truncated": false,
+            "note": ""
+          },
+          {
+            "index": 6,
+            "name": "眼镜蛇式瑜伽体式_腰部拉伸",
+            "type": "",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "",
+                "unit": "kg",
+                "reps": "",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": ""
+          },
+          {
+            "index": 7,
+            "name": "筋膜球梨状肌松解",
+            "type": "",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "",
+                "unit": "kg",
+                "reps": "",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": ""
+          },
+          {
+            "index": 8,
+            "name": "仰卧髋外旋肌与髋伸肌泡沫轴放松",
+            "type": "拉伸",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "",
+                "unit": "kg",
+                "reps": "10",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": ""
+          },
+          {
+            "index": 9,
+            "name": "坐姿腘绳肌与臀部泡沫轴放松",
+            "type": "",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "",
+                "unit": "kg",
+                "reps": "",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": ""
+          },
+          {
+            "index": 10,
+            "name": "泡沫轴腘绳肌松解",
+            "type": "",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "",
+                "unit": "kg",
+                "reps": "",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": ""
+          },
+          {
+            "index": 11,
+            "name": "站姿腘绳肌与小腿拉伸",
+            "type": "",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "",
+                "unit": "kg",
+                "reps": "",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": ""
+          },
+          {
+            "index": 12,
+            "name": "泡沫轴腓肠肌松解",
+            "type": "",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "",
+                "unit": "kg",
+                "reps": "",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": ""
+          },
+          {
+            "index": 13,
+            "name": "过头三头拉伸",
+            "type": "",
+            "exetype": "stretch",
+            "sets": [
+              {
+                "index": 1,
+                "done": false,
+                "weight": "",
+                "unit": "kg",
+                "reps": "",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": "",
+                "trainedSeconds": 21
+              }
+            ],
+            "truncated": false,
+            "note": ""
+          },
+          {
+            "index": 14,
+            "name": "直腿弯腰",
+            "type": "",
+            "exetype": "stretch",
+            "sets": [
+              {
+                "index": 1,
+                "done": false,
+                "weight": "",
+                "unit": "kg",
+                "reps": "",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": "",
+                "trainedSeconds": 24
+              }
+            ],
+            "truncated": false,
+            "note": ""
+          },
+          {
+            "index": 15,
+            "name": "弓步拉伸",
+            "type": "拉伸",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "",
+                "unit": "kg",
+                "reps": "",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": ""
+          },
+          {
+            "index": 16,
+            "name": "最伟大拉伸",
+            "type": "拉伸",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "",
+                "unit": "kg",
+                "reps": "",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": ""
+          },
+          {
+            "index": 17,
+            "name": "蝴蝶式瑜伽拉伸",
+            "type": "",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "",
+                "unit": "kg",
+                "reps": "",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": ""
+          },
+          {
+            "index": 18,
+            "name": "弹力带拉腿",
+            "type": "拉伸",
+            "exetype": "times",
+            "sets": [
+              {
+                "index": 1,
+                "done": false,
+                "weight": "",
+                "unit": "kg",
+                "reps": "10",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              },
+              {
+                "index": 2,
+                "done": false,
+                "weight": "",
+                "unit": "kg",
+                "reps": "10",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": "",
+            "restTime": 60
+          },
+          {
+            "index": 19,
+            "name": "跑者拉伸",
+            "type": "",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "",
+                "unit": "kg",
+                "reps": "",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": ""
+          },
+          {
+            "index": 20,
+            "name": "仰头看天大腿拉伸",
+            "type": "",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "",
+                "unit": "kg",
+                "reps": "",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": ""
+          },
+          {
+            "index": 21,
+            "name": "坐姿猫牛式拉伸",
+            "type": "拉伸",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "",
+                "unit": "kg",
+                "reps": "10",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": ""
+          },
+          {
+            "index": 22,
+            "name": "弹力带肩部热身拉伸",
+            "type": "",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "",
+                "unit": "kg",
+                "reps": "",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": ""
+          },
+          {
+            "index": 23,
+            "name": "单腿跪姿股四头肌拉伸",
+            "type": "",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "",
+                "unit": "kg",
+                "reps": "",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": ""
+          },
+          {
+            "index": 24,
+            "name": "前臂拉伸",
+            "type": "",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "",
+                "unit": "kg",
+                "reps": "",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": ""
+          },
+          {
+            "index": 25,
+            "name": "9090旋转",
+            "type": "功能性",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "",
+                "unit": "kg",
+                "reps": "10",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              },
+              {
+                "index": 2,
+                "done": true,
+                "weight": "",
+                "unit": "kg",
+                "reps": "10",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": ""
+          },
+          {
+            "index": 26,
+            "name": "死虫",
+            "type": "腹部",
+            "exetype": "plus_weight",
+            "sets": [
+              {
+                "index": 1,
+                "done": false,
+                "weight": "",
+                "unit": "kg",
+                "reps": "20",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              },
+              {
+                "index": 2,
+                "done": false,
+                "weight": "",
+                "unit": "kg",
+                "reps": "20",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": ""
+          },
+          {
+            "index": 27,
+            "name": "ytwl",
+            "type": "背",
+            "exetype": "plus_weight",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "",
+                "unit": "kg",
+                "reps": "12",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              },
+              {
+                "index": 2,
+                "done": false,
+                "weight": "2.5",
+                "unit": "kg",
+                "reps": "5",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              },
+              {
+                "index": 3,
+                "done": false,
+                "weight": "2.5",
+                "unit": "kg",
+                "reps": "5",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              },
+              {
+                "index": 4,
+                "done": false,
+                "weight": "2.5",
+                "unit": "kg",
+                "reps": "5",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": ""
+          },
+          {
+            "index": 28,
+            "name": "哑铃外旋",
+            "type": "肩",
+            "exetype": "weight",
+            "sets": [
+              {
+                "index": 1,
+                "done": false,
+                "weight": "7",
+                "unit": "kg",
+                "reps": "6",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": ""
+          },
+          {
+            "index": 29,
+            "name": "俯卧撑",
+            "type": "胸",
+            "exetype": "plus_weight",
+            "sets": [
+              {
+                "index": 1,
+                "done": false,
+                "weight": "0",
+                "unit": "kg",
+                "reps": "11",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              },
+              {
+                "index": 2,
+                "done": false,
+                "weight": "0",
+                "unit": "kg",
+                "reps": "11",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              },
+              {
+                "index": 3,
+                "done": false,
+                "weight": "0",
+                "unit": "kg",
+                "reps": "11",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": "",
+            "restTime": 120
+          }
+        ],
+        "truncated": false
+      }
+    ]
+  }
+}

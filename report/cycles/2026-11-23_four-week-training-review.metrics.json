@@ -1,0 +1,44 @@
+{
+  "start": "2026-10-27",
+  "end": "2026-11-23",
+  "source": "../_generated/movements.csv",
+  "weeks": [
+    {
+      "start": "2026-10-27",
+      "end": "2026-11-02",
+      "strength_days": 6,
+      "completed_sets": 81,
+      "logged_sets": 83
+    },
+    {
+      "start": "2026-11-03",
+      "end": "2026-11-09",
+      "strength_days": 4,
+      "completed_sets": 64,
+      "logged_sets": 68
+    },
+    {
+      "start": "2026-11-10",
+      "end": "2026-11-16",
+      "strength_days": 6,
+      "completed_sets": 84,
+      "logged_sets": 92
+    },
+    {
+      "start": "2026-11-17",
+      "end": "2026-11-23",
+      "strength_days": 6,
+      "completed_sets": 78,
+      "logged_sets": 91
+    }
+  ],
+  "strength_days": 22,
+  "completed_sets": 307,
+  "logged_sets": 334,
+  "sets_with_rpe": 0,
+  "running": {
+    "date": "2026-11-10",
+    "distance_km": 3.73,
+    "duration_seconds": 1798
+  }
+}

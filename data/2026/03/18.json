@@ -1,0 +1,197 @@
+{
+  "res": {
+    "schema": "train_open_api_v2",
+    "schema_version": "train_open_api_v2",
+    "version": 2,
+    "mode": "full",
+    "includeFullData": true,
+    "include_full_data": true,
+    "datestr": "2026-03-18",
+    "movementCatalogUrl": "/api_movement_catalog_for_llm_v2",
+    "movement_catalog_url": "/api_movement_catalog_for_llm_v2",
+    "limits": {
+      "maxTrainsPerDay": 4,
+      "maxMovesPerTrain": 40,
+      "maxSetsPerMove": 60,
+      "maxWriteMovesPerTrain": 15,
+      "maxWriteSetsPerMove": 20,
+      "maxPayloadBytes": 131072,
+      "maxResponseBytes": 196608,
+      "readRateLimitSeconds": 30,
+      "readRateLimitSecondsLight": 15,
+      "readRateLimitSecondsFull": 30,
+      "writeRateLimitSeconds": 45
+    },
+    "truncated": false,
+    "trains": [
+      {
+        "localid": 1774622933405,
+        "datestr": "2026-03-18",
+        "title": "做力量训练",
+        "note": "",
+        "start": 1773809965000,
+        "end": 1773811857000,
+        "started_at": 1773809965000,
+        "ended_at": 1773811857000,
+        "movements": [
+          {
+            "index": 1,
+            "name": "TraditionalStrengthTraining",
+            "type": "",
+            "exetype": "cardio",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "",
+                "unit": "",
+                "reps": "",
+                "time": 1697,
+                "timeLabel": "",
+                "selfWeight": false,
+                "metrics": {
+                  "distance": "0",
+                  "calories": "140",
+                  "workoutTime": "1697",
+                  "avgHeartRate": "105",
+                  "maxHeartRate": "134",
+                  "minHeartRate": "81"
+                },
+                "distance": "0",
+                "calories": "140",
+                "workoutTime": "1697",
+                "avgHeartRate": "105",
+                "maxHeartRate": "134",
+                "minHeartRate": "81",
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": "",
+                "heartRate": {
+                  "avg": 105,
+                  "max": 134,
+                  "min": 81,
+                  "duration": 1697,
+                  "count": 3,
+                  "step": 34,
+                  "values": [
+                    105,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null
+                  ],
+                  "peak": [
+                    1,
+                    134
+                  ]
+                }
+              }
+            ],
+            "truncated": false,
+            "note": ""
+          }
+        ],
+        "truncated": false
+      },
+      {
+        "localid": 1774523829858,
+        "datestr": "2026-03-18",
+        "title": "",
+        "note": "calorie:4",
+        "start": 1774523839927,
+        "end": 1774523842694,
+        "started_at": 1774523839927,
+        "ended_at": 1774523842694,
+        "movements": [
+          {
+            "index": 1,
+            "name": "杠铃划船",
+            "type": "",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "60",
+                "unit": "kg",
+                "reps": "8",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              },
+              {
+                "index": 2,
+                "done": true,
+                "weight": "50",
+                "unit": "kg",
+                "reps": "8",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": "",
+            "restTime": 180,
+            "warn_restTime": 60
+          }
+        ],
+        "truncated": false
+      }
+    ]
+  }
+}

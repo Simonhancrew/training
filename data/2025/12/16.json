@@ -1,0 +1,210 @@
+{
+  "res": {
+    "schema": "train_open_api_v2",
+    "schema_version": "train_open_api_v2",
+    "version": 2,
+    "mode": "full",
+    "includeFullData": true,
+    "include_full_data": true,
+    "datestr": "2025-12-16",
+    "movementCatalogUrl": "/api_movement_catalog_for_llm_v2",
+    "movement_catalog_url": "/api_movement_catalog_for_llm_v2",
+    "limits": {
+      "maxTrainsPerDay": 4,
+      "maxMovesPerTrain": 40,
+      "maxSetsPerMove": 60,
+      "maxWriteMovesPerTrain": 15,
+      "maxWriteSetsPerMove": 20,
+      "maxPayloadBytes": 131072,
+      "maxResponseBytes": 196608,
+      "readRateLimitSeconds": 30,
+      "readRateLimitSecondsLight": 15,
+      "readRateLimitSecondsFull": 30,
+      "writeRateLimitSeconds": 45
+    },
+    "truncated": false,
+    "trains": [
+      {
+        "localid": 1765631164480,
+        "datestr": "2025-12-16",
+        "title": "",
+        "note": "",
+        "start": 1765631164550,
+        "end": 1765631190589,
+        "started_at": 1765631164550,
+        "ended_at": 1765631190589,
+        "movements": [
+          {
+            "index": 1,
+            "name": "哑铃卧推",
+            "type": "",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": false,
+                "weight": "25",
+                "unit": "kg",
+                "reps": "8",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              },
+              {
+                "index": 2,
+                "done": false,
+                "weight": "30",
+                "unit": "kg",
+                "reps": "8",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              },
+              {
+                "index": 3,
+                "done": false,
+                "weight": "30",
+                "unit": "kg",
+                "reps": "8",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": "",
+            "restTime": 60
+          }
+        ],
+        "truncated": false
+      },
+      {
+        "localid": 1765939288901,
+        "datestr": "2025-12-16",
+        "title": "进行功能性训练",
+        "note": "",
+        "start": 1765885663000,
+        "end": 1765888427000,
+        "started_at": 1765885663000,
+        "ended_at": 1765888427000,
+        "movements": [
+          {
+            "index": 1,
+            "name": "AppleHealthWorkout",
+            "type": "",
+            "exetype": "cardio",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "",
+                "unit": "",
+                "reps": "",
+                "time": 2762,
+                "timeLabel": "",
+                "selfWeight": false,
+                "metrics": {
+                  "distance": "0",
+                  "calories": "185",
+                  "workoutTime": "2762",
+                  "avgHeartRate": "96",
+                  "maxHeartRate": "118",
+                  "minHeartRate": "74"
+                },
+                "distance": "0",
+                "calories": "185",
+                "workoutTime": "2762",
+                "avgHeartRate": "96",
+                "maxHeartRate": "118",
+                "minHeartRate": "74",
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": "",
+                "heartRate": {
+                  "avg": 96,
+                  "max": 118,
+                  "min": 74,
+                  "duration": 2762,
+                  "count": 3,
+                  "step": 56,
+                  "values": [
+                    96,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null
+                  ],
+                  "peak": [
+                    1,
+                    118
+                  ]
+                }
+              }
+            ],
+            "truncated": false,
+            "note": ""
+          }
+        ],
+        "truncated": false
+      }
+    ]
+  }
+}

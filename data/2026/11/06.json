@@ -1,0 +1,298 @@
+{
+  "res": {
+    "schema": "train_open_api_v2",
+    "schema_version": "train_open_api_v2",
+    "version": 2,
+    "mode": "full",
+    "includeFullData": true,
+    "include_full_data": true,
+    "datestr": "2026-11-06",
+    "movementCatalogUrl": "/api_movement_catalog_for_llm_v2",
+    "movement_catalog_url": "/api_movement_catalog_for_llm_v2",
+    "limits": {
+      "maxTrainsPerDay": 4,
+      "maxMovesPerTrain": 40,
+      "maxSetsPerMove": 60,
+      "maxWriteMovesPerTrain": 15,
+      "maxWriteSetsPerMove": 20,
+      "maxPayloadBytes": 131072,
+      "maxResponseBytes": 196608,
+      "readRateLimitSeconds": 30,
+      "readRateLimitSecondsLight": 15,
+      "readRateLimitSecondsFull": 30,
+      "writeRateLimitSeconds": 45
+    },
+    "truncated": false,
+    "trains": [
+      {
+        "localid": 1793939109142,
+        "datestr": "2026-11-06",
+        "title": "肩",
+        "note": "",
+        "start": 1793939114328,
+        "end": 1793939114328,
+        "started_at": 1793939114328,
+        "ended_at": 1793939114328,
+        "movements": [
+          {
+            "index": 1,
+            "name": "ytwl",
+            "type": "背",
+            "exetype": "plus_weight",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "0",
+                "unit": "kg",
+                "reps": "8",
+                "time": 60,
+                "timeLabel": "00:01:00",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              },
+              {
+                "index": 2,
+                "done": true,
+                "weight": "0",
+                "unit": "kg",
+                "reps": "8",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              },
+              {
+                "index": 3,
+                "done": true,
+                "weight": "2.5",
+                "unit": "kg",
+                "reps": "8",
+                "time": 1,
+                "timeLabel": "00:00:01",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": "",
+            "restTime": 60
+          },
+          {
+            "index": 2,
+            "name": "站姿杠铃推举",
+            "type": "",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "20",
+                "unit": "kg",
+                "reps": "10",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              },
+              {
+                "index": 2,
+                "done": true,
+                "weight": "50",
+                "unit": "kg",
+                "reps": "8",
+                "time": 1,
+                "timeLabel": "00:00:01",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              },
+              {
+                "index": 3,
+                "done": true,
+                "weight": "60",
+                "unit": "kg",
+                "reps": "3",
+                "time": 1,
+                "timeLabel": "00:00:01",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              },
+              {
+                "index": 4,
+                "done": true,
+                "weight": "55",
+                "unit": "kg",
+                "reps": "4",
+                "time": 150,
+                "timeLabel": "00:02:30",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              },
+              {
+                "index": 5,
+                "done": true,
+                "weight": "50",
+                "unit": "kg",
+                "reps": "8",
+                "time": 150,
+                "timeLabel": "00:02:30",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              },
+              {
+                "index": 6,
+                "done": true,
+                "weight": "45",
+                "unit": "kg",
+                "reps": "8",
+                "time": 150,
+                "timeLabel": "00:02:30",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": "",
+            "restTime": 150,
+            "warn_restTime": 60
+          },
+          {
+            "index": 3,
+            "name": "侧平举",
+            "type": "肩",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": false,
+                "weight": "12.5",
+                "unit": "kg",
+                "reps": "10",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "全幅度飞鸟",
+                "setType": ""
+              },
+              {
+                "index": 2,
+                "done": false,
+                "weight": "12.5",
+                "unit": "kg",
+                "reps": "8",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "全幅度飞鸟",
+                "setType": ""
+              },
+              {
+                "index": 3,
+                "done": false,
+                "weight": "10",
+                "unit": "kg",
+                "reps": "10",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": "全幅度大飞鸟",
+            "restTime": 60,
+            "warn_restTime": 60
+          },
+          {
+            "index": 4,
+            "name": "面拉",
+            "type": "",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "25",
+                "unit": "kg",
+                "reps": "8",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              },
+              {
+                "index": 2,
+                "done": true,
+                "weight": "25",
+                "unit": "kg",
+                "reps": "8",
+                "time": 60,
+                "timeLabel": "00:01:00",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              },
+              {
+                "index": 3,
+                "done": false,
+                "weight": "25",
+                "unit": "kg",
+                "reps": "8",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": "",
+            "restTime": 60
+          }
+        ],
+        "truncated": false
+      }
+    ]
+  }
+}

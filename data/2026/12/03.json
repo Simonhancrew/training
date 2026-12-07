@@ -1,0 +1,658 @@
+{
+  "res": {
+    "schema": "train_open_api_v2",
+    "schema_version": "train_open_api_v2",
+    "version": 2,
+    "mode": "full",
+    "includeFullData": true,
+    "include_full_data": true,
+    "datestr": "2026-12-03",
+    "movementCatalogUrl": "/api_movement_catalog_for_llm_v2",
+    "movement_catalog_url": "/api_movement_catalog_for_llm_v2",
+    "limits": {
+      "maxTrainsPerDay": 4,
+      "maxMovesPerTrain": 40,
+      "maxSetsPerMove": 60,
+      "maxWriteMovesPerTrain": 15,
+      "maxWriteSetsPerMove": 20,
+      "maxPayloadBytes": 131072,
+      "maxResponseBytes": 196608,
+      "readRateLimitSeconds": 30,
+      "readRateLimitSecondsLight": 15,
+      "readRateLimitSecondsFull": 30,
+      "writeRateLimitSeconds": 45
+    },
+    "truncated": false,
+    "trains": [
+      {
+        "localid": 1796271474507,
+        "datestr": "2026-12-03",
+        "title": "力型兼备 周四 上肢容量",
+        "note": "calorie:254",
+        "start": 1796271716508,
+        "end": 1796275672001,
+        "started_at": 1796271716508,
+        "ended_at": 1796275672001,
+        "movements": [
+          {
+            "index": 1,
+            "name": "ytwl",
+            "type": "背",
+            "exetype": "plus_weight",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "0",
+                "unit": "kg",
+                "reps": "12",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              },
+              {
+                "index": 2,
+                "done": true,
+                "weight": "0",
+                "unit": "kg",
+                "reps": "12",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              },
+              {
+                "index": 3,
+                "done": true,
+                "weight": "2.5",
+                "unit": "kg",
+                "reps": "5",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": "",
+            "restTime": 60
+          },
+          {
+            "index": 2,
+            "name": "杠铃卧推",
+            "type": "",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "20",
+                "unit": "kg",
+                "reps": "8",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "热身先轻活动5分钟 前臂贴墙滑一组8次 再用轻弹力带做肩内旋外旋各一组每侧8次 YTWL用独立条目做轻热身一轮各6次 第2至5周适用",
+                "setType": "热"
+              },
+              {
+                "index": 2,
+                "done": true,
+                "weight": "45",
+                "unit": "kg",
+                "reps": "5",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": "热"
+              },
+              {
+                "index": 3,
+                "done": true,
+                "weight": "60",
+                "unit": "kg",
+                "reps": "3",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": "热"
+              },
+              {
+                "index": 4,
+                "done": true,
+                "weight": "70",
+                "unit": "kg",
+                "reps": "6",
+                "time": 150,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "胸前停1秒 留至少4次余力 手腕旧痛重现就减负荷或暂停",
+                "setType": ""
+              },
+              {
+                "index": 5,
+                "done": true,
+                "weight": "70",
+                "unit": "kg",
+                "reps": "6",
+                "time": 150,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "9",
+                "note": "",
+                "comment": "胸前停1秒 留至少4次余力",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": "",
+            "restTime": 150
+          },
+          {
+            "index": 3,
+            "name": "站姿杠铃推举",
+            "type": "",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "20",
+                "unit": "kg",
+                "reps": "8",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": "热"
+              },
+              {
+                "index": 2,
+                "done": true,
+                "weight": "35",
+                "unit": "kg",
+                "reps": "5",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "热身",
+                "setType": "热"
+              },
+              {
+                "index": 3,
+                "done": true,
+                "weight": "42.5",
+                "unit": "kg",
+                "reps": "3",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "热身",
+                "setType": "热"
+              },
+              {
+                "index": 4,
+                "done": true,
+                "weight": "45",
+                "unit": "kg",
+                "reps": "6",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              },
+              {
+                "index": 5,
+                "done": true,
+                "weight": "45",
+                "unit": "kg",
+                "reps": "6",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": "",
+            "restTime": 60
+          },
+          {
+            "index": 4,
+            "name": "上斜哑铃卧推",
+            "type": "",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "12.5",
+                "unit": "kg",
+                "reps": "8",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "热身 每手12.5公斤 凳面约15至30度",
+                "setType": "热"
+              },
+              {
+                "index": 2,
+                "done": true,
+                "weight": "20",
+                "unit": "kg",
+                "reps": "5",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "热身 每手20公斤",
+                "setType": "热"
+              },
+              {
+                "index": 3,
+                "done": true,
+                "weight": "25",
+                "unit": "kg",
+                "reps": "8",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "每手25公斤 留3至4次余力",
+                "setType": ""
+              },
+              {
+                "index": 4,
+                "done": true,
+                "weight": "25",
+                "unit": "kg",
+                "reps": "8",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": ""
+          },
+          {
+            "index": 5,
+            "name": "俯卧哑铃划船",
+            "type": "",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "15",
+                "unit": "kg",
+                "reps": "8",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              },
+              {
+                "index": 2,
+                "done": true,
+                "weight": "15",
+                "unit": "kg",
+                "reps": "8",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              },
+              {
+                "index": 3,
+                "done": true,
+                "weight": "15",
+                "unit": "kg",
+                "reps": "8",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": ""
+          },
+          {
+            "index": 6,
+            "name": "侧平举",
+            "type": "",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "7.5",
+                "unit": "kg",
+                "reps": "12",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              },
+              {
+                "index": 2,
+                "done": true,
+                "weight": "7.5",
+                "unit": "kg",
+                "reps": "12",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": ""
+          },
+          {
+            "index": 7,
+            "name": "哑铃弯举",
+            "type": "",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "7.5",
+                "unit": "kg",
+                "reps": "12",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              },
+              {
+                "index": 2,
+                "done": true,
+                "weight": "7.5",
+                "unit": "kg",
+                "reps": "12",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": "",
+            "restTime": 60
+          },
+          {
+            "index": 8,
+            "name": "蝴蝶机反向飞鸟",
+            "type": "",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "35",
+                "unit": "kg",
+                "reps": "12",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              },
+              {
+                "index": 2,
+                "done": true,
+                "weight": "35",
+                "unit": "kg",
+                "reps": "12",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": ""
+          },
+          {
+            "index": 9,
+            "name": "坐姿器械提踵",
+            "type": "",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "50",
+                "unit": "kg",
+                "reps": "10",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              },
+              {
+                "index": 2,
+                "done": true,
+                "weight": "50",
+                "unit": "kg",
+                "reps": "10",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": ""
+          },
+          {
+            "index": 10,
+            "name": "俯卧撑",
+            "type": "胸",
+            "exetype": "plus_weight",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "0",
+                "unit": "kg",
+                "reps": "12",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": "",
+            "restTime": 60
+          }
+        ],
+        "truncated": false
+      },
+      {
+        "localid": 1796296939982,
+        "datestr": "2026-12-03",
+        "title": "随便练练",
+        "note": "calorie:34",
+        "start": 1796296963514,
+        "end": 1796297446557,
+        "started_at": 1796296963514,
+        "ended_at": 1796297446557,
+        "movements": [
+          {
+            "index": 1,
+            "name": "悍马机-鹦鹉螺",
+            "type": "背",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "80",
+                "unit": "kg",
+                "reps": "10",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              },
+              {
+                "index": 2,
+                "done": true,
+                "weight": "80",
+                "unit": "kg",
+                "reps": "10",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              },
+              {
+                "index": 3,
+                "done": true,
+                "weight": "80",
+                "unit": "kg",
+                "reps": "8",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": "",
+            "restTime": 60
+          },
+          {
+            "index": 2,
+            "name": "悍马机大剪刀",
+            "type": "背",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "110",
+                "unit": "kg",
+                "reps": "8",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              },
+              {
+                "index": 2,
+                "done": true,
+                "weight": "110",
+                "unit": "kg",
+                "reps": "8",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": "",
+            "restTime": 120
+          }
+        ],
+        "truncated": false
+      }
+    ]
+  }
+}

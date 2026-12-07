@@ -1,0 +1,210 @@
+{
+  "res": {
+    "schema": "train_open_api_v2",
+    "schema_version": "train_open_api_v2",
+    "version": 2,
+    "mode": "full",
+    "includeFullData": true,
+    "include_full_data": true,
+    "datestr": "2025-12-05",
+    "movementCatalogUrl": "/api_movement_catalog_for_llm_v2",
+    "movement_catalog_url": "/api_movement_catalog_for_llm_v2",
+    "limits": {
+      "maxTrainsPerDay": 4,
+      "maxMovesPerTrain": 40,
+      "maxSetsPerMove": 60,
+      "maxWriteMovesPerTrain": 15,
+      "maxWriteSetsPerMove": 20,
+      "maxPayloadBytes": 131072,
+      "maxResponseBytes": 196608,
+      "readRateLimitSeconds": 30,
+      "readRateLimitSecondsLight": 15,
+      "readRateLimitSecondsFull": 30,
+      "writeRateLimitSeconds": 45
+    },
+    "truncated": false,
+    "trains": [
+      {
+        "localid": 1764917388628,
+        "datestr": "2025-12-05",
+        "title": "做力量训练",
+        "note": "",
+        "start": 1764908928000,
+        "end": 1764913732000,
+        "started_at": 1764908928000,
+        "ended_at": 1764913732000,
+        "movements": [
+          {
+            "index": 1,
+            "name": "TraditionalStrengthTraining",
+            "type": "",
+            "exetype": "cardio",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "",
+                "unit": "",
+                "reps": "",
+                "time": 4803,
+                "timeLabel": "",
+                "selfWeight": false,
+                "metrics": {
+                  "distance": "0",
+                  "calories": "415",
+                  "workoutTime": "4803",
+                  "avgHeartRate": "106",
+                  "maxHeartRate": "138",
+                  "minHeartRate": "78"
+                },
+                "distance": "0",
+                "calories": "415",
+                "workoutTime": "4803",
+                "avgHeartRate": "106",
+                "maxHeartRate": "138",
+                "minHeartRate": "78",
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": "",
+                "heartRate": {
+                  "avg": 106,
+                  "max": 138,
+                  "min": 78,
+                  "duration": 4803,
+                  "count": 3,
+                  "step": 97,
+                  "values": [
+                    106,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null
+                  ],
+                  "peak": [
+                    1,
+                    138
+                  ]
+                }
+              }
+            ],
+            "truncated": false,
+            "note": ""
+          }
+        ],
+        "truncated": false
+      },
+      {
+        "localid": 1764917396174,
+        "datestr": "2025-12-05",
+        "title": "",
+        "note": "",
+        "start": 1764917413730,
+        "end": 1764917421176,
+        "started_at": 1764917413730,
+        "ended_at": 1764917421176,
+        "movements": [
+          {
+            "index": 1,
+            "name": "深蹲",
+            "type": "",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "80",
+                "unit": "kg",
+                "reps": "8",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              },
+              {
+                "index": 2,
+                "done": true,
+                "weight": "80",
+                "unit": "kg",
+                "reps": "8",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              },
+              {
+                "index": 3,
+                "done": true,
+                "weight": "80",
+                "unit": "kg",
+                "reps": "8",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": "",
+            "restTime": 60
+          }
+        ],
+        "truncated": false
+      }
+    ]
+  }
+}

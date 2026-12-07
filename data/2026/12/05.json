@@ -1,0 +1,394 @@
+{
+  "res": {
+    "schema": "train_open_api_v2",
+    "schema_version": "train_open_api_v2",
+    "version": 2,
+    "mode": "full",
+    "includeFullData": true,
+    "include_full_data": true,
+    "datestr": "2026-12-05",
+    "movementCatalogUrl": "/api_movement_catalog_for_llm_v2",
+    "movement_catalog_url": "/api_movement_catalog_for_llm_v2",
+    "limits": {
+      "maxTrainsPerDay": 4,
+      "maxMovesPerTrain": 40,
+      "maxSetsPerMove": 60,
+      "maxWriteMovesPerTrain": 15,
+      "maxWriteSetsPerMove": 20,
+      "maxPayloadBytes": 131072,
+      "maxResponseBytes": 196608,
+      "readRateLimitSeconds": 30,
+      "readRateLimitSecondsLight": 15,
+      "readRateLimitSecondsFull": 30,
+      "writeRateLimitSeconds": 45
+    },
+    "truncated": false,
+    "trains": [
+      {
+        "localid": 1796452918907,
+        "datestr": "2026-12-05",
+        "title": "力型兼备 周六 下肢容量",
+        "note": "calorie:178",
+        "start": 1796453332584,
+        "end": 1796456182746,
+        "started_at": 1796453332584,
+        "ended_at": 1796456182746,
+        "movements": [
+          {
+            "index": 1,
+            "name": "六角杠硬拉",
+            "type": "",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "40",
+                "unit": "kg",
+                "reps": "5",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "先做自重髋铰链5次 再逐级热身 不适加重或动作变形就暂停诱发动作 记录次日和第3天反应",
+                "setType": "热"
+              },
+              {
+                "index": 2,
+                "done": true,
+                "weight": "50",
+                "unit": "kg",
+                "reps": "3",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "热身",
+                "setType": "热"
+              },
+              {
+                "index": 3,
+                "done": true,
+                "weight": "60",
+                "unit": "kg",
+                "reps": "3",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "速度组 轻松快速起拉 每次落地重新站稳 组间休息2至3分钟 速度明显下降就结束这组",
+                "setType": ""
+              },
+              {
+                "index": 4,
+                "done": true,
+                "weight": "60",
+                "unit": "kg",
+                "reps": "6",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "连续两次训练每组3次都快且周日脚步不受影响 再考虑加最小档 加重后变慢就退回",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": "",
+            "restTime": 60
+          },
+          {
+            "index": 2,
+            "name": "硬拉",
+            "type": "",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "60",
+                "unit": "kg",
+                "reps": "5",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "直杆硬拉 第2至5周 按常用站距热身",
+                "setType": "热"
+              },
+              {
+                "index": 2,
+                "done": true,
+                "weight": "75",
+                "unit": "kg",
+                "reps": "3",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": "热"
+              },
+              {
+                "index": 3,
+                "done": true,
+                "weight": "85",
+                "unit": "kg",
+                "reps": "3",
+                "time": 150,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "每次落地重新起拉 留至少4次余力 记次日和第3天反应",
+                "setType": ""
+              },
+              {
+                "index": 4,
+                "done": true,
+                "weight": "85",
+                "unit": "kg",
+                "reps": "3",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "每次落地重新起拉 留至少4次余力",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": "",
+            "restTime": 150
+          },
+          {
+            "index": 3,
+            "name": "杠铃罗马尼亚硬拉",
+            "type": "",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "70",
+                "unit": "kg",
+                "reps": "6",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "控制下放 留约3次余力 若偏吃力就用65公斤",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": ""
+          },
+          {
+            "index": 4,
+            "name": "臀冲架臀冲",
+            "type": "臀部",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "120",
+                "unit": "kg",
+                "reps": "8",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              },
+              {
+                "index": 2,
+                "done": true,
+                "weight": "140",
+                "unit": "kg",
+                "reps": "8",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": "",
+            "restTime": 60
+          },
+          {
+            "index": 5,
+            "name": "山羊挺身",
+            "type": "",
+            "exetype": "plus_weight",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "0",
+                "unit": "kg",
+                "reps": "8",
+                "time": 75,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "45度罗马椅 从髋折叠 慢放 起至躯干与腿成直线 留至少4次余力 左腰牵拉重现就停",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": "",
+            "restTime": 75
+          },
+          {
+            "index": 6,
+            "name": "哈克机深蹲",
+            "type": "",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "40",
+                "unit": "kg",
+                "reps": "6",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "热身",
+                "setType": "热"
+              },
+              {
+                "index": 2,
+                "done": true,
+                "weight": "65",
+                "unit": "kg",
+                "reps": "8",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": ""
+          },
+          {
+            "index": 7,
+            "name": "腿弯举",
+            "type": "",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "30",
+                "unit": "kg",
+                "reps": "8",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "沿用周二同机记重方式 热身",
+                "setType": "热"
+              },
+              {
+                "index": 2,
+                "done": true,
+                "weight": "40",
+                "unit": "kg",
+                "reps": "10",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "第二次屈膝训练 参考40公斤 RPE6至7 可逐步到12次",
+                "setType": ""
+              },
+              {
+                "index": 3,
+                "done": true,
+                "weight": "40",
+                "unit": "kg",
+                "reps": "10",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "受控回程 保持躯干稳定",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": "",
+            "restTime": 90
+          },
+          {
+            "index": 8,
+            "name": "坐姿器械提踵",
+            "type": "",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "50",
+                "unit": "kg",
+                "reps": "10",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              },
+              {
+                "index": 2,
+                "done": true,
+                "weight": "50",
+                "unit": "kg",
+                "reps": "10",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": "",
+            "difficulty": "easy"
+          }
+        ],
+        "truncated": false
+      }
+    ]
+  }
+}

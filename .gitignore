@@ -1,0 +1,22 @@
+# Ignore files by default; allow directory traversal
+*
+!*/
+
+# Explicit allowlist
+!/.gitignore
+!/AGENTS.md
+!/README.md
+!/data/**/*.json
+!/scripts/**/*.py
+!/plan/**/*.md
+!/docs/**/*.md
+!/report/**/*.md
+!/report/**/*.json
+
+# Exclusions take precedence over the allowlist
+/docs/xunji-train-skills.md
+/report/_generated/
+.venv/
+.uv-cache/
+.mplcache/
+__pycache__/

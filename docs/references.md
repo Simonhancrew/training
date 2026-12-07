@@ -2,13 +2,13 @@
 
 当前处方与证据的对应关系见 [力量、形体与篮球功能的计划依据](strength-hypertrophy-function.md)。
 
-本页记录研究和书籍的出处。旧方案与评审见[历史文档](archive/README.md)。
+本页记录研究和书籍的出处。动作选项与历年实练见[历史训练动作](training-exercises.md)。
 
 ## 动作与排课参考书籍
 
 | 书籍 | 用途 |
 |---|---|
-| Zatsiorsky, Kraemer. *Science and Practice of Strength Training*, 3rd ed. | 周期结构、动作顺序、每周频率、大肌群 48 小时、训练方法 |
+| Zatsiorsky, Kraemer. *Science and Practice of Strength Training*, 3rd ed. | 第 4–6 章用于训练方法、动作顺序、热身与休息，第 11 章用于选择单腿、髋和躯干训练。按当日任务和耐受调节 |
 | Brad Schoenfeld. *Science and Development of Muscle Hypertrophy*, 2nd ed., ch. 2 | 机械张力与代谢压力的机制背景。负荷选择和训练进展结合人体训练研究 |
 | Dietz, Peterson. *Triphasic Training* | 离心/等长/向心三阶段、节奏码、Block System；作为节奏框架，不作为高证据结论 |
 
@@ -35,9 +35,15 @@
 | 恢复监测 | [运动员主观恢复监测综述](https://pmc.ncbi.nlm.nih.gov/articles/PMC4789708/) | 综述 | 睡眠、疲劳和主观恢复可纳入负荷调整 | 每日/每周记录疲劳和睡眠 |
 | 腰痛 | [腰痛物理治疗指南](https://doi.org/10.2519/jospt.2021.0304) | 临床指南 | 按表现选择一般运动、躯干耐力和动作控制练习 | 下背耐受规则、硬拉减量条件 |
 
+## 教材查阅提示
+
+- 《Science and Practice of Strength Training》第 5 章（第 83–86 页）可查动作顺序与组间休息，第 6 章（第 101–115 页）可查动作选择和专项热身。优先完成当天重点动作，用递增组确认幅度和选重。
+- 同书第 11 章（第 229–231 页）可查单腿、髋部和躯干训练的设计思路。用左右动作表现追踪进步。伤病风险判断参考上表的系统综述及临床指南。
+- 旧评审中的减载共识、晚间运动与睡眠综述、主观恢复监测综述已列在上表。旧笔记里的 [训练量剂量分析](https://pubmed.ncbi.nlm.nih.gov/41343037/) 与表中的 Pelland 等分析是同一篇，按 DOI 统一引用。
+
 ## 证据边界
 
 - 这些研究多数是 6–16 周、混合训练水平，不能保证个人 32 周的结果。
 - 频率、组数、RIR 的结论是群体平均；个人反应、睡眠、上班疲劳和动作技术会改变最优剂量。
-- Triphasic 是教练框架，不是“优于标准力量训练”的高证据结论；计划用它做节奏变化，8 周后用实练判断。
+- Triphasic 是教练框架，不是“优于标准力量训练”的高证据结论；按需要参考其节奏安排。
 - 呼吸训练、放松和活动度主要用于降低主观紧张和改善恢复体验，不能替代睡眠，也没有可靠证据表明能直接提高 1RM。

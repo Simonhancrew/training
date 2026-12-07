@@ -1,12 +1,12 @@
 # training
 
-按长周期记录三项力量训练、每周计划和复盘。
+记录力量、形体与功能训练，以及每周计划和复盘。
 
-- 计划索引与当前状态：[计划索引](plan/README.md)。
-- 当前长周期：[三项力量长周期｜32 周](plan/macrocycles/2026-12-14_2027-07-25_strength-macrocycle.md)，3 个全身力量日 + 2 次短体形课 + 可选 GPP；深蹲/硬拉从 100 kg、卧推从 110 kg 起步，32 周目标 150/160/140，200 kg 作为长期目标。
-- 当前周：[过渡周｜2026-12-07 – 2026-12-13](plan/weeks/2026/2026-12-07_week00_transition.md)；下周进入 [第 1 周](plan/weeks/2026/2026-12-14_week01.md)。
+- 按日期查看周计划、复盘和主要变化。[训练周时间线](plan/weeks/README.md) · [计划索引](plan/README.md)
+- 当前长周期：[32 周力量与形体训练计划](plan/macrocycles/2026-12-14_2027-07-25_strength-macrocycle.md)，每周 3 个午间力量训练日，周六背肩形体与功能，周日主动恢复。
+- 当前周：[增肌过渡周｜2026-12-07 – 2026-12-13](plan/weeks/2026/2026-12-07_week00_transition.md)。周末复盘后再安排下一周。
 - 历史复盘：[2026-10-27 至 2026-11-23 四周训练](report/cycles/2026-11-23_four-week-training-review.md)。
-- 每周记录与调整规则：[每周复盘](docs/weekly-review.md)；训练依据：[训练依据](docs/training-evidence.md)。
+- 每周记录与调整规则：[每周复盘](docs/weekly-review.md)；训练依据：[当前训练依据](docs/strength-hypertrophy-function.md)。
 - 计划证据核对：[计划 review](docs/plan-review-2026-12-08.md)；完整文献索引：[训练证据索引](docs/references.md)。
 - 下一版动作和训练模式的设计提案：[训练设计提案](docs/program-design.md)。
 - 训记数据同步、缓存和脚本用法：[训记数据](docs/xunji-data.md)。

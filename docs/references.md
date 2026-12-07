@@ -2,7 +2,7 @@
 
 当前处方与证据的对应关系见 [力量、形体与篮球功能的计划依据](strength-hypertrophy-function.md)。
 
-本页集中列出计划和 review 用到的研究、书籍和结论。具体怎么用到计划里，见 [计划 review](plan-review-2026-12-08.md)、[训练依据](training-evidence.md) 和 [训练设计提案](program-design.md)。
+本页记录研究和书籍的出处。旧方案与评审见[历史文档](archive/README.md)。
 
 ## 动作与排课参考书籍
 

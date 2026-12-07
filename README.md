@@ -7,8 +7,6 @@
 - 当前周：[增肌过渡周｜2026-12-07 – 2026-12-13](plan/weeks/2026/2026-12-07_week00_transition.md)。周末复盘后再安排下一周。
 - 历史复盘：[2026-10-27 至 2026-11-23 四周训练](report/cycles/2026-11-23_four-week-training-review.md)。
 - 每周记录与调整规则：[每周复盘](docs/weekly-review.md)；训练依据：[当前训练依据](docs/strength-hypertrophy-function.md)。
-- 计划证据核对：[计划 review](docs/plan-review-2026-12-08.md)；完整文献索引：[训练证据索引](docs/references.md)。
-- 下一版动作和训练模式的设计提案：[训练设计提案](docs/program-design.md)。
 - 训记数据同步、缓存和脚本用法：[训记数据](docs/xunji-data.md)。
 
 | 目录 | 内容 |
@@ -35,4 +33,4 @@
 - 只保留 Markdown、JSON 和 Python 源码。图片、Excel、训练卡、模板导入和图表不进入仓库。
 - Git 白名单保存 `data/`、`scripts/`、`plan/`、`docs/`、`report/` 中的文本文件；本机环境、缓存和密钥文件不提交。
 
-依赖与脚本说明见 [项目依赖](docs/dependencies.md)。
+文档入口见[项目文档](docs/README.md)。

@@ -1,6 +1,8 @@
 # 三项力量的训练依据
 
-本页保留早期三项力量计划的教材笔记。最新处方依据见[力量、形体与篮球功能的计划依据](strength-hypertrophy-function.md)。
+历史文档。当前安排以[总计划](../../plan/macrocycles/2026-12-14_2027-07-25_strength-macrocycle.md)为准。
+
+本页保留早期三项力量计划的教材笔记。最新处方依据见[力量、形体与篮球功能的计划依据](../strength-hypertrophy-function.md)。
 
 本页只保留与卧推、深蹲、硬拉长周期相关的依据。主要来源是《Science and Practice of Strength Training》第 3 版（Zatsiorsky 等），页码按 PDF 阅读器标注；外部研究只用于补充。计划里的公斤数、组数和 RPE 是按本人 2026 年 10–12 月的实练与恢复背景设置的实施选择，不是研究结论的直接复制。
 

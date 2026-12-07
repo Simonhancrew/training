@@ -49,4 +49,4 @@ report/
 
 ## 可重建的汇总
 
-`_generated/` 存动作目录、抓取汇总、明细和临时导出，已加入 Git 忽略规则。运行 `scripts/fetch_trains.py` 会更新明细和 `summary.json`，运行 `scripts/report.py` 会生成汇总和 `stats.json`。运行环境见 [项目依赖](../docs/dependencies.md)。
+`_generated/` 存动作目录、抓取汇总、明细和临时导出，已加入 Git 忽略规则。运行 `scripts/fetch_trains.py` 会更新明细和 `summary.json`，运行 `scripts/report.py` 会生成汇总和 `stats.json`。运行环境见 [训记数据与运行环境](../docs/xunji-data.md)。

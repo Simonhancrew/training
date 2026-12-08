@@ -3,7 +3,7 @@
 记录力量、形体与功能训练，以及每周计划和复盘。
 
 - 按日期查看周计划、复盘和主要变化。[训练周时间线](plan/weeks/README.md) · [计划索引](plan/README.md)
-- 当前长周期：[32 周力量与形体训练计划](plan/macrocycles/2026-12-14_2027-07-25_strength-macrocycle.md)，每周 3 个午间力量训练日，周六背肩形体与功能，周日主动恢复；周一晚固定篮球。以远端更新后的结构继续迭代，确切周处方在周末复盘后确认。
+- 当前长周期：[32 周力量与形体训练计划](plan/macrocycles/2026-12-14_2027-07-25_strength-macrocycle.md)：三堂午间主课，周二至周五晚分担后链、形体与功能，周六轻卧推与背肩，周日恢复和低速协调。周一晚固定篮球，周末无时长硬上限；确切周处方在周末复盘后确认。
 - 当前周：[增肌过渡周｜2026-12-07 – 2026-12-13](plan/weeks/2026/2026-12-07_week00_transition.md)。周末复盘后再安排下一周。
 - 历史复盘：[2026-10-27 至 2026-11-23 四周训练](report/cycles/2026-11-23_four-week-training-review.md)。
 - 每周记录与调整规则：[每周复盘](docs/weekly-review.md)；训练依据：[当前训练依据](docs/strength-hypertrophy-function.md)。

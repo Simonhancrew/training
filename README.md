@@ -30,7 +30,7 @@
 - 周计划：`plan/weeks/YYYY/YYYY-MM-DD_weekNN.md`，日期用本周周一。
 - 周复盘：`report/weeks/YYYY/YYYY-MM-DD_weekNN_review.md`，与周计划同名。
 - 周期复盘：`report/cycles/YYYY-MM-DD_<slug>.md`，指标快照追加 `.metrics.json`。
-- 只保留 Markdown、JSON 和 Python 源码。图片、Excel、训练卡、模板导入和图表不进入仓库。
+- 只保留 Markdown、JSON 和 Python 源码。图片、Excel、训练卡、图表和模板请求/响应缓存不进入仓库。Agent 模板可在明确授权后同步到训记，脚本与说明见[训记数据](docs/xunji-data.md)。
 - Git 白名单保存 `data/`、`scripts/`、`plan/`、`docs/`、`report/` 中的文本文件；本机环境、缓存和密钥文件不提交。
 
 文档入口见[项目文档](docs/README.md)。

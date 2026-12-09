@@ -244,13 +244,14 @@ RDL 与直杆硬拉不能等重量、等次数换算，也不因换成 RDL 就�
 
 ## 六、与训记的配合
 
-只读取训记里的训练计划和每天的训练数据，不做模板导入、不生成训练卡、不导出 Excel。动作由本人手动录入训记。
+每天训练记录与官方计划默认只读。本人明确要求时，可将已确认周计划推送到 Agent 个人模板文件夹，并删除明确指定的旧模板；历史训练记录保持原样。12 月 9 日已按要求同步本周后半周四个模板，32 周框架不自动整批写入。仍不生成训练卡或 Excel。
 
 | 用途 | 方式 |
 |---|---|
 | 每天训练数据 | `python scripts/fetch_trains.py 2026-12-14 2027-07-25` |
 | 训练计划读取 | `python scripts/fetch_plans.py list`；`python scripts/fetch_plans.py get <plan_ref> 2026-12-14 2027-07-25` |
 | 汇总 | `python scripts/report.py` |
+| Agent 个人模板 | `python scripts/xunji_templates.py snapshot`；写入必须先有明确授权和已确认请求 |
 
 具体说明见 [训记数据](../../docs/xunji-data.md)。
 

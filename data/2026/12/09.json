@@ -1,0 +1,383 @@
+{
+  "res": {
+    "schema": "train_open_api_v2",
+    "schema_version": "train_open_api_v2",
+    "version": 2,
+    "mode": "full",
+    "includeFullData": true,
+    "include_full_data": true,
+    "datestr": "2026-12-09",
+    "movementCatalogUrl": "/api_movement_catalog_for_llm_v2",
+    "movement_catalog_url": "/api_movement_catalog_for_llm_v2",
+    "limits": {
+      "maxTrainsPerDay": 4,
+      "maxMovesPerTrain": 40,
+      "maxSetsPerMove": 60,
+      "maxWriteMovesPerTrain": 15,
+      "maxWriteSetsPerMove": 20,
+      "maxPayloadBytes": 131072,
+      "maxResponseBytes": 196608,
+      "readRateLimitSeconds": 30,
+      "readRateLimitSecondsLight": 15,
+      "readRateLimitSecondsFull": 30,
+      "writeRateLimitSeconds": 45
+    },
+    "truncated": false,
+    "trains": [
+      {
+        "localid": 1796792473493,
+        "datestr": "2026-12-09",
+        "title": "力型兼备 周三 松解活动度 1207新版",
+        "note": "calorie:39",
+        "start": 1796792475921,
+        "end": 1796792707263,
+        "started_at": 1796792475921,
+        "ended_at": 1796792707263,
+        "movements": [
+          {
+            "index": 1,
+            "name": "跑步机步行",
+            "type": "",
+            "exetype": "cardio",
+            "sets": [
+              {
+                "index": 1,
+                "done": false,
+                "weight": "0",
+                "unit": "kg",
+                "reps": "1",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "轻松走6分钟 全课费力2至3 小腿舒服时进行",
+                "setType": "",
+                "trainedSeconds": 226
+              }
+            ],
+            "truncated": false,
+            "note": "",
+            "restTime": 30,
+            "warn_restTime": 60
+          },
+          {
+            "index": 2,
+            "name": "泡沫轴上背部放松滚动",
+            "type": "",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "0",
+                "unit": "kg",
+                "reps": "1",
+                "time": 30,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "上背轻滚45秒 保持呼吸",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": "",
+            "restTime": 30,
+            "warn_restTime": 60
+          },
+          {
+            "index": 3,
+            "name": "侧卧背阔肌泡沫轴放松",
+            "type": "",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "0",
+                "unit": "kg",
+                "reps": "1",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "每侧30秒 轻压侧后方肌肉",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": "",
+            "restTime": 30,
+            "warn_restTime": 60
+          },
+          {
+            "index": 4,
+            "name": "坐姿臀部泡沫轴放松",
+            "type": "",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "0",
+                "unit": "kg",
+                "reps": "1",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "每侧30秒 自控轻压 放松呼吸 小腿跟腱不适重现时跳过该区域滚压和强拉伸",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": "",
+            "restTime": 30,
+            "warn_restTime": 60
+          },
+          {
+            "index": 5,
+            "name": "胸椎拉伸和打开",
+            "type": "",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": false,
+                "weight": "0",
+                "unit": "kg",
+                "reps": "6",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "本课用侧卧开书式 每侧6次 膝保持叠放 缓慢转上背",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": "",
+            "restTime": 30,
+            "warn_restTime": 60
+          },
+          {
+            "index": 6,
+            "name": "9090旋转",
+            "type": "",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "0",
+                "unit": "kg",
+                "reps": "5",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "髋90度转换 每侧5次 可手撑地 保持骨盆稳定",
+                "setType": ""
+              },
+              {
+                "index": 2,
+                "done": true,
+                "weight": "0",
+                "unit": "kg",
+                "reps": "5",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "每侧5次 慢速 舒适范围",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": "",
+            "restTime": 30,
+            "warn_restTime": 60
+          },
+          {
+            "index": 7,
+            "name": "坐姿宽腿内收肌拉伸",
+            "type": "",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "0",
+                "unit": "kg",
+                "reps": "1",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "坐姿双腿舒适分开 从髋轻微前倾 背自然 轻拉20秒",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": "",
+            "restTime": 30,
+            "warn_restTime": 60
+          },
+          {
+            "index": 8,
+            "name": "髋部屈伸拉伸",
+            "type": "",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "0",
+                "unit": "kg",
+                "reps": "1",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "本课做半跪姿髋屈肌轻拉 每侧20秒 骨盆轻收 臀轻收紧 小幅前移",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": "",
+            "restTime": 30,
+            "warn_restTime": 60
+          },
+          {
+            "index": 9,
+            "name": "墙天使",
+            "type": "",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "0",
+                "unit": "kg",
+                "reps": "8",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "本课做前臂贴墙上滑 轻推墙面 肩胛随手臂上转 肋骨稳定",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": "",
+            "restTime": 30,
+            "warn_restTime": 60
+          },
+          {
+            "index": 10,
+            "name": "弹力带肩部热身拉伸",
+            "type": "",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "0",
+                "unit": "kg",
+                "reps": "10",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "轻弹力带肩外旋 每侧10次 肘贴身90度 腕中立 很轻阻力",
+                "setType": ""
+              },
+              {
+                "index": 2,
+                "done": true,
+                "weight": "0",
+                "unit": "kg",
+                "reps": "10",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "轻弹力带肩内旋 每侧10次 前臂向腹部转 上臂固定",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": "",
+            "restTime": 30,
+            "warn_restTime": 60
+          },
+          {
+            "index": 11,
+            "name": "前臂拉伸",
+            "type": "",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "0",
+                "unit": "kg",
+                "reps": "8",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "本课做徒手前臂旋前旋后 每侧8个来回 肘贴身90度 腕中立 掌心慢翻上下 舒适范围",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": "",
+            "restTime": 30,
+            "warn_restTime": 60
+          },
+          {
+            "index": 12,
+            "name": "死虫",
+            "type": "",
+            "exetype": "plus_weight",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "0",
+                "unit": "kg",
+                "reps": "5",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "每侧5次 慢伸慢收 躯干稳定",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": "",
+            "restTime": 30,
+            "warn_restTime": 60
+          }
+        ],
+        "truncated": false
+      }
+    ]
+  }
+}

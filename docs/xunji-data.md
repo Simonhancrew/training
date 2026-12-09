@@ -41,7 +41,7 @@ $py = "$env:USERPROFILE\.local\bin\python3.12.exe"
 | `report/_generated/report.md` | 可读汇总 |
 | `report/_generated/stats.json` | 统计快照 |
 
-原始缓存目前覆盖 2024-12-04 至 2026-12-08。空列表表示当天已查询。最早日期来自历史抽样探测。
+原始缓存目前覆盖 2024-12-04 至 2026-12-09。空列表表示当天已查询。最早日期来自历史抽样探测。
 
 ## 接口与密钥
 

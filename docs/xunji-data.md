@@ -41,13 +41,15 @@ $py = "$env:USERPROFILE\.local\bin\python3.12.exe"
 | 路径 | 内容 |
 |---|---|
 | `data/YYYY/MM/DD.json` | 每天从训记读取的完整原始响应，同日记录在 `res.trains` |
-| `report/_generated/trains.jsonl` | 每次训练一行，脚本生成，不提交 |
-| `report/_generated/movements.csv` | 每个动作组一行，脚本生成，不提交 |
+| `report/_generated/trains.jsonl` | 每次训练一行 JSON，按本地原始数据生成 |
+| `report/_generated/movements.csv` | 每个动作组一行，包含原始重量和单位、换算公斤、完成状态、组类型、RPE 和备注 |
 | `report/_generated/summary.json` | 覆盖范围和计数 |
 | `report/_generated/report.md` | 可读汇总 |
 | `report/_generated/stats.json` | 统计快照 |
 
-原始缓存目前覆盖 2024-12-04 至 2026-12-11。空列表表示当天已查询。最早日期来自历史抽样探测。
+当前最早缓存为 2024-09-09。空列表表示当天已查询，缺文件的日期按缓存缺口处理。
+
+周组数和动作排行以已完成的力量组为基础，明确标为「热」的组计入热身次数。组类型空缺保留在 CSV，已完成的力量组按工作组计入报表。CSV 用空白表示缺失，保留 `0 kg`。周组数按周一开始的 ISO 周统计，动作排行同时展示最重组和最近训练日的最重组。用 `--offline` 从原始缓存重建 CSV 和 JSONL，再运行 `python scripts/report.py` 更新报表。
 
 ## 接口与密钥
 

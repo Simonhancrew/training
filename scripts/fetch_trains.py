@@ -17,6 +17,7 @@ import argparse
 import csv
 import datetime as dt
 import json
+import math
 import sys
 import time
 from pathlib import Path
@@ -147,6 +148,21 @@ def body_part(name: str | None, inline_type: str | None) -> str:
     return _resolve(name.strip())
 
 
+def weight_in_kg(weight, unit) -> float | None:
+    try:
+        value = float(weight)
+    except (TypeError, ValueError):
+        return None
+    if not math.isfinite(value):
+        return None
+    unit = (unit or "").strip().lower()
+    if unit == "kg":
+        return value
+    if unit in {"lb", "lbs"}:
+        return value * 0.45359237
+    return None
+
+
 def flatten_set(trains: list[dict]) -> tuple[list[dict], list[dict]]:
     sessions: list[dict] = []
     rows: list[dict] = []
@@ -210,15 +226,17 @@ def flatten_set(trains: list[dict]) -> tuple[list[dict], list[dict]]:
                                 "superset": mname,
                                 "movement_type": body_part(it.get("name"), m.get("type")),
                                 "set_index": si,
-                                "set_type": "超级组",
+                                "set_type": sub.get("setType") or s.get("setType") or "",
                                 "kind": "strength",
-                                "done": sub.get("done"),
+                                "done": sub.get("done", s.get("done")),
                                 "weight": sub.get("weight"),
                                 "unit": sub.get("unit"),
+                                "weight_kg": weight_in_kg(sub.get("weight"), sub.get("unit")),
                                 "reps": sub.get("reps"),
                                 "self_weight": sub.get("selfWeight"),
                                 "duration_s": sub.get("time") or sub.get("duration_s"),
                                 "rpe": sub.get("rpe"),
+                                "comment": sub.get("comment") or sub.get("note"),
                                 "rest_seconds": sub.get("restSeconds"),
                                 "rest_target": rest,
                                 "difficulty": m.get("difficulty"),
@@ -239,15 +257,17 @@ def flatten_set(trains: list[dict]) -> tuple[list[dict], list[dict]]:
                         "superset": "",
                         "movement_type": part,
                         "set_index": si,
-                        "set_type": s.get("setType") or "正式",
+                        "set_type": s.get("setType") or "",
                         "kind": kind,
                         "done": s.get("done"),
                         "weight": s.get("weight"),
                         "unit": s.get("unit"),
+                        "weight_kg": weight_in_kg(s.get("weight"), s.get("unit")),
                         "reps": s.get("reps"),
                         "self_weight": s.get("selfWeight"),
                         "duration_s": s.get("time") or s.get("duration_s"),
                         "rpe": s.get("rpe"),
+                        "comment": s.get("comment") or s.get("note"),
                         "rest_seconds": s.get("restSeconds"),
                         "rest_target": rest,
                         "difficulty": m.get("difficulty"),
@@ -282,7 +302,8 @@ def main() -> int:
     if end < start:
         ap.error("end before start")
 
-    print(f"key {mask(_key())}")
+    if not args.offline:
+        print(f"key {mask(_key())}")
     print(f"range {start} .. {end} ({(end - start).days + 1} days)")
 
     DATA_DIR.mkdir(parents=True, exist_ok=True)
@@ -293,11 +314,15 @@ def main() -> int:
 
     for d in daterange(start, end):
         day = d.isoformat()
-        cached = cache_path(day).exists() and not args.force
+        path = cache_path(day)
+        cached = path.exists() and (args.offline or not args.force)
         if args.offline and not cached:
             continue
         try:
-            body = load_or_fetch(day, force=args.force)
+            if args.offline:
+                body = json.loads(path.read_text(encoding="utf-8"))
+            else:
+                body = load_or_fetch(day, force=args.force)
         except Exception as exc:  # noqa: BLE001
             errors.append(f"{day}: {exc}")
             print(f"  {day}  ERROR {exc}", flush=True)
@@ -327,7 +352,7 @@ def main() -> int:
     fieldnames = [
         "datestr", "localid", "title", "movement", "superset", "movement_type",
         "set_index", "set_type", "kind",
-        "done", "weight", "unit", "reps", "self_weight", "duration_s", "rpe",
+        "done", "weight", "unit", "weight_kg", "reps", "self_weight", "duration_s", "rpe", "comment",
         "rest_seconds", "rest_target", "difficulty", "distance", "kcal", "avg_hr",
         "workout_time",
     ]

@@ -14,6 +14,8 @@ import statistics
 from collections import Counter, defaultdict
 from pathlib import Path
 
+from fetch_trains import weight_in_kg
+
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "report" / "_generated"
 
@@ -42,8 +44,16 @@ def month_key(day: str) -> str:
     return day[:7]
 
 
+def week_key(day: str) -> str:
+    year, week, _ = dt.date.fromisoformat(day).isocalendar()
+    return f"{year}-W{week:02d}"
+
+
 def build(trains: list[dict], rows: list[dict]) -> tuple[str, dict]:
     done = [r for r in rows if is_done(r.get("done"))]
+    strength_done = [row for row in done if row.get("kind") == "strength"]
+    work_sets = [row for row in strength_done if (row.get("set_type") or "").strip() != "热"]
+    work_by_session = Counter(str(row.get("localid")) for row in work_sets)
     days = sorted({t["datestr"] for t in trains if t.get("datestr")})
     months = sorted({month_key(d) for d in days})
 
@@ -52,11 +62,7 @@ def build(trains: list[dict], rows: list[dict]) -> tuple[str, dict]:
         by_sid[str(r.get("localid"))].append(r)
 
     rest_markers = sum(1 for t in trains if (t.get("title") or "").strip() == "休息日")
-    health_imports = sum(
-        1 for t in trains
-        if t.get("movements") in {"AppleHealthWorkout", "TraditionalStrengthTraining"}
-        or (t.get("movements") or "").startswith("TraditionalStrengthTraining")
-    )
+    health_imports = len({row.get("localid") for row in done if row.get("kind") == "health"})
     placeholders = 0
     for t in trains:
         title = (t.get("title") or "").strip()
@@ -67,49 +73,50 @@ def build(trains: list[dict], rows: list[dict]) -> tuple[str, dict]:
             placeholders += 1
     sessions_performed = len(trains) - rest_markers - placeholders
 
-    # volume per month (kg only), plus set count
     vol: dict[str, float] = defaultdict(float)
     sets_by_month: dict[str, int] = defaultdict(int)
-    for r in done:
-        w, reps = fnum(r.get("weight")), fnum(r.get("reps"))
-        m = month_key(r["datestr"])
-        sets_by_month[m] += 1
-        if w and reps and (r.get("unit") or "kg").lower() == "kg":
-            vol[m] += w * reps
+    sets_by_week = Counter()
+    weekly = defaultdict(float)
+    movements = defaultdict(lambda: {
+        "sets": 0, "best_weight_kg": None, "best_reps": None,
+        "best_e1rm_kg": 0.0, "last": "", "latest_weight_kg": None, "latest_reps": None,
+    })
+    for row in work_sets:
+        day = row["datestr"]
+        month, week = month_key(day), week_key(day)
+        sets_by_month[month] += 1
+        sets_by_week[week] += 1
+        if "weight_kg" in row:
+            weight = fnum(row["weight_kg"])
+        else:
+            weight = weight_in_kg(row.get("weight"), row.get("unit"))
+        reps = fnum(row.get("reps"))
+        movement = movements[row.get("movement") or "?"]
+        movement["sets"] += 1
+        if day > movement["last"]:
+            movement.update(last=day, latest_weight_kg=None, latest_reps=None)
+        if weight is None or weight < 0:
+            continue
+        performance = weight, reps or 0
+        best = movement["best_weight_kg"]
+        if best is None or performance > (best, movement["best_reps"] or 0):
+            movement.update(best_weight_kg=weight, best_reps=reps)
+        latest = movement["latest_weight_kg"]
+        if day == movement["last"] and (latest is None or performance > (latest, movement["latest_reps"] or 0)):
+            movement.update(latest_weight_kg=weight, latest_reps=reps)
+        if weight > 0 and reps and reps > 0:
+            vol[month] += weight * reps
+            weekly[week] += weight * reps
+            movement["best_e1rm_kg"] = max(movement["best_e1rm_kg"], weight * (1 + reps / 30.0))
 
-    # per-movement stats: best weight, best est-1RM, total sets, last date
-    mv: dict[str, dict] = defaultdict(lambda: {"sets": 0, "best_weight": 0.0, "best_e1rm": 0.0, "last": "", "reps_at_best": None})
-    for r in done:
-        name = r.get("movement") or "?"
-        w, reps = fnum(r.get("weight")), fnum(r.get("reps"))
-        s = mv[name]
-        s["sets"] += 1
-        if r.get("datestr", "") > s["last"]:
-            s["last"] = r.get("datestr", "")
-        if w and (r.get("unit") or "kg").lower() == "kg":
-            if w > s["best_weight"]:
-                s["best_weight"] = w
-                s["reps_at_best"] = reps
-            if reps and reps > 0:
-                e1rm = w * (1 + reps / 30.0)  # Epley
-                if e1rm > s["best_e1rm"]:
-                    s["best_e1rm"] = e1rm
-
-    top_by_sets = sorted(mv.items(), key=lambda kv: -kv[1]["sets"])
+    top_by_sets = sorted(movements.items(), key=lambda item: -item[1]["sets"])
     cardio = [r for r in done if r.get("kind") == "cardio"]
     cardio_dist = sum(fnum(r.get("distance"), 0) or 0 for r in cardio)
     cardio_min = sum((fnum(r.get("workout_time"), 0) or fnum(r.get("duration_s"), 0) or 0) / 60 for r in cardio)
 
-    rpes = [fnum(r.get("rpe")) for r in done]
-    rpes = [x for x in rpes if x]
+    rpes = [fnum(row.get("rpe")) for row in work_sets]
+    rpes = [value for value in rpes if value is not None]
     hr_avg = [t.get("heart_rate_avg") for t in trains if t.get("heart_rate_avg")]
-
-    weekly = defaultdict(float)
-    for r in done:
-        w, reps = fnum(r.get("weight")), fnum(r.get("reps"))
-        if w and reps and (r.get("unit") or "kg").lower() == "kg" and r.get("datestr"):
-            wk = dt.date.fromisoformat(r["datestr"]).isocalendar()
-            weekly[f"{wk[0]}-W{wk[1]:02d}"] += w * reps
 
     stats = {
         "generated_at": dt.datetime.now().astimezone().isoformat(timespec="seconds"),
@@ -123,12 +130,14 @@ def build(trains: list[dict], rows: list[dict]) -> tuple[str, dict]:
         "placeholders": placeholders,
         "sets_total": len(rows),
         "sets_done": len(done),
-        "distinct_movements": len(mv),
+        "work_sets": len(work_sets),
+        "warmup_sets": len(strength_done) - len(work_sets),
+        "distinct_movements": len(movements),
         "total_tonnage_kg": round(sum(vol.values()), 1),
-        "avg_sets_per_session": round(len(done) / len(trains), 1) if trains else 0,
+        "avg_sets_per_session": round(len(work_sets) / len(work_by_session), 1) if work_by_session else 0,
         "rpe_avg": round(statistics.mean(rpes), 2) if rpes else None,
         "rpe_count": len(rpes),
-        "cardio_sessions": len(cardio),
+        "cardio_sessions": len({row.get("localid") for row in cardio}),
         "cardio_distance_total": round(cardio_dist, 2),
         "cardio_minutes_total": round(cardio_min, 1),
         "heart_rate_records": len(hr_avg),
@@ -136,18 +145,26 @@ def build(trains: list[dict], rows: list[dict]) -> tuple[str, dict]:
             {"month": m, "days": sum(1 for d in days if month_key(d) == m), "sets": sets_by_month.get(m, 0), "tonnage_kg": round(vol.get(m, 0.0), 1)}
             for m in months
         ],
+        "by_week": [{"week": week, "sets": sets_by_week[week]} for week in sorted({week_key(day) for day in days})],
         "top_movements": [
-            {"movement": k, "sets": v["sets"], "best_weight_kg": v["best_weight"], "best_e1rm_kg": round(v["best_e1rm"], 1), "last": v["last"]}
-            for k, v in top_by_sets[:20]
+            {"movement": name, **summary, "best_e1rm_kg": round(summary["best_e1rm_kg"], 1)}
+            for name, summary in top_by_sets[:20]
         ],
         "weekly_tonnage_kg": dict(sorted(weekly.items())),
     }
 
-    md = render(trains, done, stats)
+    md = render(trains, work_by_session, stats)
     return md, stats
 
 
-def render(trains: list[dict], done: list[dict], s: dict) -> str:
+def format_lift(weight: float | None, reps: float | None) -> str:
+    if weight is None:
+        return "—"
+    weight_text = f"{weight:.4g} kg"
+    return weight_text if reps is None else f"{weight_text} × {reps:g}"
+
+
+def render(trains: list[dict], work_by_session: Counter, s: dict) -> str:
     L: list[str] = []
     L.append("# 训记训练数据汇总\n")
     L.append(f"生成时间：{s['generated_at']}　|　数据区间：{s['first_day']} → {s['last_day']}\n")
@@ -156,8 +173,9 @@ def render(trains: list[dict], done: list[dict], s: dict) -> str:
     L.append(f"| 有训练的天数 | {s['training_days']} |")
     L.append(f"| 训练记录 / 实际执行 | {s['sessions']} / {s['sessions_performed']} |")
     L.append(f"| 其中：休息日标记 / 手表导入 / 计划占位 | {s['rest_markers']} / {s['health_imports']} / {s['placeholders']} |")
-    L.append(f"| 组数（已勾选/总） | {s['sets_done']} / {s['sets_total']} |")
-    L.append(f"| 平均每次训练组数 | {s['avg_sets_per_session']} |")
+    L.append(f"| 记录条目（已勾选/总） | {s['sets_done']} / {s['sets_total']} |")
+    L.append(f"| 力量工作组 / 已完成热身组 | {s['work_sets']} / {s['warmup_sets']} |")
+    L.append(f"| 平均每场力量训练的工作组 | {s['avg_sets_per_session']} |")
     L.append(f"| 不同动作数 | {s['distinct_movements']} |")
     L.append(f"| 累计容量 | {s['total_tonnage_kg']:,.0f} kg |")
     L.append(f"| 平均 RPE | {s['rpe_avg'] if s['rpe_avg'] is not None else '—'}（{s['rpe_count']} 组有记录） |")
@@ -165,26 +183,34 @@ def render(trains: list[dict], done: list[dict], s: dict) -> str:
     L.append("")
 
     L.append("## 按月训练量\n")
-    L.append("| 月份 | 训练天数 | 组数 | 容量(kg) |\n|---|---|---|---|")
+    L.append("| 月份 | 训练天数 | 力量工作组 | 负重量合计（kg × 次） |\n|---|---|---|---|")
     for m in s["by_month"]:
         L.append(f"| {m['month']} | {m['days']} | {m['sets']} | {m['tonnage_kg']:,.0f} |")
     L.append("")
 
+    L.append("## 每周力量工作组\n")
+    L.append("| ISO 周 | 力量工作组 |\n|---|---:|")
+    for week in s["by_week"]:
+        L.append(f"| {week['week']} | {week['sets']} |")
+    L.append("")
+
     L.append("## 动作排行（按组数）\n")
-    L.append("| # | 动作 | 组数 | 最大重量 | 估算1RM | 最后训练 |\n|---|---|---|---|---|---|")
+    L.append("| # | 动作 | 工作组 | 最重组 | 最近一天最重组 | 估算1RM | 最后训练 |\n|---|---|---|---|---|---|---|")
     for i, m in enumerate(s["top_movements"], 1):
+        best = format_lift(m["best_weight_kg"], m["best_reps"])
+        latest = format_lift(m["latest_weight_kg"], m["latest_reps"])
         L.append(
-            f"| {i} | {m['movement']} | {m['sets']} | "
-            f"{m['best_weight_kg']:g} kg | {m['best_e1rm_kg']:g} kg | {m['last']} |"
+            f"| {i} | {m['movement']} | {m['sets']} | {best} | {latest} | "
+            f"{format_lift(m['best_e1rm_kg'] or None, None)} | {m['last']} |"
         )
     L.append("")
 
     L.append("## 最近 15 次训练\n")
-    L.append("| 日期 | 标题 | 动作 | 组数 | 时长 |\n|---|---|---|---|---|")
+    L.append("| 日期 | 标题 | 动作 | 力量工作组 | 时长 |\n|---|---|---|---|---|")
     for t in sorted(trains, key=lambda x: (x.get("datestr") or "", x.get("start") or 0))[-15:][::-1]:
         L.append(
             f"| {t.get('datestr')} | {t.get('title') or '—'} | {t.get('movements') or '—'} | "
-            f"{t.get('set_count')} | {t.get('duration_min') or '—'} min |"
+            f"{work_by_session[str(t.get('localid'))]} | {t.get('duration_min') or '—'} min |"
         )
     L.append("")
     return "\n".join(L)

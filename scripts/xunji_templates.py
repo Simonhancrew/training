@@ -112,6 +112,8 @@ def validate(payload: dict, current: dict) -> None:
             identity = ref
         else:
             identity = item.get("client_id")
+            if not isinstance(identity, str) or not re.fullmatch(r"[A-Za-z0-9_-]+", identity):
+                raise ValueError("Use an ASCII letters/digits/underscore/hyphen client_id")
             creates += 1
         if not identity or identity in seen:
             raise ValueError("Missing or duplicate template identity")

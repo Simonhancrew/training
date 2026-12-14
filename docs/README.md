@@ -1,5 +1,7 @@
 # 项目文档
 
+- [按肌群选择增肌辅项与篮球功能训练](accessory-selection.md)
+
 - [每周复盘与调整](weekly-review.md)
 - [当前训练依据](strength-hypertrophy-function.md)与[文献索引](references.md)
 - [训记同步、运行环境和 Git 白名单](xunji-data.md)

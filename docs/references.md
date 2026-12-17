@@ -73,6 +73,17 @@
 
 就诊和恢复活动参考 [NHS 膝痛分诊](https://www.nhs.uk/symptoms/knee-pain/)与 [Leeds NHS 分阶段恢复运动建议](https://leedscommunityhealthcare.nhs.uk/our-services-a-z/musculoskeletal-msk/return-to-activity-or-sport-after-injury/)。两者为临床实用指引。
 
+## 肘部活动与伸肘负荷
+
+对应[肘部动作库](accessory-selection.md#肘部活动与伸肘负荷准备)。本次未找到直接针对力量训练者在推举底部出现轻微、位置不明酸胀的高确定性试验。
+
+| 研究 | 能支持的判断 | 处方边界 |
+|---|---|---|
+| [McCrary 等，上肢热身系统综述](https://pubmed.ncbi.nlm.nih.gov/25694615/) | 动态热身可改善部分力量和爆发力表现。该综述未找到直接测量上肢热身防伤效果的研究 | 用专项递增组观察发力和耐受，无法保证预防肘伤 |
+| [Clifford 等，肌腱病等长练习系统综述与荟萃分析](https://pubmed.ncbi.nlm.nih.gov/32818059/) | 有限证据未显示等长练习比动态抗阻练习更能改善短期结果 | 涉及多种肌腱病，不能直接推出肘后三头肌腱的最佳剂量。轻等长仅为可选的入门方式 |
+| [Cochrane 2024，肘外侧痛](https://pubmed.ncbi.nlm.nih.gov/38802121/) | 手法和练习可能带来小幅短期改善，证据确定性低 | 不适部位未明确时，不能套用网球肘的负重腕伸或离心方案 |
+| [肘周肌腱病临床综述](https://pmc.ncbi.nlm.nih.gov/articles/PMC8190485/) | 远端肱三头肌腱病的直接研究稀少 | 仅用于说明证据缺口，不能仅凭推起时酸胀确诊 |
+
 ## 教材查阅提示
 
 - RDL 与直杆硬拉的[急性肌电和关节力矩比较](https://pubmed.ncbi.nlm.nih.gov/30662500/)属于动作选择的辅助证据，不是长期训练或伤病风险研究。两者不能等重量、等次数直接替换，也不能以此保证一种更护腰。

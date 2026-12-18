@@ -131,7 +131,14 @@ def validate(payload: dict, current: dict) -> None:
             if label not in names:
                 raise ValueError("Unknown official movement: " + label)
             if native:
-                known = {m["label"]: m["key"] for m in existing[ref]["movement"]}
+                # Keys are folder-wide movement identifiers; a movement may be added to
+                # another template once its key was read back from any snapshot in
+                # this folder. Unknown labels still fail this check.
+                known = {
+                    m["label"]: m["key"]
+                    for template in existing.values()
+                    for m in template["movement"]
+                }
                 if known.get(label) != movement.get("key"):
                     raise ValueError("Native movement identity differs from snapshot")
             sets = movement.get("sets", [])

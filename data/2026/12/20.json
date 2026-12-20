@@ -1,0 +1,489 @@
+{
+  "res": {
+    "schema": "train_open_api_v2",
+    "schema_version": "train_open_api_v2",
+    "version": 2,
+    "mode": "full",
+    "includeFullData": true,
+    "include_full_data": true,
+    "datestr": "2026-12-20",
+    "movementCatalogUrl": "/api_movement_catalog_for_llm_v2",
+    "movement_catalog_url": "/api_movement_catalog_for_llm_v2",
+    "limits": {
+      "maxTrainsPerDay": 4,
+      "maxMovesPerTrain": 40,
+      "maxSetsPerMove": 60,
+      "maxWriteMovesPerTrain": 15,
+      "maxWriteSetsPerMove": 20,
+      "maxPayloadBytes": 131072,
+      "maxResponseBytes": 196608,
+      "readRateLimitSeconds": 30,
+      "readRateLimitSecondsLight": 15,
+      "readRateLimitSecondsFull": 30,
+      "writeRateLimitSeconds": 45
+    },
+    "truncated": false,
+    "trains": [
+      {
+        "localid": 1797742224357,
+        "datestr": "2026-12-20",
+        "title": "第1周 周日1220 主动恢复可休息",
+        "note": "calorie:97",
+        "start": 1797742561086,
+        "end": 1797744187715,
+        "started_at": 1797742561086,
+        "ended_at": 1797744187715,
+        "movements": [
+          {
+            "index": 1,
+            "name": "跑步机步行",
+            "type": "",
+            "exetype": "cardio",
+            "sets": [
+              {
+                "index": 1,
+                "done": false,
+                "weight": "0",
+                "unit": "kg",
+                "reps": "1",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "周日主动恢复 可休息或缩短 轻走25至30分钟 能完整说话 用力2至3 最后放松5分钟 活动度选90 90转髋和膝触墙各6次每侧 可休息 观察左肘与昨天练前相比是否加重 可做无痛屈伸10次和前臂旋转每侧6个来回",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": "",
+            "restTime": 30,
+            "warn_restTime": 60
+          },
+          {
+            "index": 2,
+            "name": "9090旋转",
+            "type": "",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "0",
+                "unit": "kg",
+                "reps": "6",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "每侧6次轻髋活动 另做踝背屈 每侧6次 不强扳",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": "",
+            "restTime": 30,
+            "warn_restTime": 60
+          },
+          {
+            "index": 3,
+            "name": "胸椎拉伸和打开",
+            "type": "",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "0",
+                "unit": "kg",
+                "reps": "6",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "每侧6次 可控幅度 全部活动度合计10至15分钟",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": "",
+            "restTime": 30,
+            "warn_restTime": 60
+          },
+          {
+            "index": 4,
+            "name": "站立提膝",
+            "type": "",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "",
+                "unit": "kg",
+                "reps": "8",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "髂腰肌 轻弹力带或自重 每侧10次 慢抬慢放 躯干不后仰 目标RPE6",
+                "setType": ""
+              },
+              {
+                "index": 2,
+                "done": true,
+                "weight": "",
+                "unit": "kg",
+                "reps": "8",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "髂腰肌 轻弹力带或自重 每侧10次 慢抬慢放 躯干不后仰 目标RPE6",
+                "setType": ""
+              },
+              {
+                "index": 3,
+                "done": true,
+                "weight": "",
+                "unit": "kg",
+                "reps": "8",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": "",
+            "restTime": 60,
+            "warn_restTime": 30
+          },
+          {
+            "index": 5,
+            "name": "手腕环绕",
+            "type": "",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "0",
+                "unit": "kg",
+                "reps": "8",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "左腕康复 无负重 手腕环绕8至10次 之后腕伸腕屈与尺偏等长各2组10秒 轻握2组10秒 每侧前臂旋前旋后6至8次 痛感不超过2分 不压尺偏末端 次晨记录",
+                "setType": "热"
+              }
+            ],
+            "truncated": false,
+            "note": "",
+            "restTime": 45,
+            "warn_restTime": 30
+          },
+          {
+            "index": 6,
+            "name": "仰卧举腿收腹",
+            "type": "核心稳定",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "",
+                "unit": "kg",
+                "reps": "8",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              },
+              {
+                "index": 2,
+                "done": true,
+                "weight": "",
+                "unit": "kg",
+                "reps": "8",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              },
+              {
+                "index": 3,
+                "done": true,
+                "weight": "",
+                "unit": "kg",
+                "reps": "8",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": ""
+          }
+        ],
+        "truncated": false
+      },
+      {
+        "localid": 1797744473998,
+        "datestr": "2026-12-20",
+        "title": "手臂等长肌腱保养",
+        "note": "calorie:146",
+        "start": 1797744520867,
+        "end": 1797747192335,
+        "started_at": 1797744520867,
+        "ended_at": 1797747192335,
+        "movements": [
+          {
+            "index": 1,
+            "name": "绳索臂屈伸（单）",
+            "type": "三头",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "6.25",
+                "unit": "kg",
+                "reps": "8",
+                "time": 100,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              },
+              {
+                "index": 2,
+                "done": true,
+                "weight": "8.75",
+                "unit": "kg",
+                "reps": "8",
+                "time": 100,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              },
+              {
+                "index": 3,
+                "done": true,
+                "weight": "8.75",
+                "unit": "kg",
+                "reps": "8",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": "",
+            "restTime": 100
+          },
+          {
+            "index": 2,
+            "name": "三面弯举",
+            "type": "二头",
+            "exetype": "weight",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "12.5",
+                "unit": "kg",
+                "reps": "6",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              },
+              {
+                "index": 2,
+                "done": true,
+                "weight": "12.5",
+                "unit": "kg",
+                "reps": "6",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              },
+              {
+                "index": 3,
+                "done": true,
+                "weight": "12.5",
+                "unit": "kg",
+                "reps": "6",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": ""
+          },
+          {
+            "index": 3,
+            "name": "弹力带俯身肩后束飞鸟",
+            "type": "肩",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "3",
+                "unit": "kg",
+                "reps": "10",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              },
+              {
+                "index": 2,
+                "done": true,
+                "weight": "3",
+                "unit": "kg",
+                "reps": "10",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              },
+              {
+                "index": 3,
+                "done": true,
+                "weight": "3",
+                "unit": "kg",
+                "reps": "10",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": ""
+          }
+        ],
+        "truncated": false
+      },
+      {
+        "localid": 1797769953331,
+        "datestr": "2026-12-20",
+        "title": "",
+        "note": "",
+        "start": 1797769964835,
+        "end": 1797770564800,
+        "started_at": 1797769964835,
+        "ended_at": 1797770564800,
+        "movements": [
+          {
+            "index": 1,
+            "name": "悍马机-鹦鹉螺",
+            "type": "",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "40",
+                "unit": "kg",
+                "reps": "8",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": "热"
+              },
+              {
+                "index": 2,
+                "done": true,
+                "weight": "40",
+                "unit": "kg",
+                "reps": "8",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              },
+              {
+                "index": 3,
+                "done": true,
+                "weight": "40",
+                "unit": "kg",
+                "reps": "8",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": "",
+            "restTime": 120,
+            "warn_restTime": 60
+          }
+        ],
+        "truncated": false
+      }
+    ]
+  }
+}

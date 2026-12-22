@@ -100,6 +100,25 @@ class PlanTests(unittest.TestCase):
         reviewed = sample() + "\n上周日收尾已确认"
         self.assertNotIn("周日收尾", self.check(reviewed, today=MONDAY-dt.timedelta(days=1))[2])
 
+    def test_ytwl_before_chest(self):
+        key = "YTWL-2026-12-21-日间"
+        rows = "".join(f"| [ ] | YTWL {letter} | 准备 | 1/1 | 徒手 | 5 | ≤4 | 10 秒 |  |  |  |\n"
+                       for letter in "YTWL")
+        text = sample().replace("| [ ] | 平板卧推", rows + "| [ ] | 平板卧推", 1)
+        self.assertNotIn(key, self.check(text)[2])
+        self.assertIn(key, self.check(text.replace("YTWL W", "墙滑"))[2])
+        self.assertIn(key.replace("21", "24"), self.check(text)[2])
+
+    def test_spine_warmup_each_session(self):
+        row = "| [ ] | 侧卧开书 | 准备 | 1/1 | 自重 | 5次/侧 | 轻松 | 按需 |  |  |  |\n"
+        key = "脊柱-2026-12-21-日间"
+        self.assertIn(key, self.check(sample())[2])
+        first = sample().replace("| [ ] | 平板卧推", row + "| [ ] | 平板卧推", 1)
+        self.assertNotIn(key, self.check(first)[2])
+        self.assertIn(key.replace("21", "24"), self.check(first)[2])
+        late = sample().replace("## 周二", row + "## 周二")
+        self.assertIn(key, self.check(late)[2])
+
     def test_capacity(self):
         limits = dict(folders_per_user=1, templates_per_folder=15,
                       movements_per_template=15, sets_per_movement=20)

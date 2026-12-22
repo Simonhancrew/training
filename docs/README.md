@@ -16,6 +16,7 @@
 | 划船、大剪刀或腿部器械是否太轻 | [RPE 与加档](hip-extension-and-effort.md#rpe-与加档) | [复盘方法](weekly-review.md) |
 | 哪个动作适合我 | [按肌群选辅项](accessory-selection.md#增肌候选) | [历年实练动作](training-exercises.md) |
 | 下拉换把手或换轨迹会怎样 | [高位下拉](accessory-selection.md#高位下拉的把手与握法)和[直臂下压](accessory-selection.md#直臂下压) | [握法实测与解剖](references.md#高位下拉的把手与握法) |
+| 热身如何加入脊柱、肩胛和单腿控制 | [功能热身与证据](functional-warmups.md) | [恢复日安排](programming-rules.md) |
 | 怎样练篮球功能、管理关节负荷 | [膝髋踝与单腿起跳](accessory-selection.md#膝髋踝长期训练与单腿起跳)、[肘部准备](accessory-selection.md#肘部活动与伸肘负荷准备) | [篮球证据](references.md#篮球与膝髋踝训练)、[肘部证据](references.md#肘部活动与伸肘负荷)、[下背专题笔记](reference/lbp_mcgill_notes.md) |
 | 恢复日怎么分配，如何覆盖推拉与手臂 | [周内分配与恢复](hip-extension-and-effort.md#周内分配与恢复) | [训练周时间线](../plan/weeks/README.md) |
 | 今天是否要减量、减载周怎么排 | [状态采集和基线](readiness.md#基线算法) | [触发条件](readiness.md#触发阈值)、[证据边界](readiness.md#证据边界)与[减载与疲劳管理](references.md#减载与疲劳管理) |

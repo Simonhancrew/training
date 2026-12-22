@@ -14,9 +14,9 @@ from xunji_templates import validate as validate_templates
 ROOT = Path(__file__).resolve().parents[1]
 RULES = ROOT / "docs/exercise-requirements.md"
 RECOVERY = {
-    "滚压": "滚压|泡沫轴", "拉伸": "拉伸|轻伸", "髋": "转髋|蚌式",
+    "滚压": "滚压|泡沫轴", "拉伸": "拉伸|轻伸", "髋": "转髋|蚌式|髋外展|髋内收",
     "肩袖": "肩外旋|肩袖", "肩胛": "前锯肌|墙滑", "前臂": "前臂旋|翻掌",
-    "踝足": "足弓|踝背屈|抬脚尖", "单腿": "单腿", "核心": "死虫|鸟狗|抗旋|Pallof",
+    "足底": "足弓|短足|足趾", "脊柱": "开书|胸椎|猫牛", "踝": "踝背屈|抬脚尖", "单腿": "单腿", "核心": "死虫|鸟狗|抗旋|Pallof",
 }
 
 
@@ -90,6 +90,9 @@ def check(path, baseline=None, today=None):
     recovery = []
     for index, day in enumerate(data["days"]):
         date = day["date"]
+        ytwl = defaultdict(list)
+        spine = set()
+        started = set()
         for line, part, cells in day["rows"]:
             mark, name, kind = cells[:3]
             for value in (cells[6], cells[10]):
@@ -97,6 +100,17 @@ def check(path, baseline=None, today=None):
                     errors.append(f"第 {line+1} 行 RPE 无效 {value}")
             if index == 2 and kind in ("恢复", "控制", "准备") and mark != "[-]":
                 recovery.append(name)
+            period = "晚间" if part.startswith("晚间") else "日间"
+            if (mark != "[-]" and kind in ("准备", "恢复")
+                    and re.search("猫牛|胸椎|开书|脊柱屈伸", name) and period not in started):
+                spine.add(period)
+            if kind == "热身" or kind in WORK:
+                started.add(period)
+            if kind in WORK and mark == "[ ]" and period not in spine:
+                warnings[f"脊柱-{date}-{period}"] = "独立力量课升温后、负重前缺脊柱活动"
+            letter = re.match(r"YTWL ([YTWL])(?: |$)", name)
+            if letter and kind == "准备" and mark != "[-]":
+                ytwl[period].append(letter[1])
             if kind not in WORK:
                 continue
             group = next((k for k, (_, _, _, words) in table.items()
@@ -105,6 +119,8 @@ def check(path, baseline=None, today=None):
                 errors.append(f"第 {line+1} 行未归类动作 {name}，补充动作表")
                 continue
             muscle = table[group][0]
+            if muscle in ("胸", "肩") and mark == "[ ]" and ytwl[period] != list("YTWL"):
+                warnings[f"YTWL-{date}-{period}"] = "胸肩训练前按顺序单列 Y、T、W、L 四式准备"
             counts[muscle] += 1
             if mark == "[x]":
                 done[muscle] += 1

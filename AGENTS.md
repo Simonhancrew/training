@@ -8,6 +8,10 @@
 
 ## Weekly plans
 
+- Before scheduling or changing training, read docs/training-profile.md, docs/exercise-requirements.md, docs/programming-rules.md, docs/weekly-review.md, the active macrocycle, latest official week and linked review in plan/weeks/README.md. Check recent comparable logs and the user's latest instructions. Treat historical schedules and examples as context only.
+- Protect completed and skipped sets. Save a pre-edit copy of a locally edited week under report/_generated/ with the same date prefix and pass it as --baseline. Run python scripts/validate_training_plan.py <week-file> before rendering. Fix errors. For preference warnings, adjust the prescription or record the specific reason and review point in the week using the template exception format. Never invent feedback or add make-up sets to satisfy a check.
+- Review effort, symptom limits, equipment, time, movement order, recovery and rotations manually. Use report/templates/week-review.md for the Sunday review and update the timeline. Before publishing templates, run the validator with --payload and --snapshot against the actual reviewed batch. Check split sessions, capacity and scope, then verify server fields after authorized writes per docs/xunji-data.md. Do not assume Git approval authorizes Xunji or vice versa.
+
 - Keep only one official file per week in plan/weeks/YYYY. Update it in place. Keep drafts in chat and never publish them to Git or Xunji.
 - In Asia/Shanghai, wait until Sunday training or rest is finished before planning the following week. Sync the full week, review actual sets, RPE, recovery, joint feedback and availability, then customize the next official plan. If Sunday is incomplete, defer the next plan. Midweek edits and general publish requests apply to the current week only unless the user explicitly overrides the timing.
 

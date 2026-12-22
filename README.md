@@ -3,10 +3,11 @@
 记录力量、形体与功能训练，以及每周计划和复盘。
 
 - 按日期查看周计划、复盘和主要变化。[训练周时间线](plan/weeks/README.md) · [计划索引](plan/README.md)
-- 当前长周期：[32 周力量与形体训练计划](plan/macrocycles/2026-12-14_2027-07-25_strength-macrocycle.md)：三堂午间主课，周二至周五晚分担后链、形体与功能，周六轻卧推与背肩，周日恢复和低速协调。周一晚固定篮球，周末无时长硬上限；确切周处方在周末复盘后确认。
-- 当前周：[本周后半周肌肥大｜2026-12-10 – 2026-12-13](plan/weeks/2026/2026-12-07_week00_hypertrophy.md)。周四肩、周五后链、周六胸，工作组 RPE 8 左右；周日休息或轻功能。周末再安排下一周。
+- [当前周与最近复盘](plan/weeks/README.md)按周一日期倒序排列。按上海日期选择覆盖今天的周表。
+- [32 周力量与形体](plan/macrocycles/2026-12-14_2027-07-25_strength-macrocycle.md)保留长期目标、推进方向和验收标准。
+- [个人档案](docs/training-profile.md) · [动作要求](docs/exercise-requirements.md) · [排课与交付规则](docs/programming-rules.md)
 - 历史复盘：[2026-10-27 至 2026-11-23 四周训练](report/cycles/2026-11-23_four-week-training-review.md)。
-- 每周记录与调整规则：[每周复盘](docs/weekly-review.md)；训练依据：[当前训练依据](docs/strength-hypertrophy-function.md)。
+- 每周记录与调整规则：[每周复盘](docs/weekly-review.md)；训练依据：[历史训练依据](docs/strength-hypertrophy-function.md)。
 - 训记数据同步、缓存和脚本用法：[训记数据](docs/xunji-data.md)。
 
 | 目录 | 内容 |
@@ -21,7 +22,7 @@
 
 ## 记录方式
 
-长周期摘要保持相对稳定，只写目标和规则；每周开始时从 [周计划模板](plan/templates/week.md) 生成 `plan/weeks/YYYY/` 下的周计划；周末用 [周复盘模板](report/templates/week-review.md) 在 `report/weeks/YYYY/` 写复盘。周内调整写在周计划的「调整记录」里，不覆盖原始处方。详细工作流见 [计划索引](plan/README.md)。
+周中保留当周原计划和已完成记录，调整写入周内调整记录。周日训练或休息结束后同步七天、完成[周复盘](report/templates/week-review.md)，再用[周模板](plan/templates/week.md)定制下一周。每周只有一份正式文档，草案留在对话。详见[计划索引](plan/README.md)。
 
 ## 约定
 

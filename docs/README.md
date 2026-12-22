@@ -2,6 +2,10 @@
 
 第一次阅读，先看[怎样评估训练](weekly-review.md)，再按问题查下面的文献。要查某天练什么，直接看[训练周时间线](../plan/weeks/README.md)。长期方法放在 docs，具体处方放在 plan，个人执行结果与调整理由放在 report。
 
+## 排课前先读
+
+[个人训练档案](training-profile.md)确定时间与反馈背景，[动作要求](exercise-requirements.md)核对覆盖和组数，[编排规则](programming-rules.md)说明周日流程与交付校验。[训练周时间线](../plan/weeks/README.md)是正式计划与实练的入口。
+
 ## 按问题查资料
 
 | 我想知道 | 先查 | 再查 |

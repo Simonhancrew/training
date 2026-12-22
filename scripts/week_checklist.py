@@ -37,6 +37,8 @@ def parse(path):
             part, active = line[4:], False
         elif line.startswith('|') and day is None:
             if len(cells) == 4 and re.fullmatch(r'\d\d-\d\d', cells[0]):
+                if cells[0] in budgets:
+                    raise ValueError(f'第 {index+1} 行日期重复')
                 budgets[cells[0]] = list(map(int, cells[2:]))
         elif day and line.startswith('|'):
             if [v.replace(' ', '') for v in cells] == HEADER:
@@ -63,6 +65,8 @@ def parse(path):
             day['notes'].append(re.sub(r'\[([^]]+)\]\([^)]+\)',r'\1',line))
     if len(days) != 7:
         raise ValueError('必须有周一到周日七天')
+    if list(budgets) != [d['date'][5:] for d in days]:
+        raise ValueError('周历必须按日期顺序列出同一周的七天')
     for k, seq in groups.items():
         if seq != [(i+1,len(seq)) for i in range(len(seq))]:
             raise ValueError(f'{k} 存在漏组或重复编号')
@@ -77,6 +81,13 @@ def main():
     parser.add_argument('week', type=Path)
     parser.add_argument('--html', action='store_true')
     args = parser.parse_args()
+    # The mobile page for an official week must pass the same review as the CLI.
+    weeks = Path(__file__).resolve().parents[1] / "plan" / "weeks"
+    if args.html and args.week.resolve().is_relative_to(weeks):
+        from validate_training_plan import check
+        errors, warnings, pending, _, _ = check(args.week)
+        if errors or pending:
+            parser.error(" / ".join(errors + [key + " " + warnings[key] for key in pending]))
     data = parse(args.week)
     print('OK', [d['counts'] for d in data['days']], sum(len(d['rows']) for d in data['days']))
     if args.html:

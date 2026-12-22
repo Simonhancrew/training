@@ -1,0 +1,117 @@
+"""Offline tests for weekly rules. All modified copies live in a temporary folder."""
+import datetime as dt
+import json
+from pathlib import Path
+import tempfile
+import unittest
+from unittest.mock import patch
+
+import validate_training_plan as validator
+import xunji_templates as templates
+from week_checklist import DAYS
+
+MONDAY = dt.date(2026, 12, 21)
+
+
+def sample():
+    lines, sections = [], []
+    for i, day in enumerate(DAYS):
+        date = (MONDAY + dt.timedelta(days=i)).strftime("%m-%d")
+        count = 3 if i in (0, 3, 5) else 0
+        lines.append(f"| {date} | test | {count} | 0 |")
+        sections.extend([f"## 周{day} {date}｜训练", "### 午间",
+                         "| 完成 | 动作 | 类型 | 组次 | 计划 kg | 次数或时长 | 目标 RPE | 休息 | 实做 kg | 实做次数或时长 | 实际 RPE |"])
+        if count:
+            name = "俯卧撑" if i == 5 else "平板卧推"
+            for j in range(1, 4):
+                sections.append(f"| [ ] | {name} | 工作 | {j}/3 | 自重 | 10 | 8 | 90 秒 |  |  |  |")
+        else:
+            sections.append("| [ ] | 轻走 | 恢复 | 1/1 | — | 10 分钟 | 轻松 | 按需 |  |  |  |")
+    return "\n".join(lines + sections + ["## 训练量核对", "抗阻上限 9 组。控制合计 0 组。", "部位上限 胸=9"])
+
+
+class PlanTests(unittest.TestCase):
+    def setUp(self):
+        self.root = Path(self.enterContext(tempfile.TemporaryDirectory()))
+        self.path = self.root / "2026-12-21_week02.md"
+
+    def check(self, text, **kwargs):
+        self.path.write_text(text, encoding="utf8")
+        kwargs.setdefault("today", MONDAY)
+        return validator.check(self.path, **kwargs)
+
+    def test_summary(self):
+        errors, _, pending, counts, done = self.check(sample())
+        self.assertEqual(errors, [])
+        self.assertEqual(counts, {"胸": 9})
+        self.assertFalse(done)
+        self.assertNotIn("平板", pending)
+        self.assertIn("恢复-肩袖", pending)
+
+    def test_substitution(self):
+        text = sample().replace("俯卧撑", "哑铃弯举")
+        errors, _, pending, _, _ = self.check(text)
+        self.assertTrue(errors)
+        self.assertIn("俯卧撑", pending)
+        self.assertIn("哑铃弯举", pending)
+        self.assertNotIn("俯卧撑", self.check(text + "\n- 例外 俯卧撑｜腕部反应，周日复查")[2])
+
+    def test_duplicate_or_draft(self):
+        self.check(sample())
+        draft = self.root / "2026-12-21_week02_draft.md"
+        draft.write_text(sample(), encoding="utf8")
+        for path in (self.path, draft):
+            with self.assertRaises(ValueError):
+                validator.check(path)
+
+    def test_bad_values(self):
+        for change in [("上限 9", "上限 199"), ("胸=9", "胸=10"),
+                       ("| 8 |", "| 17 |"), ("| 8 |", "| 9–7 |"),
+                       ("|  |  |  |", "|  |  | 11 |")]:
+            with self.subTest(change=change):
+                self.assertTrue(self.check(sample().replace(*change))[0])
+
+    def test_missing_row_and_bad_daily_count(self):
+        for text in (sample().replace("1/3", "2/3", 1), sample().replace("test | 3", "test | 4", 1)):
+            with self.assertRaises(ValueError):
+                self.check(text)
+
+    def test_protected_sets(self):
+        original = self.root / "2026-12-21_week02.md"
+        prior = self.root / "backup" / original.name
+        prior.parent.mkdir()
+        for mark in ("[x]", "[-]"):
+            prior.write_text(sample().replace("[ ]", mark, 1), encoding="utf8")
+            self.path = self.root / "work" / original.name
+            self.path.parent.mkdir(exist_ok=True)
+            self.assertTrue(self.check(sample(), baseline=prior)[0])
+
+    def test_day_guard_and_conflict(self):
+        self.assertIn("提前排课", self.check(sample(), today=MONDAY-dt.timedelta(days=2))[2])
+        self.assertIn("周日收尾", self.check(sample(), today=MONDAY-dt.timedelta(days=1))[2])
+        mixed = sample().replace("平板卧推 | 工作 | 1/3", "后蹲 | 工作 | 1/1", 1)
+        mixed = mixed.replace("2/3 | 自重", "1/2 | 自重", 1).replace("3/3 | 自重", "2/2 | 自重", 1)
+        self.assertIn("蹲推分日", self.check(mixed)[2])
+        self.assertIn("平板", self.check(mixed)[2])
+
+    def test_effort_and_sunday_confirmation(self):
+        text = sample().replace("| 8 |", "| 6 |")
+        self.assertIn("强度-平板卧推", self.check(text)[2])
+        reviewed = sample() + "\n上周日收尾已确认"
+        self.assertNotIn("周日收尾", self.check(reviewed, today=MONDAY-dt.timedelta(days=1))[2])
+
+    def test_capacity(self):
+        limits = dict(folders_per_user=1, templates_per_folder=15,
+                      movements_per_template=15, sets_per_movement=20)
+        snap = dict(folder={"name":"Agent"}, folder_id=1, template_versions={}, templates=[], limits=limits)
+        (self.root / "catalog.json").write_text(json.dumps({"res":{"movements":[{"name":"row"}]}}))
+        with patch.object(templates, "OUT", self.root):
+            for n, m, s in [(16, 1, 1), (1, 16, 1), (1, 1, 21), (1, 15, 20)]:
+                moves = [dict(name="row", sets=[{"reps": 5}] * s)] * m
+                items = [dict(client_id=str(i), name="A", movements=moves) for i in range(n)]
+                payload = dict(confirmed=True, mutation_id="offline", upserts=items)
+                if (n, m, s) == (1, 15, 20):
+                    validator.validate_templates(payload, snap)
+                else:
+                    with self.assertRaises(ValueError):
+                        validator.validate_templates(payload, snap)

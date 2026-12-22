@@ -1,150 +1,137 @@
-"""Minimal stdlib-only client for the Xunji training-data Open API.
-
-Reads the API key out of docs/xunji-train-skills.md so the
-key is never hard-coded here and never printed in full.
-"""
-
+"""Xunji Open API v3. Standard library only. No automatic write retries."""
 from __future__ import annotations
 
+import datetime as dt
 import gzip
 import json
+import os
 import re
 import time
 import urllib.error
 import urllib.request
+from collections import deque
 from pathlib import Path
-from typing import Any
+from tempfile import NamedTemporaryFile
 
 ROOT = Path(__file__).resolve().parents[1]
-SKILL_MD = ROOT / "docs" / "xunji-train-skills.md"
-
-TRAINS_BASE = "https://trains.xunjiapp.cn"
-PLAN_BASE = "https://api.xunjiapp.cn"
-
-_KEY_RE = re.compile(r"xjllm_[0-9a-fA-F]+")
-_key_cache: dict[str, str] = {}
-
-UA = "xunji-analytics/0.1 (+python-urllib)"
+ENV_FILE = ROOT / ".env.xunji-v3"
+HOSTS = {"train": "trains", "templates": "trains", "plan": "api",
+         "food": "eatings", "body": "api"}
+READS = {"train/query", "train/movements", "templates/sync", "plan/query",
+         "food/query", "food/search", "food/templates/list", "body/query"}
+_calls = deque()
+_last = {}
 
 
 def _key() -> str:
-    if "key" not in _key_cache:
-        text = SKILL_MD.read_text(encoding="utf-8")
-        m = _KEY_RE.search(text)
-        if not m:
-            raise RuntimeError("no xjllm_* API key found in docs/xunji-train-skills.md")
-        _key_cache["key"] = m.group(0)
-    return _key_cache["key"]
+    name = "XUNJI_V3_API_KEY"
+    key = os.environ.get(name, "").strip()
+    if not key and ENV_FILE.is_file():
+        for line in ENV_FILE.read_text(encoding="utf-8-sig").splitlines():
+            field, sep, value = line.partition("=")
+            if sep and field.strip() == name:
+                key = value.strip().strip("\"'")
+                break
+    if not key or not key.isascii() or not key.isprintable() or " " in key:
+        raise RuntimeError("Set XUNJI_V3_API_KEY in the environment or .env.xunji-v3")
+    return key
 
 
-def mask(value: str) -> str:
-    return value[:8] + "..." + value[-4:] if len(value) > 16 else "***"
+def save_json(path: Path, body: dict) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    # Serialize before touching the existing cache.
+    text = json.dumps(body, ensure_ascii=False, indent=2)
+    tmp = NamedTemporaryFile(dir=path.parent, delete=False, mode="w", encoding="utf-8")
+    try:
+        with tmp:
+            tmp.write(text)
+        Path(tmp.name).replace(path)
+    finally:
+        Path(tmp.name).unlink(missing_ok=True)
+
+
+def _throttle(endpoint, payload):
+    now = time.monotonic()
+    while _calls and now - _calls[0] >= 60:
+        _calls.popleft()
+    bucket = (endpoint, payload.get("datestr") if endpoint == "train/query" else None)
+    gap = 30 if endpoint == "train/query" and payload.get("include_full_data") else 15
+    wait = max(_last.get(bucket, -60) + gap, _calls[0] + 60 if len(_calls) >= 60 else 0) - now
+    if wait > 0:
+        time.sleep(wait + .1)
+    _last[bucket] = time.monotonic()
+    _calls.append(_last[bucket])
 
 
 def _decode(raw: bytes, encoding: str | None) -> dict:
-    if encoding == "gzip" or raw[:2] == b"\x1f\x8b":
-        try:
-            raw = gzip.decompress(raw)
-        except OSError:
-            pass
-    body = json.loads(raw.decode("utf-8"))
+    if raw.startswith(b"\x1f\x8b"):
+        raw = gzip.decompress(raw)
+    body = json.loads(raw)
     if not isinstance(body, dict):
-        raise RuntimeError(f"unexpected payload type {type(body).__name__}")
+        raise RuntimeError("Unexpected Xunji response")
     return body
 
 
-def _post(url: str, payload: dict, *, retries: int = 4, timeout: int = 60) -> dict:
-    data = json.dumps(payload, ensure_ascii=False).encode("utf-8")
-    req = urllib.request.Request(
-        url,
-        data=data,
-        method="POST",
-        headers={
-            "Authorization": f"Bearer {_key()}",
-            "Content-Type": "application/json",
-            "Accept-Encoding": "gzip",
-            "User-Agent": UA,
-        },
-    )
-    last: Exception | None = None
-    for attempt in range(retries):
+def _post(endpoint: str, payload: dict, *, wait_on_rate_limit=True) -> dict:
+    write = endpoint == "templates/mutate"
+    if endpoint not in READS and not write:
+        raise ValueError("Unsupported endpoint")
+    if write and payload.get("confirmed") is not True:
+        raise ValueError("Template changes require confirmation")
+    data = json.dumps(payload, ensure_ascii=False, separators=(",", ":")).encode()
+    if len(data) > 256 * 1024:
+        raise ValueError("Request exceeds 256 KiB")
+    host = HOSTS[endpoint.split("/")[0]]
+    headers = {"Authorization": "Bearer " + _key(), "Content-Type": "application/json",
+               "Accept-Encoding": "gzip", "User-Agent": "training/3"}
+    req = urllib.request.Request(f"https://{host}.xunjiapp.cn/open/v3/{endpoint}",
+                                 data=data, headers=headers)
+    for attempt in range(3):
+        _throttle(endpoint, payload)
+        status = 200
         try:
-            with urllib.request.urlopen(req, timeout=timeout) as resp:
-                raw = resp.read()
-                return _decode(raw, resp.headers.get("Content-Encoding"))
+            with urllib.request.urlopen(req, timeout=45) as resp:
+                body = _decode(resp.read(), resp.headers.get("Content-Encoding"))
         except urllib.error.HTTPError as exc:
-            raw = exc.read()
-            if exc.code >= 500 and attempt < retries - 1:
-                last = exc
-                time.sleep(2 * (attempt + 1))
-                continue
+            status = exc.code
             try:
-                return _decode(raw, exc.headers.get("Content-Encoding"))
-            except Exception:  # noqa: BLE001
-                raise RuntimeError(f"HTTP {exc.code}: {raw[:300]!r}") from None
-        except Exception as exc:  # noqa: BLE001
-            last = exc
-            if attempt == retries - 1:
-                break
-            time.sleep(2 * (attempt + 1))
-    raise RuntimeError(f"request failed: {last}")
+                body = _decode(exc.read(), exc.headers.get("Content-Encoding"))
+            except (ValueError, OSError, RuntimeError, EOFError):
+                body = {}
+        except (OSError, ValueError, EOFError):
+            status, body = 503, {}
+        error = str(body.get("error") or body.get("message") or "").lower().replace("_", " ")
+        limited = status == 429 or "too frequent" in error or "retry_after_ms" in body
+        if status == 200 and not limited and body.get("success") is not False and not body.get("error") and "res" in body:
+            return body
+        match = re.search(r'"retry_after_ms"\s*:\s*"?(\d+)', json.dumps(body))
+        delay = int(match[1]) / 1000 if match else 15
+        if not write and attempt < 2 and ((limited and wait_on_rate_limit) or status >= 500):
+            time.sleep(delay + .5 if limited else 2 ** attempt)
+            continue
+        reason = f"rate limited, wait {delay:g}s" if limited else f"HTTP {status} or invalid response"
+        if write:
+            reason += ". Verify server state before any further write"
+        raise RuntimeError(f"Xunji {endpoint}: {reason}") from None
 
 
-def fetch_day(datestr: str, full: bool = True, *, wait_on_rate_limit: bool = True) -> dict:
-    """POST /api_trains_for_llm_v2 for one datestr."""
-    payload = {
-        "schema_version": "train_open_api_v2",
-        "datestr": datestr,
-        "include_full_data": bool(full),
-    }
-    url = f"{TRAINS_BASE}/api_trains_for_llm_v2"
-    body = _post(url, payload)
-    if _is_rate_limited(body) and wait_on_rate_limit:
-        time.sleep(_retry_after(body) + 0.5)
-        body = _post(url, payload)
-    return body
-
-
-def _is_rate_limited(body: dict) -> bool:
-    blob = json.dumps(body, ensure_ascii=False).lower()
-    return "too frequent" in blob or "too_frequent" in blob
-
-
-def _retry_after(body: dict, default: float = 15.0) -> float:
-    blob = json.dumps(body, ensure_ascii=False)
-    m = re.search(r'"?retry_after_ms"?\s*:\s*(\d+)', blob)
-    if m:
-        return int(m.group(1)) / 1000.0
-    m = re.search(r"(\d+(?:\.\d+)?)\s*(?:s|秒)", blob)
-    if m:
-        return float(m.group(1))
-    return default
+def fetch_day(datestr: str, full: bool = True, *, wait_on_rate_limit=True) -> dict:
+    return _post("train/query", {"datestr": datestr, "include_full_data": full},
+                 wait_on_rate_limit=wait_on_rate_limit)
 
 
 def plan_list() -> dict:
-    return _post(
-        f"{PLAN_BASE}/open/plan/query_gzip",
-        {"schema_version": "plan_open_api_v1", "action": "list"},
-    )
+    return _post("plan/query", {"action": "list"})
 
 
 def plan_get(plan_ref: str, start: str, end: str, include_movements: bool = True) -> dict:
-    return _post(
-        f"{PLAN_BASE}/open/plan/query_gzip",
-        {
-            "schema_version": "plan_open_api_v1",
-            "action": "get",
-            "plan_ref": plan_ref,
-            "start_date": start,
-            "end_date": end,
-            "include_movements": include_movements,
-        },
-    )
+    if not 0 <= (dt.date.fromisoformat(end) - dt.date.fromisoformat(start)).days < 92:
+        raise ValueError("Use a range of 1–92 days")
+    return _post("plan/query", {"action": "get", "plan_ref": plan_ref,
+                 "start_date": start, "end_date": end, "include_movements": include_movements})
 
 
 if __name__ == "__main__":
     import sys
-
-    day = sys.argv[1] if len(sys.argv) > 1 else time.strftime("%Y-%m-%d")
-    print(f"key {mask(_key())}")
-    print(json.dumps(fetch_day(day), ensure_ascii=False, indent=2)[:5000])
+    day = sys.argv[1] if len(sys.argv) > 1 else dt.date.today().isoformat()
+    print(day, len(fetch_day(day)["res"]["trains"]), "sessions")

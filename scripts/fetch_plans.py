@@ -2,7 +2,7 @@
 
 Usage:
     python scripts/fetch_plans.py list
-    python scripts/fetch_plans.py get <plan_ref> 2026-12-14 2027-07-25
+    python scripts/fetch_plans.py get <plan_ref> 2026-12-14 2027-01-10
 
 The plan API is read-only. This script never imports, creates or edits a
 Xunji plan; exercises are entered manually in the app.
@@ -21,7 +21,7 @@ import re
 import sys
 from pathlib import Path
 
-from xunji_api import ROOT, mask, plan_get, plan_list, _key
+from xunji_api import ROOT, plan_get, plan_list
 
 OUT = ROOT / "report" / "_generated"
 
@@ -45,7 +45,6 @@ def main() -> int:
 
     args = ap.parse_args()
     OUT.mkdir(parents=True, exist_ok=True)
-    print(f"key {mask(_key())}")
 
     if args.cmd == "list":
         body = plan_list()

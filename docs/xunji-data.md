@@ -6,19 +6,26 @@
 
 使用 Python 3.12 标准库，从项目根目录运行。
 
-从项目根目录运行：
+先按下文配置 V3 密钥。以下示例使用项目根目录。
 
 ```powershell
 $py = "$env:USERPROFILE\.local\bin\python3.12.exe"
 
 # 读取每天的训练数据（先读缓存，缺失日期才联网）
-& $py scripts/fetch_trains.py 2026-12-14 2027-07-25
+& $py scripts/fetch_trains.py 2026-12-14 2026-12-22
 
 # 只读训练计划列表；get 读取某个计划的内容
 & $py scripts/fetch_plans.py list
-& $py scripts/fetch_plans.py get <plan_ref> 2026-12-14 2027-07-25
+& $py scripts/fetch_plans.py get <plan_ref> 2026-12-14 2026-12-22
 
-# 从缓存生成汇总
+# 更新官方及自定义动作，查询身体和饮食数据
+& $py scripts/fetch_catalog.py
+& $py scripts/fetch_body.py 2026-12-14 2026-12-22
+& $py scripts/fetch_nutrition.py 2026-12-14 2026-12-22
+
+# 离线验证与汇总，结束日期换成最近的训练日
+& $py -m unittest discover -s scripts -p "test_*.py"
+& $py scripts/fetch_trains.py 2024-09-09 2026-12-22 --offline
 & $py scripts/report.py
 
 # 读取 Agent 个人模板，缓存中不含密钥
@@ -53,21 +60,23 @@ $py = "$env:USERPROFILE\.local\bin\python3.12.exe"
 
 ## 接口与密钥
 
-训记接口说明和本地密钥位于 `docs/xunji-train-skills.md`。该文件含凭证，由 `.gitignore` 排除，不进入 Git。换电脑后需要重新放置这个文件，再运行同步。
+按[训记 V3 指南](xunji-api-v3-guide.md)使用一把 Key。优先读取环境变量 `XUNJI_V3_API_KEY`，否则从仓库根目录的 `.env.xunji-v3` 读取同名字段。换电脑后单独配置这一行，等号后直接填 Key，省略 Bearer。不要在指南、命令行或 Git 中填写密钥。旧版 Skill 已停用。脚本不读取 Markdown 中的密钥，也不回退到旧凭证。历史训练 JSON 沿用原路径。
 
-Agent 个人模板使用该文件末尾「训记 Agent 个人模版 Skill」中的独立 Key，不与训练记录 Key 混用。`xunji_templates.py` 只从该节读取凭证，不把它写进请求 JSON、缓存或日志。
+训练缓存继续沿用 `data/YYYY/MM/DD.json`，无需批量重写历史。完整读取时保留 V3 版本号。返回截断、日期不符或旧场次消失时拒绝覆盖。官方计划每次最多 92 天。身体数据分页保存在 `report/_generated/body/`，饮食明细保存在 `report/_generated/nutrition/`，均按起止日期命名，仅供本地使用。
 
-接口基地址和请求格式在 `scripts/xunji_api.py` 里；计划读取用 `plan_list` / `plan_get`，训练数据读取用 `fetch_day`。脚本只依赖 Python 3.12 标准库。
+单进程按账号每分钟 60 次及接口间隔节流。多个终端共用配额，尽量串行运行。限频读取按服务端提示有限重试。写入仅开放已确认的 Agent 模板变更，失败先回读核对，不自动重试。历史训练、身体和饮食只读。
 
 ## 脚本
 
 | 脚本 | 作用 |
 |---|---|
-| `scripts/xunji_api.py` | 训记接口的通用客户端，从 `docs/xunji-train-skills.md` 读取密钥 |
+| `scripts/xunji_api.py` | V3 统一鉴权、请求、限频和缓存保存 |
 | `scripts/fetch_trains.py` | 按日期读取每天的训练数据，写入 `data/YYYY/MM/DD.json` 和 `report/_generated/` |
 | `scripts/fetch_plans.py` | 只读训记里的训练计划列表和计划内容，不写入、不导入模板 |
 | `scripts/xunji_templates.py` | 读取 Agent 个人模板；有用户授权时发布已确认 JSON，校验文件夹边界、版本与容量 |
 | `scripts/fetch_catalog.py` | 读取动作目录，供按动作统计时补充部位信息 |
+| `scripts/fetch_body.py` | 分页读取身体数据 |
+| `scripts/fetch_nutrition.py` | 读取饮食明细 |
 | `scripts/report.py` | 从缓存生成汇总 Markdown 和 `stats.json` |
 
 ## Git 白名单
@@ -89,10 +98,10 @@ Agent 个人模板使用该文件末尾「训记 Agent 个人模版 Skill」中�
 
 ## Agent 模板写入与校验
 
-- 先同步当前 Agent 文件夹，再准备已确认的变更。只有一个固定文件夹，最多 14 个模板；单模板最多 15 个动作，单动作最多 20 组，不静默截断。
+- 先同步当前 Agent 文件夹，再准备已确认的变更。只有一个固定文件夹，最多 15 个模板；单模板最多 15 个动作，单动作最多 20 组，不静默截断。
 - 删除只使用同步得到的原模板 ID 与最新 `base_version`；版本冲突需要重新核对，不覆盖 App 或其他机器的新修改。用户删除了 Agent 文件夹时不自动重建。
-- 新建用稳定 `client_id`，每批操作使用稳定 `mutation_id`；网络状态不明时保留原请求重试，不换 ID 造成重复。
-- 2026-12-09 实测：公开 `movements` 新建能保留基础重量/次数，但会忽略备注、计时、休息、热身标记和自定义次数范围。新建后必须回读；需要完整字段时，用回读的原生 `movement`、动作 key 和最新版本补齐，再逐字段核验。不能只凭 mutation 成功就报告全部同步完成。
+- 新建用稳定 `client_id`，每批操作使用稳定 `mutation_id`；网络状态不明时先回读核对。确需人工重试原请求时保留原 ID。
+- 旧接口 2026-12-09 实测，V3 写入待验证：公开 `movements` 新建能保留基础重量/次数，但会忽略备注、计时、休息、热身标记和自定义次数范围。新建后必须回读；需要完整字段时，用回读的原生 `movement`、动作 key 和最新版本补齐，再逐字段核验。不能只凭 mutation 成功就报告全部同步完成。
 - 目标 RPE 写入组备注，实际 RPE 留待训练时填写。双杠选做、每手重量、助力重量与减重规则也写入备注。RPE 不设置自动加重；本周仍按实练反馈调整。
 - 新模板核验后才删除已获授权的旧模板，最后同步确认新模板完整、旧 ID 已消失。模板快照、请求和响应均放在 `report/_generated/`，不提交到 Git。
 - 目录缺少独立动作的准备项目可写入热身备注并参照 Markdown，不编造官方动作名。本次 YTWL、前臂旋转等保留在准备备注中。

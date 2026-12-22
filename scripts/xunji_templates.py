@@ -1,7 +1,7 @@
 """Read or explicitly publish Agent-folder templates; never changes workout history.
 
 snapshot reads the dedicated Agent folder. apply requires an already reviewed JSON
-payload, --confirmed, and the dedicated template credential from the local skill.
+payload, --confirmed, and the shared V3 credential.
 Request/response files belong in the ignored report/_generated directory.
 """
 
@@ -10,59 +10,18 @@ from __future__ import annotations
 import argparse
 import json
 import re
-import time
-import urllib.request
 from pathlib import Path
 
-from xunji_api import ROOT, SKILL_MD, TRAINS_BASE, _decode, _is_rate_limited, _retry_after
+from xunji_api import ROOT, _post, save_json
 
 OUT = ROOT / "report" / "_generated"
 
 
-def _template_key() -> str:
-    section = SKILL_MD.read_text(encoding="utf-8").split(
-        "# 训记 Agent 个人模版 Skill", 1
-    )[1]
-    match = re.search(r"Authorization\s*[:：]\s*(?:`)?Bearer\s+([^\s`]+)", section, re.I)
-    if not match:
-        raise RuntimeError("Dedicated Agent-template credential not found")
-    return match.group(1)
-
-
-def _request(endpoint: str, payload: dict) -> dict:
-    request = urllib.request.Request(
-        TRAINS_BASE + endpoint,
-        data=json.dumps(payload, ensure_ascii=False).encode("utf-8"),
-        headers={
-            "Authorization": "Bearer " + _template_key(),
-            "Content-Type": "application/json",
-            "Accept-Encoding": "gzip",
-            "User-Agent": "training-agent-templates/1.0",
-        },
-        method="POST",
-    )
-    for attempt in range(2):
-        with urllib.request.urlopen(request, timeout=45) as response:
-            body = _decode(response.read(), response.headers.get("Content-Encoding"))
-        if not _is_rate_limited(body):
-            if body.get("success") is False or body.get("error"):
-                raise RuntimeError(json.dumps(body, ensure_ascii=False))
-            return body
-        delay = _retry_after(body) + 0.5
-        if attempt or delay > 60:
-            raise RuntimeError("Rate limited; retry this same request after the server interval")
-        time.sleep(delay)
-    raise RuntimeError("No response")
-
-
 def snapshot() -> dict:
-    body = _request("/api_agent_templates_sync_for_llm_v2", {})
-    if "templates" not in body or "template_versions" not in body:
-        raise RuntimeError("Unexpected template snapshot; no writes performed")
-    OUT.mkdir(parents=True, exist_ok=True)
-    (OUT / "agent_templates_current.json").write_text(
-        json.dumps(body, ensure_ascii=False, indent=2), encoding="utf-8", newline="\n"
-    )
+    body = _post("templates/sync", {"template_versions": {}})["res"]
+    if not isinstance(body.get("templates"), list) or "template_versions" not in body:
+        raise RuntimeError("Unexpected template snapshot")
+    save_json(OUT / "agent_templates_current.json", body)
     return body
 
 
@@ -79,7 +38,7 @@ def validate(payload: dict, current: dict) -> None:
         raise ValueError("Unexpected Agent folder limit")
     if not upserts and not deletes:
         raise ValueError("Empty mutation")
-    if len(upserts) > 14 or len(deletes) > 14:
+    if max(len(upserts), len(deletes)) > limits["templates_per_folder"]:
         raise ValueError("Mutation exceeds operation limit")
     existing = {str(t["template_id"]): t for t in current["templates"]}
     versions = {str(k): v for k, v in current["template_versions"].items()}
@@ -99,7 +58,12 @@ def validate(payload: dict, current: dict) -> None:
     if len(deleted) != len(deletes):
         raise ValueError("Duplicate deletion")
     catalog = json.loads((OUT / "catalog.json").read_text(encoding="utf-8"))
-    names = {m["name"] for m in catalog["res"]["movements"]}
+    official = {m["name"] for m in catalog["res"]["movements"]}
+    custom = current.get("custom_movements", catalog["res"].get("custom_movements", []))
+    names = official | {m["name"] for m in custom}
+    custom_ids = {(m["name"], m["key"]) for m in custom}
+    known = {(m["label"], m["key"]) for t in existing.values() for m in t["movement"]}
+
     creates = 0
     seen = set()
     for item in upserts:
@@ -129,18 +93,16 @@ def validate(payload: dict, current: dict) -> None:
         for movement in movements:
             label = movement["label" if native else "name"]
             if label not in names:
-                raise ValueError("Unknown official movement: " + label)
-            if native:
-                # Keys are folder-wide movement identifiers; a movement may be added to
-                # another template once its key was read back from any snapshot in
-                # this folder. Unknown labels still fail this check.
-                known = {
-                    m["label"]: m["key"]
-                    for template in existing.values()
-                    for m in template["movement"]
-                }
-                if known.get(label) != movement.get("key"):
-                    raise ValueError("Native movement identity differs from snapshot")
+                raise ValueError("Unknown movement: " + label)
+            pair = (label, movement.get("key"))
+            if native and pair not in known | custom_ids:
+                raise ValueError("Native movement identity differs from snapshot")
+            if not native and movement.get("key") and pair not in custom_ids | known and not any(
+                    (m["name"], m.get("key")) == pair for m in catalog["res"]["movements"]):
+                raise ValueError("Movement key does not match catalog")
+            if not native and not movement.get("key") and label in official and any(
+                    m["name"] == label for m in custom):
+                raise ValueError("Ambiguous movement name, supply its key")
             sets = movement.get("sets", [])
             if not 1 <= len(sets) <= limits["sets_per_movement"]:
                 raise ValueError("Set limit exceeded")
@@ -173,7 +135,7 @@ def main() -> None:
         return
     payload = json.loads(args.payload.read_text(encoding="utf-8"))
     validate(payload, current)
-    result = _request("/api_agent_templates_mutate_for_llm_v1", payload)
+    result = _post("templates/mutate", payload)["res"]
     if "applied" not in result:
         raise RuntimeError("Unexpected mutation response; inspect before retrying")
     (OUT / "agent_templates_last_mutation.json").write_text(

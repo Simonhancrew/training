@@ -22,7 +22,7 @@ import sys
 import time
 from pathlib import Path
 
-from xunji_api import ROOT, fetch_day, mask, _key
+from xunji_api import ROOT, fetch_day, save_json
 
 RAW_DIR = ROOT / "data"
 DATA_DIR = ROOT / "report" / "_generated"
@@ -55,10 +55,18 @@ def load_or_fetch(day: str, force: bool = False) -> dict:
     body = fetch_day(day, full=FULL)
     res = body.get("res")
     if not isinstance(res, dict) or not isinstance(res.get("trains"), list):
-        raise RuntimeError("API did not return a training list: " + json.dumps(body, ensure_ascii=False)[:400])
-    if res.get("truncated"):
-        raise RuntimeError("API returned truncated records; not cached")
-    p.write_text(json.dumps(body, ensure_ascii=False, indent=2), encoding="utf-8")
+        raise RuntimeError("Missing training list")
+    if res.get("datestr", day) != day or res.get("include_full_data") is False:
+        raise RuntimeError("Unexpected date or incomplete mode")
+    trains = res["trains"]
+    if res.get("truncated") or any(t.get("truncated") or t.get("datestr") != day or
+            any(m.get("truncated") for m in t["movements"]) for t in trains):
+        raise RuntimeError("Unexpected date or truncated records, cache preserved")
+    if p.exists():
+        previous = trains_of(json.loads(p.read_text(encoding="utf-8")))
+        if {str(t["localid"]) for t in previous} - {str(t["localid"]) for t in trains}:
+            raise RuntimeError("Remote session missing, review before replacing local history")
+    save_json(p, body)
     return body
 
 
@@ -82,7 +90,8 @@ def load_catalog_types() -> dict[str, str]:
     except json.JSONDecodeError:
         return {}
     out: dict[str, str] = {}
-    for m in body.get("res", {}).get("movements") or []:
+    catalog = body.get("res", {})
+    for m in (catalog.get("movements") or []) + (catalog.get("custom_movements") or []):
         name = (m.get("name") or "").strip()
         typ = (m.get("type") or "").strip()
         if name and typ and name not in out:
@@ -141,7 +150,8 @@ def body_part(name: str | None, inline_type: str | None) -> str:
             p = DATA_DIR / "catalog.json"
             if p.exists():
                 body = json.loads(p.read_text(encoding="utf-8"))
-                for m in body.get("res", {}).get("movements") or []:
+                catalog = body.get("res", {})
+                for m in (catalog.get("movements") or []) + (catalog.get("custom_movements") or []):
                     n, typ = (m.get("name") or "").strip(), (m.get("type") or "").strip()
                     if n and typ:
                         CATALOG_NAMES.append((n, typ))
@@ -302,8 +312,6 @@ def main() -> int:
     if end < start:
         ap.error("end before start")
 
-    if not args.offline:
-        print(f"key {mask(_key())}")
     print(f"range {start} .. {end} ({(end - start).days + 1} days)")
 
     DATA_DIR.mkdir(parents=True, exist_ok=True)

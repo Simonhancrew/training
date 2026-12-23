@@ -81,6 +81,7 @@ $py = "$env:USERPROFILE\.local\bin\python3.12.exe"
 | `scripts/fetch_catalog.py` | 读取动作目录，供按动作统计时补充部位信息 |
 | `scripts/fetch_body.py` | 分页读取身体数据 |
 | `scripts/fetch_nutrition.py` | 读取饮食明细 |
+| `scripts/training_trends.py` | 直接读取本地日记录和配对复盘生成[历史动作、力量、容量与趋势报告](../report/README.md#离线趋势报告) |
 | `scripts/report.py` | 从缓存生成汇总 Markdown 和 `stats.json` |
 
 ## Git 白名单

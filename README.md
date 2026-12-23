@@ -4,6 +4,17 @@
 
 本仓库记录个人训练计划、实际完成情况和周期复盘。通过每周对照训练表现与恢复情况，调整下一阶段的负荷、组数和动作选择。
 
+## 目录与职责
+
+| 要查什么 | 入口 |
+|---|---|
+| 动作、器械、历史别名和周量配置 | [config 维护指南](config/README.md) · [动作要求](docs/exercise-requirements.md) |
+| 长期偏好和规则 | [docs 分工表](docs/README.md#规则维护位置) |
+| 周期目标、当周处方 | [plan 计划索引](plan/README.md) |
+| 每天的训记原始数据 | [data](data/) 下按年、月、日保存 JSON |
+| 周复盘、周期评估与自动分析 | [report](report/README.md) · [力量、容量与趋势报告](report/README.md#离线趋势报告) · [关节反馈](report/health/joint-history.md) |
+| 同步、校验、打卡与统计 | [scripts](scripts/) · [运行说明](docs/xunji-data.md) |
+
 ## 训练与复盘
 
 每周保留一份正式计划。计划页按动作列出每组目标，手机页用于现场打卡，复盘页保存实际表现与调整原因。周中只调整剩余课次。周日训练或休息结束后，汇总全周数据并完成复盘，再制定下一周计划。

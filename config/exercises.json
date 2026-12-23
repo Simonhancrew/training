@@ -1,0 +1,488 @@
+[
+  {
+    "name": "上斜",
+    "match": [
+      "上斜哑铃卧推",
+      "上斜杠铃卧推",
+      "上斜卧推"
+    ],
+    "primary": "胸",
+    "secondary": [
+      "肩",
+      "三头"
+    ],
+    "pattern": "斜向推",
+    "watch": [
+      "肩",
+      "肘",
+      "腕"
+    ],
+    "equipment": "incline"
+  },
+  {
+    "name": "平板",
+    "match": [
+      "停顿卧推",
+      "平板卧推",
+      "平板杠铃卧推",
+      "杠铃卧推"
+    ],
+    "primary": "胸",
+    "secondary": [
+      "肩",
+      "三头"
+    ],
+    "pattern": "水平推",
+    "watch": [
+      "肩",
+      "肘",
+      "腕"
+    ],
+    "equipment": "free_weights"
+  },
+  {
+    "name": "双杠",
+    "match": [
+      "双杠臂屈伸"
+    ],
+    "primary": "胸",
+    "secondary": [
+      "肩",
+      "三头"
+    ],
+    "pattern": "双杠推",
+    "watch": [
+      "肩",
+      "肘",
+      "腕"
+    ],
+    "equipment": "assisted"
+  },
+  {
+    "name": "俯卧撑",
+    "match": [
+      "俯卧撑"
+    ],
+    "primary": "胸",
+    "secondary": [
+      "肩",
+      "三头"
+    ],
+    "pattern": "水平推",
+    "watch": [
+      "肩",
+      "肘",
+      "腕"
+    ],
+    "equipment": "pushup"
+  },
+  {
+    "name": "夹胸",
+    "match": [
+      "夹胸",
+      "绳索飞鸟"
+    ],
+    "primary": "胸",
+    "secondary": [
+      "肩"
+    ],
+    "pattern": "水平内收",
+    "watch": [
+      "肩"
+    ],
+    "equipment": "machine"
+  },
+  {
+    "name": "悍马划船",
+    "match": [
+      "悍马机划船",
+      "悍马水平划船",
+      "悍马划船",
+      "悍马机水平划船"
+    ],
+    "primary": "背",
+    "secondary": [
+      "二头",
+      "肩"
+    ],
+    "pattern": "水平拉",
+    "watch": [
+      "肩",
+      "肘",
+      "腕"
+    ],
+    "equipment": "hammer_row"
+  },
+  {
+    "name": "自由划船",
+    "match": [
+      "杠铃划船",
+      "哑铃划船",
+      "潘德雷划船"
+    ],
+    "primary": "背",
+    "secondary": [
+      "二头",
+      "肩"
+    ],
+    "pattern": "水平拉",
+    "watch": [
+      "肩",
+      "肘",
+      "腕"
+    ],
+    "equipment": "free_weights"
+  },
+  {
+    "name": "绳索划船",
+    "match": [
+      "绳索划船",
+      "坐姿划船"
+    ],
+    "primary": "背",
+    "secondary": [
+      "二头",
+      "肩"
+    ],
+    "pattern": "水平拉",
+    "watch": [
+      "肩",
+      "肘",
+      "腕"
+    ],
+    "equipment": "handle"
+  },
+  {
+    "name": "器械划船",
+    "match": [
+      "胸托划船",
+      "器械划船"
+    ],
+    "primary": "背",
+    "secondary": [
+      "二头",
+      "肩"
+    ],
+    "pattern": "水平拉",
+    "watch": [
+      "肩",
+      "肘",
+      "腕"
+    ],
+    "equipment": "supported_row"
+  },
+  {
+    "name": "高位下拉",
+    "match": [
+      "高位下拉",
+      "对握下拉"
+    ],
+    "primary": "背",
+    "secondary": [
+      "二头"
+    ],
+    "pattern": "垂直拉",
+    "watch": [
+      "肩",
+      "肘",
+      "腕"
+    ],
+    "equipment": "handle"
+  },
+  {
+    "name": "引体",
+    "match": [
+      "引体向上"
+    ],
+    "primary": "背",
+    "secondary": [
+      "二头"
+    ],
+    "pattern": "垂直拉",
+    "watch": [
+      "肩",
+      "肘",
+      "腕"
+    ],
+    "equipment": "assisted"
+  },
+  {
+    "name": "轮换背部",
+    "match": [
+      "大剪刀",
+      "直臂下压"
+    ],
+    "primary": "背",
+    "secondary": [],
+    "pattern": "肩伸",
+    "watch": [
+      "肩"
+    ],
+    "equipment": "pullover"
+  },
+  {
+    "name": "推举",
+    "match": [
+      "严格推举",
+      "实力推",
+      "杠铃推举",
+      "哑铃推举"
+    ],
+    "primary": "肩",
+    "secondary": [
+      "三头"
+    ],
+    "pattern": "垂直推",
+    "watch": [
+      "肩",
+      "肘",
+      "腕"
+    ],
+    "equipment": "overhead"
+  },
+  {
+    "name": "中束",
+    "match": [
+      "侧平举"
+    ],
+    "primary": "肩",
+    "secondary": [],
+    "pattern": "肩外展",
+    "watch": [
+      "肩"
+    ],
+    "equipment": "raise"
+  },
+  {
+    "name": "后束",
+    "match": [
+      "反向飞鸟",
+      "后束飞鸟"
+    ],
+    "primary": "肩",
+    "secondary": [
+      "背"
+    ],
+    "pattern": "水平外展",
+    "watch": [
+      "肩"
+    ],
+    "equipment": "handle"
+  },
+  {
+    "name": "屈膝",
+    "match": [
+      "腿弯举",
+      "北欧挺"
+    ],
+    "primary": "腘绳肌",
+    "secondary": [],
+    "pattern": "屈膝",
+    "watch": [
+      "膝"
+    ],
+    "equipment": "fixed_machine"
+  },
+  {
+    "name": "二头",
+    "match": [
+      "弯举"
+    ],
+    "primary": "二头",
+    "secondary": [],
+    "pattern": "屈肘",
+    "watch": [
+      "肘",
+      "腕"
+    ],
+    "equipment": "curl"
+  },
+  {
+    "name": "三头",
+    "match": [
+      "绳索下压",
+      "三头下压",
+      "臂屈伸"
+    ],
+    "primary": "三头",
+    "secondary": [],
+    "pattern": "伸肘",
+    "watch": [
+      "肘",
+      "腕"
+    ],
+    "equipment": "handle"
+  },
+  {
+    "name": "蹲主项",
+    "match": [
+      "前蹲",
+      "后蹲",
+      "杠铃深蹲",
+      "颈前深蹲"
+    ],
+    "primary": "股四头",
+    "secondary": [
+      "臀"
+    ],
+    "pattern": "蹲",
+    "watch": [
+      "膝",
+      "下背"
+    ],
+    "equipment": "squat"
+  },
+  {
+    "name": "单腿",
+    "match": [
+      "保加利亚蹲",
+      "分腿蹲"
+    ],
+    "primary": "股四头",
+    "secondary": [
+      "臀"
+    ],
+    "pattern": "单腿蹲",
+    "watch": [
+      "膝"
+    ],
+    "equipment": "single_leg"
+  },
+  {
+    "name": "腿举",
+    "match": [
+      "腿举",
+      "哈克深蹲"
+    ],
+    "primary": "股四头",
+    "secondary": [
+      "臀"
+    ],
+    "pattern": "膝伸与髋伸",
+    "watch": [
+      "膝"
+    ],
+    "equipment": "fixed_machine"
+  },
+  {
+    "name": "腿屈伸",
+    "match": [
+      "腿屈伸"
+    ],
+    "primary": "股四头",
+    "secondary": [],
+    "pattern": "伸膝",
+    "watch": [
+      "膝"
+    ],
+    "equipment": "fixed_machine"
+  },
+  {
+    "name": "主要髋铰链",
+    "match": [
+      "RDL",
+      "罗马尼亚硬拉"
+    ],
+    "primary": "腘绳肌",
+    "secondary": [
+      "臀"
+    ],
+    "pattern": "髋铰链",
+    "watch": [
+      "下背",
+      "腕"
+    ],
+    "equipment": "rdl"
+  },
+  {
+    "name": "地面硬拉",
+    "match": [
+      "硬拉"
+    ],
+    "primary": "后链",
+    "secondary": [
+      "臀",
+      "腘绳肌",
+      "股四头"
+    ],
+    "pattern": "地面拉",
+    "watch": [
+      "下背",
+      "膝",
+      "腕"
+    ],
+    "equipment": "deadlift"
+  },
+  {
+    "name": "臀推",
+    "match": [
+      "臀冲",
+      "臀推"
+    ],
+    "primary": "臀",
+    "secondary": [
+      "腘绳肌"
+    ],
+    "pattern": "髋伸",
+    "watch": [
+      "下背"
+    ],
+    "equipment": "hip_thrust"
+  },
+  {
+    "name": "挺身",
+    "match": [
+      "山羊挺身",
+      "罗马椅背伸"
+    ],
+    "primary": "后链",
+    "secondary": [
+      "臀",
+      "腘绳肌"
+    ],
+    "pattern": "髋伸",
+    "watch": [
+      "下背"
+    ],
+    "equipment": "extension"
+  },
+  {
+    "name": "小腿",
+    "match": [
+      "提踵"
+    ],
+    "primary": "小腿",
+    "secondary": [],
+    "pattern": "跖屈",
+    "watch": [
+      "跟腱"
+    ],
+    "equipment": "calf"
+  },
+  {
+    "name": "内收",
+    "match": [
+      "髋内收"
+    ],
+    "primary": "髋内收",
+    "secondary": [],
+    "pattern": "髋内收",
+    "watch": [
+      "髋"
+    ],
+    "equipment": "fixed_machine"
+  },
+  {
+    "name": "外展",
+    "match": [
+      "髋外展"
+    ],
+    "primary": "髋外展",
+    "secondary": [],
+    "pattern": "髋外展",
+    "watch": [
+      "髋"
+    ],
+    "equipment": "fixed_machine"
+  }
+]

@@ -8,6 +8,11 @@
 !/AGENTS.md
 !/README.md
 !/pyproject.toml
+!/config/README.md
+!/config/equipment.json
+!/config/exercises.json
+!/config/movement-aliases.json
+!/config/training-rules.json
 !/data/**/*.json
 !/scripts/**/*.py
 !/plan/**/*.md

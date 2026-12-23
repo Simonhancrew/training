@@ -8,30 +8,16 @@ import re
 import subprocess
 import tempfile
 
+from exercise_catalog import Catalog, classify
 from week_checklist import parse, WORK
 from xunji_templates import validate as validate_templates
 
 ROOT = Path(__file__).resolve().parents[1]
-RULES = ROOT / "docs/exercise-requirements.md"
 RECOVERY = {
     "滚压": "滚压|泡沫轴", "拉伸": "拉伸|轻伸", "髋": "转髋|蚌式|髋外展|髋内收",
     "肩袖": "肩外旋|肩袖", "肩胛": "前锯肌|墙滑", "前臂": "前臂旋|翻掌",
     "足底": "足弓|短足|足趾", "脊柱": "开书|胸椎|猫牛", "踝": "踝背屈|抬脚尖", "单腿": "单腿", "核心": "死虫|鸟狗|抗旋|Pallof",
 }
-
-
-def rules():
-    result = {}
-    for line in RULES.read_text(encoding="utf8").splitlines():
-        cells = [v.strip() for v in line.strip("|").split("|")]
-        if len(cells) == 5 and cells[2].isdigit():
-            key, muscle, minimum, days, words = cells
-            if key in result or not words:
-                raise ValueError("重复或空的动作规则 " + key)
-            result[key] = (muscle, int(minimum), int(days), words.split("、"))
-    if not {"平板", "俯卧撑", "双杠", "主要髋铰链", "蹲主项", "二头", "三头"} <= result.keys():
-        raise ValueError("缺少动作规则")
-    return result
 
 
 def valid_rpe(value):
@@ -88,10 +74,11 @@ def check(path, baseline=None, today=None):
         if protected(previous) - protected(data):
             errors.append("已完成或跳过的记录发生变化，请核对原处方与实际值")
     text = "\n".join(data["lines"])
-    table = rules()
+    catalog = Catalog()
+    table = catalog.table
     counts, done = Counter(), Counter()
     by_day = defaultdict(Counter)
-    arms = Counter()
+    individual = Counter()
     main_effort = defaultdict(list)
     hinges = set()
     recovery = []
@@ -120,12 +107,11 @@ def check(path, baseline=None, today=None):
                 ytwl[period].append(letter[1])
             if kind not in WORK:
                 continue
-            group = next((k for k, (_, _, _, words) in table.items()
-                          if any(w.casefold() in name.casefold() for w in words)), None)
+            group = classify(name, table)
             if group is None:
-                errors.append(f"第 {line+1} 行未归类动作 {name}，补充动作表")
+                errors.append(f"第 {line+1} 行未归类动作 {name}，核对 config/exercises.json")
                 continue
-            muscle = table[group][0]
+            muscle = table[group].primary
             if muscle in ("胸", "肩") and mark == "[ ]" and ytwl[period] != list("YTWL"):
                 warnings[f"YTWL-{date}-{period}"] = "胸肩训练前按顺序单列 Y、T、W、L 四式准备"
             if mark == "[x]":
@@ -136,12 +122,12 @@ def check(path, baseline=None, today=None):
             if mark == "[-]" or (kind == "选做" and mark != "[x]"):
                 continue
             by_day[group][date] += 1
-            if group in ("二头", "三头"):
-                arms[date, name] += 1
-            if group in ("主要髋铰链", "地面硬拉"):
+            if group in catalog.per_exercise:
+                individual[date, name, group] += 1
+            if group in catalog.hinges:
                 hinges.add(name)
             if mark == "[ ]" and kind in ("工作", "顶组"):
-                if group in ("蹲主项", "主要髋铰链", "地面硬拉", "推举", "平板"):
+                if group in catalog.main_lifts:
                     values = re.findall(r"\d+(?:\.\d+)?", cells[6])
                     if values:
                         main_effort[date, name].append(float(values[-1]))
@@ -151,23 +137,24 @@ def check(path, baseline=None, today=None):
             warnings["蹲推分日"] = f"{date} 蹲与卧推同日"
     for group, (_, minimum, days, _) in table.items():
         freq = by_day[group].copy()
-        if group == "主要髋铰链":
-            freq.update(by_day["地面硬拉"])
+        if group == catalog.hinges[0]:
+            for alternative in catalog.hinges[1:]:
+                freq.update(by_day[alternative])
         if sum(v >= minimum for v in freq.values()) < days:
             warnings[group] = f"要求至少 {days} 天，每次至少 {minimum} 组"
     for (date, name), targets in main_effort.items():
         if not 7.5 <= max(targets) <= 8.5:
             warnings["强度-" + name] = f"{date} 主项目标偏离 RPE 8，核实是否技术或减载课"
-    if len(by_day["平板"]) > 2:
-        warnings["平板频率"] = "平板卧推超过两天，复核推类恢复"
-    for group in ("平板", "上斜", "双杠", "夹胸"):
-        if any(v > 4 for v in by_day[group].values()):
-            warnings[group] = "单次超过四组，复核胸部周量"
-    if len(hinges) > 1 or len(by_day["主要髋铰链"].keys() | by_day["地面硬拉"].keys()) > 1:
+    for group, limit in catalog.weekly.items():
+        if "review_above_days" in limit and len(by_day[group]) > limit["review_above_days"]:
+            warnings[group + "频率"] = f"{group}超过 {limit['review_above_days']} 天，复核恢复"
+        if "review_above_sets" in limit and any(v > limit["review_above_sets"] for v in by_day[group].values()):
+            warnings[group] = f"单次超过 {limit['review_above_sets']} 组，复核周量"
+    if len(hinges) > 1 or len({day for group in catalog.hinges for day in by_day[group]}) > 1:
         warnings["主拉频率"] = "多种或多日主拉，复核下背恢复"
-    for (date, name), n in arms.items():
-        if n < 4:
-            warnings[name] = f"{date} 直接手臂训练只有 {n} 组"
+    for (date, name, group), n in individual.items():
+        if n < table[group].minimum:
+            warnings[name] = f"{date} {group}直接训练只有 {n} 组"
     for group, pattern in RECOVERY.items():
         if not any(re.search(pattern, name) for name in recovery):
             warnings["恢复-" + group] = "周三缺少" + group

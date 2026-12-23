@@ -1,0 +1,140 @@
+{
+  "weekly": {
+    "上斜": {
+      "min_sets": 3,
+      "min_days": 1,
+      "review_above_sets": 4
+    },
+    "平板": {
+      "min_sets": 3,
+      "min_days": 2,
+      "review_above_sets": 4,
+      "review_above_days": 2
+    },
+    "双杠": {
+      "min_sets": 3,
+      "min_days": 1,
+      "review_above_sets": 4
+    },
+    "俯卧撑": {
+      "min_sets": 3,
+      "min_days": 1
+    },
+    "夹胸": {
+      "min_sets": 3,
+      "min_days": 1,
+      "review_above_sets": 4
+    },
+    "悍马划船": {
+      "min_sets": 3,
+      "min_days": 1
+    },
+    "自由划船": {
+      "min_sets": 3,
+      "min_days": 1
+    },
+    "绳索划船": {
+      "min_sets": 3,
+      "min_days": 1
+    },
+    "器械划船": {
+      "min_sets": 3,
+      "min_days": 1
+    },
+    "高位下拉": {
+      "min_sets": 3,
+      "min_days": 1
+    },
+    "引体": {
+      "min_sets": 3,
+      "min_days": 1
+    },
+    "轮换背部": {
+      "min_sets": 0,
+      "min_days": 0
+    },
+    "推举": {
+      "min_sets": 1,
+      "min_days": 1
+    },
+    "中束": {
+      "min_sets": 1,
+      "min_days": 1
+    },
+    "后束": {
+      "min_sets": 1,
+      "min_days": 1
+    },
+    "屈膝": {
+      "min_sets": 1,
+      "min_days": 1
+    },
+    "二头": {
+      "min_sets": 4,
+      "min_days": 1
+    },
+    "三头": {
+      "min_sets": 4,
+      "min_days": 1
+    },
+    "蹲主项": {
+      "min_sets": 1,
+      "min_days": 1
+    },
+    "单腿": {
+      "min_sets": 0,
+      "min_days": 0
+    },
+    "腿举": {
+      "min_sets": 1,
+      "min_days": 1
+    },
+    "腿屈伸": {
+      "min_sets": 1,
+      "min_days": 1
+    },
+    "主要髋铰链": {
+      "min_sets": 1,
+      "min_days": 1
+    },
+    "地面硬拉": {
+      "min_sets": 0,
+      "min_days": 0
+    },
+    "臀推": {
+      "min_sets": 3,
+      "min_days": 1
+    },
+    "挺身": {
+      "min_sets": 3,
+      "min_days": 1
+    },
+    "小腿": {
+      "min_sets": 1,
+      "min_days": 1
+    },
+    "内收": {
+      "min_sets": 1,
+      "min_days": 1
+    },
+    "外展": {
+      "min_sets": 1,
+      "min_days": 1
+    }
+  },
+  "main_lifts": [
+    "蹲主项",
+    "主要髋铰链",
+    "地面硬拉",
+    "推举",
+    "平板"
+  ],
+  "per_exercise": [
+    "二头",
+    "三头"
+  ],
+  "hinges": [
+    "主要髋铰链",
+    "地面硬拉"
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "profiles": {
+    "incline": {
+      "note": "哑铃每手，杠铃总重，器械同机",
+      "rank_weight": true
+    },
+    "free_weights": {
+      "note": "杠铃总重，哑铃每手",
+      "rank_weight": true
+    },
+    "assisted": {
+      "note": "自重、助力和负重分列",
+      "rank_weight": false
+    },
+    "pushup": {
+      "note": "自重或附加负重",
+      "rank_weight": false
+    },
+    "machine": {
+      "note": "同机同档",
+      "rank_weight": true
+    },
+    "hammer_row": {
+      "note": "水平划船两侧合计，其他机型另核",
+      "rank_weight": true
+    },
+    "handle": {
+      "note": "同机同握把",
+      "rank_weight": true
+    },
+    "supported_row": {
+      "note": "Newtech 与其他机型分列",
+      "rank_weight": true
+    },
+    "pullover": {
+      "note": "大剪刀单列，同机比较",
+      "rank_weight": true
+    },
+    "overhead": {
+      "note": "杠铃总重，哑铃每手，器械同机",
+      "rank_weight": true
+    },
+    "raise": {
+      "note": "哑铃每手或同机档位",
+      "rank_weight": true
+    },
+    "fixed_machine": {
+      "note": "同机同设置",
+      "rank_weight": true
+    },
+    "curl": {
+      "note": "哑铃每手，杠铃总重",
+      "rank_weight": true
+    },
+    "squat": {
+      "note": "杠铃总重，酒杯蹲按单只",
+      "rank_weight": true
+    },
+    "single_leg": {
+      "note": "核对单手或双手",
+      "rank_weight": true
+    },
+    "rdl": {
+      "note": "杠铃总重，哑铃每手，单腿另列",
+      "rank_weight": true
+    },
+    "deadlift": {
+      "note": "直杆、六角杠与站距分列",
+      "rank_weight": true
+    },
+    "hip_thrust": {
+      "note": "同机核对挂片与空载",
+      "rank_weight": true
+    },
+    "extension": {
+      "note": "自重或抱片",
+      "rank_weight": false
+    },
+    "calf": {
+      "note": "同机同站姿",
+      "rank_weight": true
+    }
+  },
+  "barbell_lifts": [
+    "严格推举",
+    "停顿卧推",
+    "前蹲",
+    "双腿 RDL",
+    "后蹲",
+    "平板杠铃卧推",
+    "杠铃卧推",
+    "杠铃深蹲",
+    "杠铃罗马尼亚硬拉",
+    "相扑硬拉",
+    "硬拉",
+    "站姿杠铃推举"
+  ],
+  "trend_only": [
+    "深蹲"
+  ],
+  "models": {
+    "杠铃": {
+      "load_basis": "总重",
+      "increment_kg": null
+    },
+    "哑铃": {
+      "load_basis": "每手",
+      "increment_kg": null
+    },
+    "悍马水平划船": {
+      "load_basis": "两侧合计",
+      "increment_kg": null
+    },
+    "Newtech 胸托划船": {
+      "load_basis": "同机档位",
+      "increment_kg": null
+    },
+    "大剪刀": {
+      "load_basis": "同机另记",
+      "increment_kg": null
+    },
+    "臀冲架": {
+      "load_basis": "同机核对空载和挂片",
+      "increment_kg": null
+    },
+    "辅助双杠": {
+      "load_basis": "助力",
+      "increment_kg": null
+    },
+    "辅助引体": {
+      "load_basis": "助力",
+      "increment_kg": null
+    }
+  }
+}

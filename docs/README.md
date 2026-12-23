@@ -6,10 +6,26 @@
 
 [个人训练档案](training-profile.md)确定时间与反馈背景，[动作要求](exercise-requirements.md)核对覆盖和组数，[编排规则](programming-rules.md)说明周日流程与交付校验。[训练周时间线](../plan/weeks/README.md)是正式计划与实练的入口。
 
+## 规则维护位置
+
+同一条规则只在下表对应的文件中修改，其他页面引用该处。研究笔记保留证据和示例，历史复盘保留当时的判断。
+
+| 需要更新的内容 | 维护位置 |
+|---|---|
+| 个人目标、时间、器械偏好与既往反馈 | [个人档案](training-profile.md) |
+| 动作分类、覆盖频率、计重和历史别名 | [配置维护指南](../config/README.md) |
+| 动作轮换、周量解释与配置表格 | [动作要求](exercise-requirements.md) |
+| 周内排课、动作顺序、准备活动、记录与交付 | [编排规则](programming-rules.md) |
+| 强度、加重、减量和恢复判断 | [每周复盘](weekly-review.md#渐进决策表) |
+| 周期目标、阶段方向和验收标准 | [当前长周期](../plan/README.md#当前状态) |
+| 当周逐组目标、预算、例外和实际反馈 | [时间线](../plan/weeks/README.md)中的计划和配对复盘分别维护 |
+
 ## 按问题查资料
 
 | 我想知道 | 先查 | 再查 |
 |---|---|---|
+| 查最近四场、各次数段表现和协同训练量 | [离线分析](../report/README.md#离线趋势报告) | [动作映射与计重](exercise-requirements.md#实练分类与协同参与) |
+| 哪些动作曾引发不适 | [关节反馈时间线](../report/health/joint-history.md) | [个人档案](training-profile.md) |
 | 修改后要复查哪些内容 | [一致性复核](programming-rules.md#修改后的一致性复核) | [仓库规则](../AGENTS.md#consistency-review-after-every-change) |
 | 计划、打卡和复盘分别写什么 | [周计划与实练记录](programming-rules.md#周计划与实练记录) | [周复盘模板](../report/templates/week-review.md) |
 | 下一次加重量、次数还是组数 | [渐进决策表](weekly-review.md#渐进决策表) | [渐进研究与适用条件](references.md#渐进超负荷与加重时机) |

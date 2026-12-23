@@ -10,6 +10,8 @@
 
 | 我想知道 | 先查 | 再查 |
 |---|---|---|
+| 修改后要复查哪些内容 | [一致性复核](programming-rules.md#修改后的一致性复核) | [仓库规则](../AGENTS.md#consistency-review-after-every-change) |
+| 计划、打卡和复盘分别写什么 | [周计划与实练记录](programming-rules.md#周计划与实练记录) | [周复盘模板](../report/templates/week-review.md) |
 | 下一次加重量、次数还是组数 | [渐进决策表](weekly-review.md#渐进决策表) | [渐进研究与适用条件](references.md#渐进超负荷与加重时机) |
 | 周量够不够，力量和增肌如何兼顾 | [按目标评估](weekly-review.md#按目标评估) | [综述与立场声明](references.md#系统综述荟萃分析和立场声明) |
 | RDL、相扑硬拉与器械臀推怎样搭配 | [髋伸选项](hip-extension-and-effort.md) | [研究与适用范围](hip-extension-and-effort.md#研究与适用范围) |

@@ -5,16 +5,24 @@ import json
 import re
 from pathlib import Path
 
+from plan_layout import TABLE, expand, review_path
+
 HEADER = '完成 动作 类型 组次 计划kg 次数或时长 目标RPE 休息 实做kg 实做次数或时长 实际RPE'.split()
 WORK = {'工作', '选做', '顶组', '回退'}
 DAYS = '一二三四五六日'
 
 
-def parse(path):
+def parse(path, review=None):
     start = dt.date.fromisoformat(path.name[:10])
     if start.weekday():
         raise ValueError('文件名日期必须为周一')
     lines = path.read_text(encoding='utf-8').splitlines()
+    compact = TABLE in lines
+    if compact:
+        source = review_path(path)
+        if review is None and source.is_file():
+            review = source.read_text(encoding='utf-8')
+        lines = expand(lines, review, start)
     days, budgets, groups = [], {}, {}
     active = False
     day = part = None
@@ -58,7 +66,7 @@ def parse(path):
             i, total = map(int, group.split('/'))
             key = (day['date'], part, name, kind)
             groups.setdefault(key, []).append((i,total))
-            day['counts'][0] += kind in WORK
+            day['counts'][0] += kind in WORK and not (compact and cells[4] == '计划外')
             day['counts'][1] += kind == '控制'
             day['rows'].append([index,part,cells])
         elif day and line.strip():
@@ -73,7 +81,7 @@ def parse(path):
     for d in days:
         if not d['rows'] or d['counts'] != budgets.get(d['date'][5:]):
             raise ValueError(f"{d['title']} 缺打卡行或组数与周历不符 {d['counts']}")
-    return dict(lines=lines, days=days, name=path.stem)
+    return dict(lines=lines, days=days, name=path.stem, compact=compact)
 
 
 def main():
@@ -115,7 +123,7 @@ input[type=checkbox]{width:24px;height:24px;accent-color:#087863;vertical-align:
 label{cursor:pointer;font-weight:600}p,small{font-size:14px;color:#415e5d}p{margin:6px 0}
 progress{width:100%;accent-color:#087863;height:7px}#message{font-size:12px}summary{cursor:pointer}
 </style>
-<header><div class="top"><h1 id="title"></h1><button id="save">导出打卡表</button></div><nav></nav>
+<header><div class="top"><h1 id="title"></h1><button id="save">导出复盘记录</button></div><nav></nav>
 <div id="status"></div><progress></progress><div id="message"></div></header>
 <details><summary>使用说明与周目标</summary><div id="intro"></div></details><main></main>
 <script>
@@ -137,8 +145,10 @@ function update(write){
 for(let d of data.days){
  let b=add(el('nav'),'button',d.title.slice(0,2));b.onclick=()=>show(d);
  for(let r of d.rows){
-  let c=r[2];r[3]=JSON.stringify([d.date,r[1],...c.slice(1,8)]);
-  state[r[3]]??=[c[0],...c.slice(8)];
+  const c=r[2], oldKey=JSON.stringify([d.date,r[1],...c.slice(1,8)]);
+  // The total can grow when a review adds extra sets. Keep earlier check-ins.
+  r[3]=JSON.stringify([d.date,r[1],c[1],c[2],c[3].split('/')[0],...c.slice(4,8)]);
+  state[r[3]]??=state[oldKey]??[c[0],...c.slice(8)];
  }
 }
 function show(d){
@@ -163,10 +173,19 @@ function show(d){
  update(false);window.scrollTo(0,0)
 }
 el('#save').onclick=()=>{
- let lines=[...data.lines];
+ let lines=['## 逐组记录'], section='';
  for(let d of data.days)for(let [idx,part,c,id] of d.rows){
-  let [mark,...record]=state[id];lines[idx]='| '+[mark,...c.slice(1,8),...record].join(' | ')+' |';
+  let [mark,...record]=state[id];
+  if(mark==='[ ]'&&!record.some(Boolean))continue;
+  let title='### '+d.date+'｜'+part;
+  if(section!==title){
+   section=title;
+   lines.push('',title,'','| 状态 | 动作 | 类型 | 组次 | 实做 kg | 次数 / 时长 | RPE |','|---|---|---|---|---|---|---|');
+  }
+  let kind=(c[4]==='计划外'?'加练':'')+c[2];
+  lines.push('| '+[mark,c[1],kind,c[3],...record].join(' | ')+' |');
  }
+
  let link=document.createElement('a');link.href=URL.createObjectURL(new Blob([lines.join('\n')+'\n'],{type:'text/markdown;charset=utf-8'}));
  link.download=data.name+'_log.md';link.click();setTimeout(()=>URL.revokeObjectURL(link.href),3000)
 };

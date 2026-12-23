@@ -119,6 +119,54 @@ class PlanTests(unittest.TestCase):
         late = sample().replace("## 周二", row + "## 周二")
         self.assertIn(key, self.check(late)[2])
 
+    def test_grouped_plan_and_review(self):
+        from plan_layout import expand, table, LEGACY
+        rows = [['[ ]', '卧推', '工作', f'{i}/2', '70', '8', '7', '2 分钟'] for i in (1, 2)]
+        html = table(rows)
+        self.assertEqual(sum('卧推' in line for line in html), 1)
+        plan = ['## 周一 12-21｜推', '### 午间'] + html
+        log = '## 逐组记录\n### 2026-12-21｜午间\n' + (
+            '| [x] | 卧推 | 工作 | 1/3 | 75 | 8 | 7 |\n'
+            '| [-] | 卧推 | 工作 | 2/3 |  |  |  |\n'
+            '| [x] | 卧推 | 加练工作 | 3/3 | 60 | 5 | 6 |')
+        joined = expand(plan, log, MONDAY)
+        self.assertIn(LEGACY, joined)
+        self.assertIn('75 | 8 | 7', joined[-3])
+        self.assertIn('[-]', joined[-2])
+        self.assertIn('计划外', joined[-1])
+        with self.assertRaises(ValueError):
+            expand(plan, log.replace('卧推', '深蹲'), MONDAY)
+        with self.assertRaises(ValueError):
+            expand([line.replace('rowspan="2"', 'rowspan="3"') for line in plan], log, MONDAY)
+
+    def test_documented_formats_match_parser(self):
+        from plan_layout import LOG, TITLE, records
+        root = Path(__file__).resolve().parents[1]
+        plan = (root / "plan/templates/week.md").read_text(encoding="utf8")
+        review = (root / "report/templates/week-review.md").read_text(encoding="utf8")
+        self.assertEqual(plan.count(TITLE), 7)
+        self.assertEqual(review.splitlines().count(LOG), 1)
+        example = review.replace("YYYY-MM-DD｜午间主课", "2026-12-21｜午间主课")
+        self.assertEqual(len(records(example)[0]), 1)
+
+    def test_review_log_conflicts(self):
+        from plan_layout import records
+        log = "## 逐组记录\n### 2026-12-21｜午间\n"
+        with self.assertRaisesRegex(ValueError, "多个逐组记录"):
+            records(log + log)
+        with self.assertRaisesRegex(ValueError, "无实做数据"):
+            records(log + "| [ ] | 卧推 | 工作 | 1/2 | | | |")
+        self.assertEqual(records("正文提到 `## 逐组记录`")[0], {})
+
+    def test_extra_set_preserves_original_identity(self):
+        def logged(fraction, weight):
+            row = ["[x]", "卧推", "工作", fraction, "70", "8", "7", "90 秒", weight, "8", "7"]
+            return validator.protected({"days": [{"date": "2026-12-21", "rows": [(1, "午间", row)]}]})
+
+        self.assertEqual(logged("1/2", "70"), logged("1/3", "70"))
+        self.assertNotEqual(logged("1/2", "70"), logged("2/3", "70"))
+        self.assertNotEqual(logged("1/2", "70"), logged("1/3", "75"))
+
     def test_capacity(self):
         limits = dict(folders_per_user=1, templates_per_folder=15,
                       movements_per_template=15, sets_per_movement=20)

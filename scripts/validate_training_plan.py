@@ -42,8 +42,10 @@ def valid_rpe(value):
 
 
 def protected(data):
-    return Counter((d["date"], part, *cells) for d in data["days"]
-                   for _, part, cells in d["rows"] if cells[0] in ("[x]", "[-]"))
+    # Extra sets change the displayed denominator, not the identity of a logged set.
+    return Counter((d["date"], part, *cells[:3], cells[3].split("/")[0], *cells[4:])
+                   for d in data["days"] for _, part, cells in d["rows"]
+                   if cells[0] in ("[x]", "[-]"))
 
 
 def previous_files(path, baseline):
@@ -57,7 +59,12 @@ def previous_files(path, baseline):
         with tempfile.TemporaryDirectory() as tmp:
             copy = Path(tmp) / path.name
             copy.write_bytes(original)
-            yield parse(copy)
+            from plan_layout import review_path
+            ref = review_path(path).relative_to(ROOT).as_posix()
+            review = ""
+            if subprocess.check_output(["git", "ls-tree", "--name-only", "HEAD", "--", ref], cwd=ROOT):
+                review = subprocess.check_output(["git", "show", "HEAD:" + ref], cwd=ROOT).decode("utf8")
+            yield parse(copy, review)
 
 
 def check(path, baseline=None, today=None):
@@ -121,9 +128,11 @@ def check(path, baseline=None, today=None):
             muscle = table[group][0]
             if muscle in ("胸", "肩") and mark == "[ ]" and ytwl[period] != list("YTWL"):
                 warnings[f"YTWL-{date}-{period}"] = "胸肩训练前按顺序单列 Y、T、W、L 四式准备"
-            counts[muscle] += 1
             if mark == "[x]":
                 done[muscle] += 1
+            if data["compact"] and cells[4] == "计划外":
+                continue
+            counts[muscle] += 1
             if mark == "[-]" or (kind == "选做" and mark != "[x]"):
                 continue
             by_day[group][date] += 1

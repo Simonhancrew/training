@@ -1,0 +1,467 @@
+{
+  "success": true,
+  "res": {
+    "schema": "train_open_api_v2",
+    "schema_version": "train_open_api_v2",
+    "version": 2,
+    "mode": "full",
+    "datestr": "2026-12-23",
+    "includeFullData": true,
+    "include_full_data": true,
+    "movementCatalogUrl": "/open/v3/train/movements",
+    "movement_catalog_url": "/open/v3/train/movements",
+    "limits": {
+      "maxTrainsPerDay": 6,
+      "maxWriteTrainsPerDay": 4,
+      "maxMovesPerTrain": 40,
+      "maxSetsPerMove": 60,
+      "maxWriteMovesPerTrain": 15,
+      "maxWriteSetsPerMove": 20,
+      "maxPayloadBytes": 131072,
+      "maxResponseBytes": 196608,
+      "readRateLimitSecondsLight": 15,
+      "readRateLimitSecondsFull": 30,
+      "writeRateLimitSeconds": 45,
+      "readRateLimitSeconds": 30
+    },
+    "truncated": false,
+    "trains": [
+      {
+        "localid": 1798002021414,
+        "datestr": "2026-12-23",
+        "title": "第2周 周三1223 全身恢复90分钟",
+        "note": "calorie:40",
+        "start": 1798002023206,
+        "end": 1798002058962,
+        "started_at": 1798002023206,
+        "ended_at": 1798002058962,
+        "movements": [
+          {
+            "index": 1,
+            "name": "跑步机步行",
+            "type": "",
+            "exetype": "cardio",
+            "sets": [
+              {
+                "index": 1,
+                "done": false,
+                "weight": "0",
+                "unit": "kg",
+                "reps": "1",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "轻走10分钟 后坐姿猫牛5次 滚压15分钟 动态15 控制25 拉伸20 呼吸5 不压关节跟腱",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": "",
+            "restTime": 30,
+            "warn_restTime": 60
+          },
+          {
+            "index": 2,
+            "name": "泡沫轴小腿放松",
+            "type": "",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "0",
+                "unit": "kg",
+                "reps": "1",
+                "time": 30,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "泡沫轴小腿放松 45 秒/侧",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": "",
+            "restTime": 30,
+            "warn_restTime": 60
+          },
+          {
+            "index": 3,
+            "name": "泡沫轴腘绳肌松解",
+            "type": "",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "0",
+                "unit": "kg",
+                "reps": "1",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "泡沫轴腘绳肌松解 45 秒/侧",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": "",
+            "restTime": 30,
+            "warn_restTime": 60
+          },
+          {
+            "index": 4,
+            "name": "坐姿臀部泡沫轴放松",
+            "type": "",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "0",
+                "unit": "kg",
+                "reps": "1",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "坐姿臀部泡沫轴放松 45 秒/侧 另滚大腿前侧和内侧各45秒每侧",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": "",
+            "restTime": 30,
+            "warn_restTime": 60
+          },
+          {
+            "index": 5,
+            "name": "侧卧背阔肌泡沫轴放松",
+            "type": "",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "0",
+                "unit": "kg",
+                "reps": "1",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "侧卧背阔肌泡沫轴放松 45 秒/侧",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": "",
+            "restTime": 30,
+            "warn_restTime": 60
+          },
+          {
+            "index": 6,
+            "name": "泡沫轴胸肌放松滚动",
+            "type": "",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "0",
+                "unit": "kg",
+                "reps": "1",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "泡沫轴胸肌放松滚动 45 秒/侧",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": "",
+            "restTime": 30,
+            "warn_restTime": 60
+          },
+          {
+            "index": 7,
+            "name": "泡沫轴上背部放松滚动",
+            "type": "",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "0",
+                "unit": "kg",
+                "reps": "1",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "泡沫轴上背部放松滚动 60 秒",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": "",
+            "restTime": 30,
+            "warn_restTime": 60
+          },
+          {
+            "index": 8,
+            "name": "9090旋转",
+            "type": "",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "0",
+                "unit": "kg",
+                "reps": "6",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "每侧6次 另膝触墙和内收肌后坐各6次每侧",
+                "setType": ""
+              },
+              {
+                "index": 2,
+                "done": true,
+                "weight": "0",
+                "unit": "kg",
+                "reps": "6",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "每侧6次 另膝触墙6次 扶架侧向移重4次每侧 停2秒 双脚贴地",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": "",
+            "restTime": 30,
+            "warn_restTime": 60
+          },
+          {
+            "index": 9,
+            "name": "胸椎拉伸和打开",
+            "type": "",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "0",
+                "unit": "kg",
+                "reps": "6",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "侧卧开书每侧6次 另前臂墙滑6次",
+                "setType": ""
+              },
+              {
+                "index": 2,
+                "done": true,
+                "weight": "0",
+                "unit": "kg",
+                "reps": "6",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "侧卧开书每侧6次 另前臂墙滑6次",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": "",
+            "restTime": 30,
+            "warn_restTime": 60
+          },
+          {
+            "index": 10,
+            "name": "死虫",
+            "type": "",
+            "exetype": "plus_weight",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "0",
+                "unit": "kg",
+                "reps": "6",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "每侧6次 另前锯肌墙推加6次 前臂旋转6次每侧",
+                "setType": ""
+              },
+              {
+                "index": 2,
+                "done": true,
+                "weight": "0",
+                "unit": "kg",
+                "reps": "6",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "每侧6次 另高位肩胛推加6次 用固定把手 腕不适用前臂推墙 前臂旋转6次每侧",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": "",
+            "restTime": 30,
+            "warn_restTime": 60
+          },
+          {
+            "index": 11,
+            "name": "弹力带蚌式开合",
+            "type": "",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "0",
+                "unit": "kg",
+                "reps": "10",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "每侧10次 另轻带肩外旋10次 坐姿短足6次每次5秒 提脚尖6次 扶稳单腿站20秒每侧",
+                "setType": ""
+              },
+              {
+                "index": 2,
+                "done": true,
+                "weight": "0",
+                "unit": "kg",
+                "reps": "8",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "本组换侧卧直腿髋外展8次 另轻带肩外旋10次 站姿短足6次每次5秒 提脚尖6次 扶稳单腿钟点触地6次 每侧",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": "",
+            "restTime": 30,
+            "warn_restTime": 60
+          },
+          {
+            "index": 12,
+            "name": "背部胸肌拉伸",
+            "type": "",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "0",
+                "unit": "kg",
+                "reps": "1",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "门框胸 背阔肌 肩后侧 前臂屈肌 各25秒每侧",
+                "setType": ""
+              },
+              {
+                "index": 2,
+                "done": true,
+                "weight": "0",
+                "unit": "kg",
+                "reps": "1",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "门框胸 背阔肌 肩后侧 前臂屈肌 各25秒每侧",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": "",
+            "restTime": 30,
+            "warn_restTime": 60
+          },
+          {
+            "index": 13,
+            "name": "坐姿腿拉伸",
+            "type": "",
+            "exetype": "stretch",
+            "sets": [
+              {
+                "index": 1,
+                "done": false,
+                "weight": "0",
+                "unit": "kg",
+                "reps": "",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "髋屈肌 股四头 腘绳肌 臀肌 小腿各25秒每侧 结束后仰卧慢呼吸5分钟",
+                "setType": ""
+              },
+              {
+                "index": 2,
+                "done": false,
+                "weight": "0",
+                "unit": "kg",
+                "reps": "",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "髋屈肌 股四头 腘绳肌 臀肌 小腿各25秒每侧 结束后仰卧慢呼吸5分钟",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": "",
+            "restTime": 30,
+            "warn_restTime": 60
+          }
+        ],
+        "truncated": false,
+        "version": 1073202427
+      }
+    ]
+  }
+}

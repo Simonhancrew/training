@@ -4,8 +4,10 @@
 
 # Explicit allowlist
 !/.gitignore
+!/.python-version
 !/AGENTS.md
 !/README.md
+!/pyproject.toml
 !/data/**/*.json
 !/scripts/**/*.py
 !/plan/**/*.md
@@ -15,7 +17,6 @@
 
 # Exclusions take precedence over the allowlist
 /.env.xunji-v3
-/docs/xunji-train-skills.md
 /report/_generated/
 .venv/
 .uv-cache/

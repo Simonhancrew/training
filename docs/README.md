@@ -24,6 +24,10 @@
 
 | 我想知道 | 先查 | 再查 |
 |---|---|---|
+| 每周一次重单次有多大把握，何时改为隔周 | [证据分层](references.md#每周一次的证据有多强) | [卧推四周试行](weekly-review.md#卧推四周试行) |
+| 什么时候做 Top Single，回退组如何选重 | [重单次与回退组](weekly-review.md#重单次与回退组) | [负荷、余力与直接试验](references.md#重单次与峰值调整) |
+| 怎样判断引体、划船和大剪刀有没有变强 | [力量与背部指标](weekly-review.md#力量与背部指标) | [周复盘模板](../report/templates/week-review.md) |
+| 哪一周做 Peaking，如何验收最大力量 | [峰值时间与流程](../plan/macrocycles/2026-12-14_2027-07-25_strength-macrocycle.md#四专项练习与峰值验收) | [减量及测试证据](references.md#重单次与峰值调整) |
 | 查最近四场、各次数段表现和协同训练量 | [离线分析](../report/README.md#离线趋势报告) | [动作映射与计重](exercise-requirements.md#实练分类与协同参与) |
 | 哪些动作曾引发不适 | [关节反馈时间线](../report/health/joint-history.md) | [个人档案](training-profile.md) |
 | 修改后要复查哪些内容 | [一致性复核](programming-rules.md#修改后的一致性复核) | [仓库规则](../AGENTS.md#consistency-review-after-every-change) |

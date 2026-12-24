@@ -40,6 +40,19 @@ class PlanTests(unittest.TestCase):
         kwargs.setdefault("today", MONDAY)
         return validator.check(self.path, **kwargs)
 
+    def test_heavy_single_uses_distinct_rpe_limit(self):
+        text = sample().replace("平板卧推 | 工作 | 1/3 | 自重 | 10 | 8 |",
+                                "平板卧推 | 顶组 | 1/1 | 95 | 1 | 7 |", 1)
+        text = text.replace("工作 | 2/3", "回退 | 1/2", 1).replace("工作 | 3/3", "回退 | 2/2", 1)
+        key = "单次-2026-12-21-平板卧推"
+        for rpe in ("7", "7–7.5", "≤8", "8", "8.5", "9"):
+            case = text.replace("95 | 1 | 7", "95 | 1 | " + rpe)
+            errors, warnings, pending, _, _ = self.check(case)
+            self.assertFalse(errors)
+            self.assertEqual(key in pending, rpe in ("8.5", "9"))
+            self.assertNotIn("强度-平板卧推", warnings)
+        self.assertNotIn(key, self.check(case + "\n- 例外 " + key + "｜峰值验收，当日复核")[2])
+
     def test_summary(self):
         errors, _, pending, counts, done = self.check(sample())
         self.assertEqual(errors, [])

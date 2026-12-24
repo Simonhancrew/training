@@ -130,7 +130,12 @@ def check(path, baseline=None, today=None):
                 if group in catalog.main_lifts:
                     values = re.findall(r"\d+(?:\.\d+)?", cells[6])
                     if values:
-                        main_effort[date, name].append(float(values[-1]))
+                        target = float(values[-1])
+                        if cells[5] in ("1", "1次", "1 次"):
+                            if not 7 <= target <= 8:
+                                warnings[f"单次-{date}-{name}"] = "常规重单次目标 7–8，验收或减载需注明例外"
+                        else:
+                            main_effort[date, name].append(target)
             if cells[6] in ("—", "未知", "轻松") and mark == "[ ]":
                 warnings["强度"] = "待练工作组缺目标 RPE"
         if by_day["蹲主项"][date] and (by_day["平板"][date] or by_day["上斜"][date]):

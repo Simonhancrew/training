@@ -120,6 +120,18 @@
     "外展": {
       "min_sets": 1,
       "min_days": 1
+    },
+    "负重行走": {
+      "min_sets": 0,
+      "min_days": 0
+    },
+    "保加利亚转髋": {
+      "min_sets": 0,
+      "min_days": 0
+    },
+    "地雷杆流动": {
+      "min_sets": 0,
+      "min_days": 0
     }
   },
   "main_lifts": [

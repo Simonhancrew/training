@@ -484,5 +484,56 @@
       "髋"
     ],
     "equipment": "fixed_machine"
+  },
+  {
+    "name": "负重行走",
+    "match": [
+      "单侧农夫走",
+      "农夫行走",
+      "农夫走"
+    ],
+    "primary": "前臂",
+    "secondary": [],
+    "pattern": "负重行走",
+    "watch": [
+      "腕",
+      "握力"
+    ],
+    "equipment": "free_weights"
+  },
+  {
+    "name": "保加利亚转髋",
+    "match": [
+      "保加利亚转髋"
+    ],
+    "primary": "股四头",
+    "secondary": [
+      "臀"
+    ],
+    "pattern": "分腿蹲→转髋→对侧上台阶",
+    "watch": [
+      "膝",
+      "髋"
+    ],
+    "equipment": "single_leg"
+  },
+  {
+    "name": "地雷杆流动",
+    "match": [
+      "地雷杆流动",
+      "地雷杆推肩"
+    ],
+    "primary": "肩",
+    "secondary": [
+      "胸",
+      "三头"
+    ],
+    "pattern": "甩+换手上推",
+    "watch": [
+      "肩",
+      "腕",
+      "腰"
+    ],
+    "equipment": "free_weights"
   }
 ]

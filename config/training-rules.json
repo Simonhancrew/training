@@ -132,6 +132,10 @@
     "地雷杆流动": {
       "min_sets": 0,
       "min_days": 0
+    },
+    "腰带深蹲": {
+      "min_sets": 0,
+      "min_days": 0
     }
   },
   "main_lifts": [

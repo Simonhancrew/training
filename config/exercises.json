@@ -535,5 +535,24 @@
       "腰"
     ],
     "equipment": "free_weights"
+  },
+  {
+    "name": "腰带深蹲",
+    "match": [
+      "腰带深蹲",
+      "腰带机深蹲",
+      "犀牛腰带机深蹲",
+      "犀牛蹲"
+    ],
+    "primary": "股四头",
+    "secondary": [
+      "臀"
+    ],
+    "pattern": "腰带蹲",
+    "watch": [
+      "膝",
+      "髋"
+    ],
+    "equipment": "fixed_machine"
   }
 ]

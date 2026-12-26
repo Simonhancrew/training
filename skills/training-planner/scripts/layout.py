@@ -70,13 +70,14 @@ progress{width:100%;accent-color:#087863;height:7px}#message{font-size:12px}summ
 </style>
 <header><div class="top"><h1 id="title"></h1><button id="save">导出复盘记录</button></div><nav></nav>
 <div id="status"></div><progress></progress><div id="message"></div></header>
-<details><summary>使用说明与周目标</summary><div id="intro"></div></details><main></main>
+<details><summary>周目标与训练安排</summary><div id="intro"></div></details><main></main>
 <script>
 const data=PAYLOAD, el=q=>document.querySelector(q), key='training:'+data.namespace+':'+data.name;
 const add=(parent,tag,txt='')=>{let e=document.createElement(tag);e.textContent=txt;parent.append(e);return e};
 el('#title').textContent=data.lines[0].slice(2);
-for(let l of data.lines.slice(1).filter(l=>l&&!l.startsWith('|')&&!l.startsWith('#')&&!data.days.some(d=>d.notes.includes(l)))){
- if(data.lines.indexOf(l)<data.lines.indexOf('## '+data.days[0].title)||data.lines.indexOf(l)>data.days[6].rows.at(-1)[0])add(el('#intro'),'p',l.replace(/\[([^\]]+)\]\([^)]+\)/g,'$1'));
+for(const line of data.lines.slice(1)){
+ if(line.startsWith('|'))break;
+ if(line)add(el('#intro'),line.startsWith('## ')?'h3':'p',line.replace(/^## /,''));
 }
 let state={},day;
 try{state=JSON.parse(localStorage.getItem(key)||'{}')}catch{}

@@ -1,4 +1,4 @@
 interface:
   display_name: "Training Planner"
-  short_description: "通过分轮访谈建立个人训练档案，编排力量训练计划并根据实际反馈复盘"
+  short_description: "通过访谈选择训练模型、规划周期与每周训练，并根据实际反馈调整"
   default_prompt: "用 $training-planner 先了解我的目标、身体反馈、时间和器械，再制定适合我的训练计划。"

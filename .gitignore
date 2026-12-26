@@ -1,6 +1,8 @@
 *
 !*/
 !/.gitignore
+!/.python-version
+!/pyproject.toml
 !/README.md
 !/AGENTS.md
 !/skills/training-planner/SKILL.md
@@ -13,6 +15,8 @@
 !/examples/profile.json
 !/examples/week.json
 !/examples/2025-01-06.md
+/.venv/
+/.uv-cache/
 /private/
 /dist/
 **/__pycache__/

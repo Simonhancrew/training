@@ -1,6 +1,7 @@
 {
   "start": null,
   "focus": null,
+  "cycle": null,
   "sessions": [
     {
       "day": null,

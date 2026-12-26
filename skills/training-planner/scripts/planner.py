@@ -49,6 +49,38 @@ def intake(profile):
     return available
 
 
+def cycle_lines(cycle, start):
+    if cycle is None:
+        return []
+    require(isinstance(cycle, dict) and all(clean(cycle.get(k)) for k in
+            ("start", "model", "reason", "metric")), "补充周期起点、模型、理由和验收指标")
+    first = date.fromisoformat(cycle["start"])
+    require(first.isoformat() == cycle["start"] and first.weekday() == 0, "周期从周一开始")
+    phases = cycle.get("phases")
+    require(isinstance(phases, list) and phases, "需要周期阶段")
+    cursor, timeline = first, []
+    current = None
+    for phase in phases:
+        require(isinstance(phase, dict) and type(phase.get("weeks")) is int
+                and phase["weeks"] > 0 and all(clean(phase.get(k)) for k in
+                ("focus", "advance", "fallback")), "阶段需正整数周数、重点、通过条件和调整方案")
+        require(phase["weeks"] <= (date.max - cursor).days // 7, "周期超出日期范围")
+        end = cursor + timedelta(weeks=phase["weeks"])
+        active = cursor <= start < end
+        if active:
+            current = phase["focus"]
+        label = "本阶段" if active else "阶段"
+        timeline.extend([f"{label} {cursor} 至 {end - timedelta(days=1)} · {phase['focus']}",
+                         f"通过条件 · {phase['advance']}。未达时 · {phase['fallback']}", ""])
+        cursor = end
+    require(current is not None, "本周未包含在周期内")
+    number = (start - first).days // 7 + 1
+    total = (cursor - first).days // 7
+    return [f"## 周期第 {number}/{total} 周", "", f"当前任务 · {current}", "",
+            f"训练安排 · {cycle['model']}。{cycle['reason']}", "",
+            f"验收 · {cycle['metric']}", "", *timeline]
+
+
 def build(profile, week, review=""):
     available = intake(profile)
     start = date.fromisoformat(week["start"])
@@ -64,7 +96,8 @@ def build(profile, week, review=""):
         used.add(key)
     actual, extras = records(review)
     title = f"# {start} 训练周"
-    intro = [title, "", week["focus"], "", "| 日期 | 时段 | 分钟 | 抗阻组上限 | 控制组 |", "|---|---|---|---|---|"]
+    intro = [title, "", week["focus"], "", *cycle_lines(week.get("cycle"), start),
+             "| 日期 | 时段 | 分钟 | 抗阻组上限 | 控制组 |", "|---|---|---|---|---|"]
     lines, days = [], []
     for day, label in enumerate("一二三四五六日", 1):
         when = (start + timedelta(days=day-1)).isoformat()

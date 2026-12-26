@@ -1,6 +1,6 @@
 ---
 name: training-planner
-description: 通过分轮咨询为一般成年训练者定制力量、增肌、体能或运动辅助计划，整理个人档案，根据训练日志复盘并调整。适用于新建、重返训练、调整时间器械和改进旧计划。医疗诊断与术后康复处方不在范围内。
+description: 通过分轮咨询为一般成年训练者选择训练分化与周期化方法，制定力量、增肌、体能或运动辅助计划，整理个人档案，根据训练日志复盘并调整。适用于新建、重返训练、调整时间器械和改进旧计划。医疗诊断与术后康复处方不在范围内。
 ---
 
 # Training Planner
@@ -16,9 +16,15 @@ description: 通过分轮咨询为一般成年训练者定制力量、增肌、�
 
 ## 编排与交付
 
+按任务读取相关资料，避免一次载入全部文献。
+
+- 解释研究或比较方案时查[研究依据与适用边界](references/evidence.md)，区分研究发现、教练选择和个人试行条件。
+- 新排课或日程变化时按[模型选择](references/model-selection.md)比较可行结构，说明关键取舍。
+- 涉及阶段、波动、平台期或比赛时按[周期规划](references/periodization.md)确定目标、推进条件和撤回方案。复盘时先判断当前阶段是否仍适用。
+
 按[决策说明](references/programming.md)把每个关键选择对应到一条用户信息。先给一周总览、每堂优先项、预计时间和调整条件，再给逐组目标。给出下一次反馈问题和复查时点。只在用户需要时展开长周期。
 
-生成文件时用 [week.json](assets/week.json) 作为输入格式。按需读取[复盘模板](assets/review.md)。以本 Skill 目录为基准定位脚本，向其传入用户工作目录中的文件路径。运行 `python scripts/planner.py check PROFILE` 检查访谈缺口，再运行 `python scripts/planner.py render PROFILE WEEK` 校验并输出计划和打卡页。脚本不代替教练判断。核对时长、器械、动作限制及来源，再交付文件链接。跨日分配与输出示例见[访谈实例](references/dialogues.md)。
+生成文件时用 [week.json](assets/week.json) 作为输入格式。按需读取[复盘模板](assets/review.md)。以本 Skill 目录为基准定位脚本，向其传入用户工作目录中的文件路径。运行 `python scripts/planner.py check PROFILE` 检查访谈缺口，再运行 `python scripts/planner.py render PROFILE WEEK` 校验并输出计划和打卡页。脚本不代替教练判断。核对时长、器械、动作限制及来源，再交付文件链接。咨询分流与方案比较见[访谈实例](references/dialogues.md)。
 
 ## 已有计划与复盘
 

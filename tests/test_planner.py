@@ -23,6 +23,42 @@ class PlannerTests(unittest.TestCase):
         output = render(self.profile, self.week, self.folder)
         self.assertEqual(output.read_text(encoding="utf8"), (ROOT/"examples"/output.name).read_text(encoding="utf8"))
 
+    def test_cycle_boundaries(self):
+        cycle = self.week["cycle"]
+        for start, number, index in [("2025-01-06", 1, 0), ("2025-01-13", 2, 1),
+                                     ("2025-01-27", 4, 1)]:
+            with self.subTest(start=start):
+                week = self.week | {"start": start}
+                target = render(self.profile, week, self.folder)
+                for path in (target, target.with_suffix(".html")):
+                    text = path.read_text(encoding="utf8")
+                    self.assertIn(f"周期第 {number}/4 周", text)
+                    self.assertIn("当前任务 · " + cycle["phases"][index]["focus"], text)
+                    self.assertIn(cycle["phases"][index]["fallback"], text)
+        for start in ("2024-12-30", "2025-02-03"):
+            with self.assertRaises(ValueError):
+                render(self.profile, self.week | {"start": start}, self.folder)
+            self.assertFalse((self.folder / (start + ".md")).exists())
+
+    def test_invalid_cycle(self):
+        cycle = self.week["cycle"]
+        phase = cycle["phases"][0]
+        invalid = [{"start": "2025-01-07"}, {"model": ""}, {"reason": None}, {"phases": []}]
+        for change in ({"weeks": True}, {"weeks": 0}, {"weeks": 999999999},
+                       {"advance": ""}, {"fallback": None}):
+            invalid.append({"phases": [phase, phase | change]})
+        for change in invalid:
+            with self.subTest(change=change), self.assertRaises(ValueError):
+                build(self.profile, self.week | {"cycle": cycle | change})
+
+    def test_week_without_cycle(self):
+        week = self.week.copy()
+        week.pop("cycle")
+        result = build(self.profile, week)
+        self.assertEqual(result, build(self.profile, week | {"cycle": None}))
+        self.assertEqual(result["days"], build(self.profile, self.week)["days"])
+        self.assertNotIn("周期第", " ".join(result["lines"]))
+
     def test_screen(self):
         for state in ({"adult": None}, {"screen":"unknown"}, {"screen":"review"}, {"limits":None},
                       {"slots":[]}, {"goal":None}, {"baseline":None}):

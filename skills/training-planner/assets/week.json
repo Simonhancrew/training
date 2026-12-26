@@ -1,0 +1,23 @@
+{
+  "start": null,
+  "focus": null,
+  "sessions": [
+    {
+      "day": null,
+      "slot": null,
+      "minutes": null,
+      "note": null,
+      "exercises": [
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      ]
+    }
+  ]
+}

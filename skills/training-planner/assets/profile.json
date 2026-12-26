@@ -1,0 +1,21 @@
+{
+  "goal": null,
+  "metric": null,
+  "deadline": null,
+  "adult": null,
+  "screen": "unknown",
+  "limits": null,
+  "avoid": [],
+  "baseline": null,
+  "slots": [],
+  "other_load": null,
+  "equipment": null,
+  "unit": null,
+  "preferences": null,
+  "benchmarks": [],
+  "recovery": null,
+  "timezone": null,
+  "review": null,
+  "storage": "chat-only",
+  "sources": []
+}

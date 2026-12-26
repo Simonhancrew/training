@@ -1,0 +1,36 @@
+{
+  "goal": "建立规律的居家力量训练习惯",
+  "metric": "四周内至少三周按时完成两次训练，记录同一段楼梯的费力程度",
+  "deadline": null,
+  "adult": true,
+  "screen": "ready",
+  "limits": "本人反馈无已知限制，日常爬楼为一般腿部疲劳",
+  "avoid": [
+    "跳跃"
+  ],
+  "baseline": "初学者，平时步行，未测极限",
+  "slots": [
+    {
+      "day": 2,
+      "slot": "晚间",
+      "minutes": 25
+    },
+    {
+      "day": 6,
+      "slot": "上午",
+      "minutes": 25
+    }
+  ],
+  "other_load": "无",
+  "equipment": "墙、稳固椅子和轻哑铃",
+  "unit": "徒手或每手 kg",
+  "preferences": "居家低噪声",
+  "benchmarks": [],
+  "recovery": "下次回访",
+  "timezone": "本地时间",
+  "review": "完成第二次训练后",
+  "storage": "local",
+  "sources": [
+    "完全虚构的初访案例"
+  ]
+}

@@ -17,6 +17,8 @@
 !/scripts/**/*.py
 !/plan/**/*.md
 !/docs/**/*.md
+!/docs/index.json
+!/docs/evidence/studies.json
 !/report/**/*.md
 !/report/**/*.json
 

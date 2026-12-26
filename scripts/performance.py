@@ -44,7 +44,7 @@ def strength(rows, catalog):
         name = row['movement']
         if catalog.group(name):
             by_name[name][row['datestr'], row['localid']].append(row)
-    lines = ['# 个人力量表现', '', '[本人确认的基线](../../docs/training-profile.md) · [关节反馈](../health/joint-history.md) · [动作索引](exercise-history.md)', '',
+    lines = ['# 个人力量表现', '', '[本人确认的基线](../../docs/personal/training-profile.md) · [关节反馈](../health/joint-history.md) · [动作索引](exercise-history.md)', '',
              '按训记原名和场次分开。每条为 kg × 次 @RPE，空值记为 —。带“辅助”的动作中重量表示助力，普通引体和双杠的重量栏需回查原始口径。各次数段取最高记录重量，同重取次数较多者。器械、握法、停顿和深度需回查原记录。', '',
              '仅明确的杠铃主项按当堂最重的 2–10 次组估算 e1RM（Epley），未按余力修正。单次实做和本人报告另看。自重、辅助和混合计重保留原值，不排重量纪录。', '',
              '“加重”仅指相邻课最重组同次数、两次都有 RPE 且后一次未升时的重量增加。“持平”统计最近连续同重同次且 RPE 相同的课间次数。数据不足时不判断停滞。', '']
@@ -99,7 +99,7 @@ def volume(days, rows, catalog):
         if start <= day <= end:
             weeks[day - dt.timedelta(days=day.weekday())].append((day, row))
     lines = ['# 每周训练量与连续负荷', '', f'截至 {end}。最近缓存所在周与之前 12 周。仅统计已勾选且归类的非热身力量组。缺日或未标记热身会影响比较。', '',
-             '[统计口径](../../docs/exercise-requirements.md#实练分类与协同参与) · [反馈时间线](../health/joint-history.md)', '',
+             '[统计口径](../../docs/exercises/exercise-requirements.md#实练分类与协同参与) · [反馈时间线](../health/joint-history.md)', '',
              '协同列是参与次数，不能与主计相加。连续日期只表示相邻两天训练涉及同一部位，跨周记在后一天。对照实际反馈判断恢复。', '']
     watched = defaultdict(set)
     blocks = []

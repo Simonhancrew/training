@@ -1,5 +1,7 @@
 # 训记数据同步
 
+[知识库](../README.md) · 接口与运行说明
+
 每天的训练记录和官方计划默认只读。用户明确要求并确认变更后，可以同步 Agent 专属文件夹内的个人模板；写模板与删除旧模板不修改历史训练记录。Agent 文件夹以外的个人模板不操作。
 
 ## 运行环境与命令
@@ -47,7 +49,7 @@ $py = "$env:USERPROFILE\.local\bin\python3.12.exe"
 
 ## 与周复盘核对
 
-训记原始 JSON 保留接口返回值。模板目标重量和备注中的 RPE 仅作处方参考。手机页导出的 `*_log.md` 按[合并打卡规则](programming-rules.md#合并打卡)与训记核对后，更新同周复盘。导出文件留在本地，不能直接覆盖正式周表、复盘或原始 JSON。
+训记原始 JSON 保留接口返回值。模板目标重量和备注中的 RPE 仅作处方参考。手机页导出的 `*_log.md` 按[合并打卡规则](../methods/programming-rules.md#合并打卡)与训记核对后，更新同周复盘。导出文件留在本地，不能直接覆盖正式周表、复盘或原始 JSON。
 
 ## 数据位置
 
@@ -83,7 +85,7 @@ $py = "$env:USERPROFILE\.local\bin\python3.12.exe"
 | `scripts/fetch_catalog.py` | 读取动作目录，供按动作统计时补充部位信息 |
 | `scripts/fetch_body.py` | 分页读取身体数据 |
 | `scripts/fetch_nutrition.py` | 读取饮食明细 |
-| `scripts/training_trends.py` | 直接读取本地日记录和配对复盘生成[历史动作、力量、容量与趋势报告](../report/README.md#离线趋势报告) |
+| `scripts/training_trends.py` | 直接读取本地日记录和配对复盘生成[历史动作、力量、容量与趋势报告](../../report/README.md#离线趋势报告) |
 | `scripts/report.py` | 从缓存生成汇总 Markdown 和 `stats.json` |
 
 ## Git 白名单
@@ -96,7 +98,7 @@ $py = "$env:USERPROFILE\.local\bin\python3.12.exe"
 | `data/` | JSON 原始记录 |
 | `scripts/` | Python 源码 |
 | `plan/` | Markdown |
-| `docs/` | Markdown |
+| `docs/` | Markdown、`index.json` 和 `evidence/studies.json` |
 | `report/` | Markdown 和 JSON |
 
 图片、Excel、训练卡、缓存、本机环境和接口密钥文件都不进入提交。已被 Git 跟踪的文件需从索引移除后，忽略规则才生效。
@@ -113,4 +115,4 @@ $py = "$env:USERPROFILE\.local\bin\python3.12.exe"
 - 新模板核验后才删除已获授权的旧模板，最后同步确认新模板完整、旧 ID 已消失。模板快照、请求和响应均放在 `report/_generated/`，不提交到 Git。
 - 目录缺少独立动作的准备项目可写入热身备注并参照 Markdown，不编造官方动作名。本次 YTWL、前臂旋转等保留在准备备注中。
 
-2026-12-13 已按授权推送第1周七天模板并逐字段回读，当前模板映射见[第1周周表](../plan/weeks/2026/2026-12-14_week01.md)。新建 client_id 使用 ASCII 字母、数字、下划线或连字符；中文显示名称另放 name。缺少同机负荷依据的动作保留空白重量和试重说明，不编造具体 kg。
+2026-12-13 已按授权推送第1周七天模板并逐字段回读，当前模板映射见[第1周周表](../../plan/weeks/2026/2026-12-14_week01.md)。新建 client_id 使用 ASCII 字母、数字、下划线或连字符；中文显示名称另放 name。缺少同机负荷依据的动作保留空白重量和试重说明，不编造具体 kg。

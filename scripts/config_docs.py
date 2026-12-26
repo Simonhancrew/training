@@ -4,7 +4,7 @@ from collections import Counter
 
 from exercise_catalog import CONFIG, Catalog
 
-DOCUMENT = CONFIG.parent / 'docs/exercise-requirements.md'
+DOCUMENT = CONFIG.parent / 'docs/exercises/exercise-requirements.md'
 
 
 def join(items):

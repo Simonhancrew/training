@@ -1,5 +1,7 @@
 # 腰痛讲义笔记 · McGill 体系（球类/篮球）
 
+[知识库](../README.md) · 个人资料与历史记录，不作为通用默认值
+
 > 原件：`C:\Users\icarry\Downloads\document.pdf`（61 页，2010 年，Art Horne / Northeastern University，主题 *Low Back Pain & the Basketball Athlete — McGill's Guide to Intervention and Rehab*）。
 > 页码索引按原 PDF 标注。
 > 这是**运动康复的思路整理**，不是诊断。疼到影响睡眠、往腿上放射、或伴随无力麻木，先看医生。

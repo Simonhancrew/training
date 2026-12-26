@@ -6,9 +6,9 @@
 
 ## 每周打卡
 
-按[个人档案](../docs/training-profile.md)、[动作要求](../docs/exercise-requirements.md)和[编排规则](../docs/programming-rules.md)生成唯一正式周表。草案仅在聊天中讨论。先用 `python scripts/validate_training_plan.py <周表路径>` 核对内容，再用 `python scripts/week_checklist.py <周表路径> --html` 生成手机页。Week02 起采用逐组格式，早期周表按历史记录阅读。
+按[个人档案](../docs/personal/training-profile.md)、[动作要求](../docs/exercises/exercise-requirements.md)和[编排规则](../docs/methods/programming-rules.md)生成唯一正式周表。草案仅在聊天中讨论。先用 `python scripts/validate_training_plan.py <周表路径>` 核对内容，再用 `python scripts/week_checklist.py <周表路径> --html` 生成手机页。Week02 起采用逐组格式，早期周表按历史记录阅读。
 
-计划采用六列 HTML 表格。左侧动作名跨行，右侧逐组展示目标。完成、跳过、实做数据和额外加练统一见同周复盘。详见[周计划与实练记录](../docs/programming-rules.md#周计划与实练记录)。
+计划采用六列 HTML 表格。左侧动作名跨行，右侧逐组展示目标。完成、跳过、实做数据和额外加练统一见同周复盘。详见[周计划与实练记录](../docs/methods/programming-rules.md#周计划与实练记录)。
 
 手机请用浏览器打开生成的 HTML，点选完成或跳过并填写实做。数据保存在当前浏览器，隐私模式或部分文件预览可能不保留。切换设备前请使用「导出复盘记录」，与同周复盘核对合并。导出不会自动写回仓库或训记。
 
@@ -60,7 +60,7 @@ report/
 
 ## 每周工作流
 
-周内更新实练与当周调整。周日结束后核对全周数据、恢复与下周可用时间，完成周复盘后再排下一周。校验通过后更新[时间线](weeks/README.md)，按授权分别交付本地计划、训记和 Git。完整步骤见[编排规则](../docs/programming-rules.md)。
+周内更新实练与当周调整。周日结束后核对全周数据、恢复与下周可用时间，完成周复盘后再排下一周。校验通过后更新[时间线](weeks/README.md)，按授权分别交付本地计划、训记和 Git。完整步骤见[编排规则](../docs/methods/programming-rules.md)。
 
 ## 命名约定
 

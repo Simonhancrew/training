@@ -1,6 +1,6 @@
 # 训练配置
 
-[动作要求与周量口径](../docs/exercise-requirements.md)展示当前配置和适用条件。[周表](../plan/weeks/README.md)决定当周执行内容。这里只维护长期的结构化规则，不写个人反馈、凭据、当周重量或训练结果。
+[动作要求与周量口径](../docs/exercises/exercise-requirements.md)展示当前配置和适用条件。[周表](../plan/weeks/README.md)决定当周执行内容。这里只维护长期的结构化规则，不写个人反馈、凭据、当周重量或训练结果。
 
 | 要修改的内容 | 文件 | 使用方式 |
 |---|---|---|
@@ -27,4 +27,4 @@ python3 -m unittest discover -s scripts
 python3 scripts/training_trends.py
 ```
 
-按[交付检查](../docs/programming-rules.md#交付检查)校验当周计划，复核[离线报告](../report/README.md#离线趋势报告)中的新旧分类和历史变化。历史统计按当前配置重算，原始记录、正式计划和复盘保留原样。
+按[交付检查](../docs/methods/programming-rules.md#交付检查)校验当周计划，复核[离线报告](../report/README.md#离线趋势报告)中的新旧分类和历史变化。历史统计按当前配置重算，原始记录、正式计划和复盘保留原样。

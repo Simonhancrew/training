@@ -1,0 +1,1807 @@
+{
+  "documents": [
+    {
+      "path": "evidence/grading.md",
+      "title": "证据评价与引用",
+      "scope": "candidate",
+      "sections": [
+        "先明确研究问题",
+        "分开判断设计与可信度",
+        "收录与复查"
+      ],
+      "sources": []
+    },
+    {
+      "path": "evidence/references.md",
+      "title": "训练证据索引",
+      "scope": "local",
+      "sections": [
+        "动作与排课参考书籍",
+        "系统综述、荟萃分析和立场声明",
+        "胸背同日与上肢三日波动",
+        "公开课表实例",
+        "研究与局限",
+        "重单次与峰值调整",
+        "每周一次的证据有多强",
+        "减载与疲劳管理",
+        "高位下拉的把手与握法",
+        "直臂下压",
+        "篮球与膝髋踝训练",
+        "肘部活动与伸肘负荷",
+        "渐进超负荷与加重时机",
+        "教材查阅提示",
+        "证据边界"
+      ],
+      "sources": [
+        "DOI-10.3390/app122111138",
+        "PMID-17762369",
+        "PMID-18691376",
+        "PMID-19204579",
+        "PMID-19967584",
+        "PMID-20300012",
+        "PMID-20543740",
+        "PMID-20847705",
+        "PMID-23247672",
+        "PMID-24662157",
+        "PMID-25546444",
+        "PMID-25694615",
+        "PMID-26176615",
+        "PMID-26423706",
+        "PMID-27433992",
+        "PMID-27663764",
+        "PMID-28755103",
+        "PMID-29470825",
+        "PMID-30038824",
+        "PMID-30374942",
+        "PMID-30411350",
+        "PMID-30558493",
+        "PMID-30662500",
+        "PMID-30808663",
+        "PMID-31635206",
+        "PMID-32077380",
+        "PMID-32172680",
+        "PMID-32681399",
+        "PMID-32818059",
+        "PMID-32917000",
+        "PMID-33246163",
+        "PMID-33359798",
+        "PMID-33433148",
+        "PMID-33634677",
+        "PMID-34150494",
+        "PMID-34527944",
+        "PMID-34529179",
+        "PMID-34542869",
+        "PMID-34639599",
+        "PMID-34719942",
+        "PMID-34757594",
+        "PMID-35015560",
+        "PMID-35025093",
+        "PMID-35038063",
+        "PMID-35044672",
+        "PMID-35065297",
+        "PMID-35853460",
+        "PMID-36199287",
+        "PMID-36334240",
+        "PMID-37414459",
+        "PMID-37730925",
+        "PMID-38274324",
+        "PMID-38499934",
+        "PMID-38595233",
+        "PMID-38802121",
+        "PMID-38910451",
+        "PMID-38970765",
+        "PMID-39401870",
+        "PMID-39446750",
+        "PMID-39647778",
+        "PMID-40791980",
+        "PMID-40981044",
+        "PMID-41343037",
+        "PMID-41516438",
+        "PMID-41730991",
+        "PMID-41824225",
+        "PMID-41843416",
+        "PMID-7775488",
+        "WEB-01",
+        "WEB-02",
+        "WEB-03",
+        "WEB-06",
+        "WEB-07"
+      ]
+    },
+    {
+      "path": "exercises/accessory-selection.md",
+      "title": "辅项选择与篮球功能训练｜2026-12-14 讨论稿",
+      "scope": "local",
+      "sections": [
+        "证据怎么读",
+        "增肌候选",
+        "高位下拉的把手与握法",
+        "换握法时哪些肌肉的任务会变",
+        "直臂下压",
+        "腰带深蹲（犀牛腰带机）",
+        "肘部活动与伸肘负荷准备",
+        "从轻伸肘回到推类训练",
+        "腕部尺侧不适的康复与训练调整",
+        "负荷回顾（12-24 补记）",
+        "三个动作的说法",
+        "训练侧",
+        "分三段（痛感 ≤2/10，记录当时、练后和次晨）",
+        "已加入每周热身（12-21 起）",
+        "进阶与退阶",
+        "证据与限制",
+        "篮球功能与活动度",
+        "膝髋踝长期训练与单腿起跳",
+        "常规篮球准备与辅助动作",
+        "功能辅项与后链轮换"
+      ],
+      "sources": [
+        "PMID-25694615",
+        "PMID-26589483",
+        "PMID-32818059",
+        "PMID-32922646",
+        "PMID-33009197",
+        "PMID-33359798",
+        "PMID-33917036",
+        "PMID-34529179",
+        "PMID-35819335",
+        "PMID-38156065",
+        "PMID-38802121",
+        "PMID-39809454",
+        "PMID-40276368",
+        "PMID-40692697",
+        "PMID-41343037",
+        "PMID-41630124",
+        "PMID-41843416",
+        "PMID-42289715",
+        "WEB-04",
+        "WEB-05"
+      ]
+    },
+    {
+      "path": "exercises/exercise-requirements.md",
+      "title": "动作要求与周量口径",
+      "scope": "local",
+      "sections": [
+        "实练分类与协同参与",
+        "复核条件与器械"
+      ],
+      "sources": []
+    },
+    {
+      "path": "exercises/selection.md",
+      "title": "动作选择与替换",
+      "scope": "candidate",
+      "sections": [],
+      "sources": [
+        "PMID-20543740",
+        "PMID-32922646",
+        "PMID-33009197",
+        "PMID-37877099",
+        "PMID-40692697"
+      ]
+    },
+    {
+      "path": "function/functional-warmups.md",
+      "title": "功能热身与恢复动作",
+      "scope": "local",
+      "sections": [
+        "动作怎么做",
+        "证据能支持到哪一步",
+        "后续筛选"
+      ],
+      "sources": [
+        "PMID-16476915",
+        "PMID-26491608",
+        "PMID-27313171",
+        "PMID-29891614",
+        "PMID-30038824",
+        "PMID-31584855",
+        "PMID-32341799",
+        "PMID-34529179",
+        "PMID-35061213",
+        "PMID-35724360",
+        "PMID-37949605",
+        "PMID-38706660",
+        "PMID-41035524",
+        "PMID-41850271"
+      ]
+    },
+    {
+      "path": "function/selection.md",
+      "title": "功能练习选择",
+      "scope": "candidate",
+      "sections": [],
+      "sources": [
+        "PMID-29891614",
+        "PMID-30038824",
+        "PMID-31584855",
+        "PMID-32341799",
+        "PMID-35061213",
+        "PMID-35724360"
+      ]
+    },
+    {
+      "path": "integrations/xunji-api-v3-guide.md",
+      "title": "训记数据导入和导出 API v3",
+      "scope": "local",
+      "sections": [
+        "训练记录",
+        "读取训练",
+        "查询动作库",
+        "写入训练",
+        "删除单条训练",
+        "列出官方计划",
+        "读取计划日程",
+        "饮食记录",
+        "读取饮食",
+        "搜索食物",
+        "写入饮食",
+        "保存自定义食物",
+        "列出饮食模板",
+        "套用饮食模板",
+        "身体数据",
+        "读取身体数据",
+        "写入身体数据",
+        "个人模板",
+        "同步模板",
+        "修改模板"
+      ],
+      "sources": []
+    },
+    {
+      "path": "integrations/xunji-data.md",
+      "title": "训记数据同步",
+      "scope": "local",
+      "sections": [
+        "运行环境与命令",
+        "与周复盘核对",
+        "数据位置",
+        "接口与密钥",
+        "脚本",
+        "Git 白名单",
+        "Agent 模板写入与校验"
+      ],
+      "sources": []
+    },
+    {
+      "path": "knowledge/hip-extension-and-effort.md",
+      "title": "髋伸动作选择与工作组强度",
+      "scope": "local",
+      "sections": [
+        "先选训练目标",
+        "RPE 与加档",
+        "研究与适用范围",
+        "周内分配与恢复"
+      ],
+      "sources": [
+        "PMID-10912892",
+        "PMID-32825976",
+        "PMID-37877099",
+        "PMID-38970765",
+        "PMID-41343037"
+      ]
+    },
+    {
+      "path": "knowledge/principles.md",
+      "title": "力量与肌肥大编排原则",
+      "scope": "candidate",
+      "sections": [
+        "决策示例"
+      ],
+      "sources": [
+        "PMID-32077380",
+        "PMID-32917000",
+        "PMID-36199287",
+        "PMID-37414459",
+        "PMID-38595233",
+        "PMID-38970765",
+        "PMID-41343037"
+      ]
+    },
+    {
+      "path": "maintenance.md",
+      "title": "知识库维护与迁移",
+      "scope": "local",
+      "sections": [
+        "查阅",
+        "录入和检查",
+        "提取给通用模板时"
+      ],
+      "sources": []
+    },
+    {
+      "path": "methods/programming-rules.md",
+      "title": "周计划编排与复盘",
+      "scope": "local",
+      "sections": [
+        "周计划与实练记录",
+        "写计划",
+        "合并打卡",
+        "时间和依据",
+        "排课与渐进",
+        "上肢三日波动",
+        "修改后的一致性复核",
+        "交付检查"
+      ],
+      "sources": []
+    },
+    {
+      "path": "methods/readiness.md",
+      "title": "状态监测与微调规则",
+      "scope": "local",
+      "sections": [
+        "原则",
+        "采集规范",
+        "基线算法",
+        "手工记录约定",
+        "触发阈值",
+        "与课表的结合",
+        "证据边界",
+        "不做的判断"
+      ],
+      "sources": [
+        "PMID-26423706",
+        "PMID-27663764",
+        "PMID-31178746",
+        "PMID-31635206",
+        "PMID-33143175",
+        "PMID-33246163",
+        "PMID-33520457",
+        "PMID-34639599",
+        "PMID-35038063",
+        "PMID-35853460",
+        "PMID-38910451",
+        "PMID-39647778",
+        "PMID-41516438",
+        "PMID-41824225"
+      ]
+    },
+    {
+      "path": "methods/weekly-review.md",
+      "title": "每周复盘与训练方法评估",
+      "scope": "local",
+      "sections": [
+        "建立可比记录",
+        "按目标评估",
+        "重单次与回退组",
+        "卧推双课分工",
+        "卧推四周试行",
+        "各主项应用",
+        "力量与背部指标",
+        "渐进决策表",
+        "疲劳与恢复",
+        "怎样评估一种训练方法"
+      ],
+      "sources": [
+        "PMID-30374942"
+      ]
+    },
+    {
+      "path": "models/selection.md",
+      "title": "训练模型选择",
+      "scope": "candidate",
+      "sections": [
+        "每周怎样分配",
+        "怎样改变负荷"
+      ],
+      "sources": [
+        "PMID-35044672",
+        "PMID-38595233",
+        "WEB-01",
+        "WEB-02"
+      ]
+    },
+    {
+      "path": "personal/lbp_mcgill_notes.md",
+      "title": "腰痛讲义笔记 · McGill 体系（球类/篮球）",
+      "scope": "private",
+      "sections": [
+        "一、整份讲义的一句话",
+        "二、它认定的致痛机制（p6–p8、p20–p23、p35、p59）",
+        "三、训练优先级（p14）",
+        "四、Big 3（p24、p30）+ 两个补充",
+        "五、评估：三个数字（p41）",
+        "六、明确「不要做」的（p28、p31、p35、p37）",
+        "七、篮球专项的 4 个缺口（p38–p58）",
+        "八、对照你自己的训练记录（2024-12 → 2026-10，D 阶段 1953 组）",
+        "九、给你的 6 分钟「护腰」流程（不占训练时间）",
+        "十、加进你现有计划的位置",
+        "十一、什么时候别自己练",
+        "附：页码索引"
+      ],
+      "sources": []
+    },
+    {
+      "path": "personal/strength-hypertrophy-function.md",
+      "title": "力量、形体与篮球功能的计划依据",
+      "scope": "private",
+      "sections": [
+        "这次为什么调整",
+        "肌群与主项覆盖评审",
+        "没有全部直接加回的内容",
+        "近期基线与实际训练",
+        "如何验证这次调整有效",
+        "本周后半周的临时肌肥大安排｜12 月 9 日确认",
+        "第 1 周训练量核对",
+        "卧推负荷与渐进评估｜2026-12-13",
+        "训练经历与实际依据",
+        "当前处方相对于 110 kg 的含义",
+        "高等级证据支持什么",
+        "推荐的响应方式，尚未改为执行处方",
+        "拉蹲核对与推送决定｜2026-12-13"
+      ],
+      "sources": [
+        "PMID-30374942",
+        "PMID-30558493",
+        "PMID-30662500",
+        "PMID-30808663",
+        "PMID-32077380",
+        "PMID-33433148",
+        "PMID-33634677",
+        "PMID-34757594",
+        "PMID-35015560",
+        "PMID-35025093",
+        "PMID-35038063",
+        "PMID-37414459",
+        "PMID-38970765",
+        "PMID-41343037",
+        "PMID-41843416"
+      ]
+    },
+    {
+      "path": "personal/training-exercises.md",
+      "title": "历史训练动作",
+      "scope": "private",
+      "sections": [
+        "排课时常用的动作",
+        "实练动作明细"
+      ],
+      "sources": []
+    },
+    {
+      "path": "personal/training-profile.md",
+      "title": "个人训练档案",
+      "scope": "private",
+      "sections": [
+        "目标与基线",
+        "建立专项追踪时的历史参照",
+        "可用时间与偏好",
+        "复盘时主动核对"
+      ],
+      "sources": []
+    },
+    {
+      "path": "README.md",
+      "title": "训练方法与证据索引",
+      "scope": "local",
+      "sections": [
+        "主题导航",
+        "排课前先读",
+        "规则维护位置",
+        "按问题查资料",
+        "怎样读一篇训练研究"
+      ],
+      "sources": [
+        "PMID-36199287"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "如何按时间和训练经历选模型",
+      "links": [
+        "models/selection.md",
+        "knowledge/principles.md"
+      ]
+    },
+    {
+      "question": "怎样找到某篇研究并判断可信度",
+      "links": [
+        "evidence/README.md",
+        "evidence/grading.md"
+      ]
+    },
+    {
+      "question": "每周一次重单次有多大把握，何时改为隔周",
+      "links": [
+        "evidence/references.md#每周一次的证据有多强",
+        "methods/weekly-review.md#卧推四周试行"
+      ]
+    },
+    {
+      "question": "胸背能否同日，如何轮换优先项",
+      "links": [
+        "methods/programming-rules.md#上肢三日波动",
+        "evidence/references.md#胸背同日与上肢三日波动"
+      ]
+    },
+    {
+      "question": "周一重卧推和第二次容量卧推怎么分工",
+      "links": [
+        "methods/weekly-review.md#卧推双课分工",
+        "methods/weekly-review.md#卧推四周试行"
+      ]
+    },
+    {
+      "question": "什么时候做 Top Single，回退组如何选重",
+      "links": [
+        "methods/weekly-review.md#重单次与回退组",
+        "evidence/references.md#重单次与峰值调整"
+      ]
+    },
+    {
+      "question": "怎样判断引体、划船和大剪刀有没有变强",
+      "links": [
+        "methods/weekly-review.md#力量与背部指标",
+        "../report/templates/week-review.md"
+      ]
+    },
+    {
+      "question": "哪一周做 Peaking，如何验收最大力量",
+      "links": [
+        "../plan/macrocycles/2026-12-14_2027-07-25_strength-macrocycle.md#四专项练习与峰值验收",
+        "evidence/references.md#重单次与峰值调整"
+      ]
+    },
+    {
+      "question": "查最近四场、各次数段表现和协同训练量",
+      "links": [
+        "../report/README.md#离线趋势报告",
+        "exercises/exercise-requirements.md#实练分类与协同参与"
+      ]
+    },
+    {
+      "question": "哪些动作曾引发不适",
+      "links": [
+        "../report/health/joint-history.md",
+        "personal/training-profile.md"
+      ]
+    },
+    {
+      "question": "修改后要复查哪些内容",
+      "links": [
+        "methods/programming-rules.md#修改后的一致性复核",
+        "../AGENTS.md#consistency-review-after-every-change"
+      ]
+    },
+    {
+      "question": "计划、打卡和复盘分别写什么",
+      "links": [
+        "methods/programming-rules.md#周计划与实练记录",
+        "../report/templates/week-review.md"
+      ]
+    },
+    {
+      "question": "下一次加重量、次数还是组数",
+      "links": [
+        "methods/weekly-review.md#渐进决策表",
+        "evidence/references.md#渐进超负荷与加重时机"
+      ]
+    },
+    {
+      "question": "周量够不够，力量和增肌如何兼顾",
+      "links": [
+        "methods/weekly-review.md#按目标评估",
+        "evidence/references.md#系统综述荟萃分析和立场声明"
+      ]
+    },
+    {
+      "question": "RDL、相扑硬拉与器械臀推怎样搭配",
+      "links": [
+        "knowledge/hip-extension-and-effort.md",
+        "knowledge/hip-extension-and-effort.md#研究与适用范围"
+      ]
+    },
+    {
+      "question": "划船、大剪刀或腿部器械是否太轻",
+      "links": [
+        "knowledge/hip-extension-and-effort.md#rpe-与加档",
+        "methods/weekly-review.md"
+      ]
+    },
+    {
+      "question": "哪个动作适合我",
+      "links": [
+        "exercises/accessory-selection.md#增肌候选",
+        "personal/training-exercises.md"
+      ]
+    },
+    {
+      "question": "下拉换把手或换轨迹会怎样",
+      "links": [
+        "exercises/accessory-selection.md#高位下拉的把手与握法",
+        "exercises/accessory-selection.md#直臂下压",
+        "evidence/references.md#高位下拉的把手与握法"
+      ]
+    },
+    {
+      "question": "热身如何加入脊柱、肩胛和单腿控制",
+      "links": [
+        "function/functional-warmups.md",
+        "methods/programming-rules.md"
+      ]
+    },
+    {
+      "question": "怎样练篮球功能、管理关节负荷",
+      "links": [
+        "exercises/accessory-selection.md#膝髋踝长期训练与单腿起跳",
+        "exercises/accessory-selection.md#肘部活动与伸肘负荷准备",
+        "evidence/references.md#篮球与膝髋踝训练",
+        "evidence/references.md#肘部活动与伸肘负荷",
+        "personal/lbp_mcgill_notes.md"
+      ]
+    },
+    {
+      "question": "恢复日怎么分配，如何覆盖推拉与手臂",
+      "links": [
+        "knowledge/hip-extension-and-effort.md#周内分配与恢复",
+        "../plan/weeks/README.md"
+      ]
+    },
+    {
+      "question": "今天是否要减量、减载周怎么排",
+      "links": [
+        "methods/readiness.md#基线算法",
+        "methods/readiness.md#触发阈值",
+        "methods/readiness.md#证据边界",
+        "evidence/references.md#减载与疲劳管理"
+      ]
+    },
+    {
+      "question": "之前为什么这样排",
+      "links": [
+        "personal/strength-hypertrophy-function.md",
+        "../plan/README.md",
+        "../report/weeks/README.md"
+      ]
+    },
+    {
+      "question": "数据从哪来，如何核对",
+      "links": [
+        "integrations/xunji-data.md",
+        "integrations/xunji-api-v3-guide.md",
+        "../report/templates/week-review.md"
+      ]
+    }
+  ],
+  "citations": {
+    "BOOK-01": [
+      {
+        "file": "evidence/references.md",
+        "section": "动作与排课参考书籍"
+      }
+    ],
+    "BOOK-02": [
+      {
+        "file": "evidence/references.md",
+        "section": "动作与排课参考书籍"
+      }
+    ],
+    "BOOK-03": [
+      {
+        "file": "evidence/references.md",
+        "section": "动作与排课参考书籍"
+      }
+    ],
+    "DOI-10.3390/app122111138": [
+      {
+        "file": "evidence/references.md",
+        "section": "直臂下压",
+        "line": 157
+      }
+    ],
+    "PMID-10912892": [
+      {
+        "file": "knowledge/hip-extension-and-effort.md",
+        "section": "研究与适用范围",
+        "line": 28
+      }
+    ],
+    "PMID-16476915": [
+      {
+        "file": "function/functional-warmups.md",
+        "section": "证据能支持到哪一步",
+        "line": 27
+      }
+    ],
+    "PMID-17762369": [
+      {
+        "file": "evidence/references.md",
+        "section": "减载与疲劳管理",
+        "line": 112
+      }
+    ],
+    "PMID-18691376": [
+      {
+        "file": "evidence/references.md",
+        "section": "高位下拉的把手与握法",
+        "line": 149
+      }
+    ],
+    "PMID-19204579": [
+      {
+        "file": "evidence/references.md",
+        "section": "渐进超负荷与加重时机",
+        "line": 193
+      }
+    ],
+    "PMID-19967584": [
+      {
+        "file": "evidence/references.md",
+        "section": "研究与局限",
+        "line": 72
+      }
+    ],
+    "PMID-20300012": [
+      {
+        "file": "evidence/references.md",
+        "section": "系统综述、荟萃分析和立场声明",
+        "line": 26
+      }
+    ],
+    "PMID-20543740": [
+      {
+        "file": "evidence/references.md",
+        "section": "高位下拉的把手与握法",
+        "line": 146
+      },
+      {
+        "file": "exercises/selection.md",
+        "section": "",
+        "line": 8
+      }
+    ],
+    "PMID-20847705": [
+      {
+        "file": "evidence/references.md",
+        "section": "研究与局限",
+        "line": 73
+      }
+    ],
+    "PMID-23247672": [
+      {
+        "file": "evidence/references.md",
+        "section": "减载与疲劳管理",
+        "line": 114
+      }
+    ],
+    "PMID-24662157": [
+      {
+        "file": "evidence/references.md",
+        "section": "高位下拉的把手与握法",
+        "line": 145
+      }
+    ],
+    "PMID-25546444": [
+      {
+        "file": "evidence/references.md",
+        "section": "系统综述、荟萃分析和立场声明",
+        "line": 27
+      }
+    ],
+    "PMID-25694615": [
+      {
+        "file": "evidence/references.md",
+        "section": "肘部活动与伸肘负荷",
+        "line": 180
+      },
+      {
+        "file": "exercises/accessory-selection.md",
+        "section": "常规篮球准备与辅助动作",
+        "line": 239
+      }
+    ],
+    "PMID-26176615": [
+      {
+        "file": "evidence/references.md",
+        "section": "每周一次的证据有多强",
+        "line": 98
+      }
+    ],
+    "PMID-26423706": [
+      {
+        "file": "evidence/references.md",
+        "section": "系统综述、荟萃分析和立场声明",
+        "line": 42
+      },
+      {
+        "file": "evidence/references.md",
+        "section": "系统综述、荟萃分析和立场声明",
+        "line": 43
+      },
+      {
+        "file": "methods/readiness.md",
+        "section": "原则",
+        "line": 9
+      }
+    ],
+    "PMID-26491608": [
+      {
+        "file": "function/functional-warmups.md",
+        "section": "证据能支持到哪一步",
+        "line": 32
+      }
+    ],
+    "PMID-26589483": [
+      {
+        "file": "exercises/accessory-selection.md",
+        "section": "常规篮球准备与辅助动作",
+        "line": 237
+      }
+    ],
+    "PMID-27313171": [
+      {
+        "file": "function/functional-warmups.md",
+        "section": "证据能支持到哪一步",
+        "line": 29
+      }
+    ],
+    "PMID-27433992": [
+      {
+        "file": "evidence/references.md",
+        "section": "系统综述、荟萃分析和立场声明",
+        "line": 25
+      }
+    ],
+    "PMID-27663764": [
+      {
+        "file": "evidence/references.md",
+        "section": "系统综述、荟萃分析和立场声明",
+        "line": 48
+      },
+      {
+        "file": "methods/readiness.md",
+        "section": "证据边界",
+        "line": 76
+      }
+    ],
+    "PMID-28755103": [
+      {
+        "file": "evidence/references.md",
+        "section": "系统综述、荟萃分析和立场声明",
+        "line": 28
+      }
+    ],
+    "PMID-29470825": [
+      {
+        "file": "evidence/references.md",
+        "section": "系统综述、荟萃分析和立场声明",
+        "line": 24
+      }
+    ],
+    "PMID-29891614": [
+      {
+        "file": "function/functional-warmups.md",
+        "section": "证据能支持到哪一步",
+        "line": 32
+      },
+      {
+        "file": "function/selection.md",
+        "section": "",
+        "line": 10
+      }
+    ],
+    "PMID-30038824": [
+      {
+        "file": "evidence/references.md",
+        "section": "篮球与膝髋踝训练",
+        "line": 169
+      },
+      {
+        "file": "function/functional-warmups.md",
+        "section": "证据能支持到哪一步",
+        "line": 27
+      },
+      {
+        "file": "function/selection.md",
+        "section": "",
+        "line": 7
+      }
+    ],
+    "PMID-30374942": [
+      {
+        "file": "evidence/references.md",
+        "section": "系统综述、荟萃分析和立场声明",
+        "line": 36
+      },
+      {
+        "file": "methods/weekly-review.md",
+        "section": "疲劳与恢复",
+        "line": 110
+      },
+      {
+        "file": "personal/strength-hypertrophy-function.md",
+        "section": "这次为什么调整",
+        "line": 22
+      }
+    ],
+    "PMID-30411350": [
+      {
+        "file": "evidence/references.md",
+        "section": "高位下拉的把手与握法",
+        "line": 149
+      }
+    ],
+    "PMID-30558493": [
+      {
+        "file": "evidence/references.md",
+        "section": "系统综述、荟萃分析和立场声明",
+        "line": 22
+      },
+      {
+        "file": "personal/strength-hypertrophy-function.md",
+        "section": "这次为什么调整",
+        "line": 15
+      }
+    ],
+    "PMID-30662500": [
+      {
+        "file": "evidence/references.md",
+        "section": "教材查阅提示",
+        "line": 199
+      },
+      {
+        "file": "personal/strength-hypertrophy-function.md",
+        "section": "这次为什么调整",
+        "line": 23
+      }
+    ],
+    "PMID-30808663": [
+      {
+        "file": "evidence/references.md",
+        "section": "系统综述、荟萃分析和立场声明",
+        "line": 40
+      },
+      {
+        "file": "personal/strength-hypertrophy-function.md",
+        "section": "没有全部直接加回的内容",
+        "line": 45
+      }
+    ],
+    "PMID-31178746": [
+      {
+        "file": "methods/readiness.md",
+        "section": "证据边界",
+        "line": 75
+      }
+    ],
+    "PMID-31584855": [
+      {
+        "file": "function/functional-warmups.md",
+        "section": "证据能支持到哪一步",
+        "line": 28
+      },
+      {
+        "file": "function/selection.md",
+        "section": "",
+        "line": 8
+      }
+    ],
+    "PMID-31635206": [
+      {
+        "file": "evidence/references.md",
+        "section": "系统综述、荟萃分析和立场声明",
+        "line": 46
+      },
+      {
+        "file": "methods/readiness.md",
+        "section": "原则",
+        "line": 10
+      }
+    ],
+    "PMID-32077380": [
+      {
+        "file": "evidence/references.md",
+        "section": "系统综述、荟萃分析和立场声明",
+        "line": 31
+      },
+      {
+        "file": "evidence/references.md",
+        "section": "研究与局限",
+        "line": 70
+      },
+      {
+        "file": "knowledge/principles.md",
+        "section": "决策示例",
+        "line": 16
+      },
+      {
+        "file": "personal/strength-hypertrophy-function.md",
+        "section": "这次为什么调整",
+        "line": 20
+      }
+    ],
+    "PMID-32172680": [
+      {
+        "file": "evidence/references.md",
+        "section": "减载与疲劳管理",
+        "line": 113
+      }
+    ],
+    "PMID-32341799": [
+      {
+        "file": "function/functional-warmups.md",
+        "section": "证据能支持到哪一步",
+        "line": 30
+      },
+      {
+        "file": "function/selection.md",
+        "section": "",
+        "line": 9
+      }
+    ],
+    "PMID-32681399": [
+      {
+        "file": "evidence/references.md",
+        "section": "每周一次的证据有多强",
+        "line": 96
+      }
+    ],
+    "PMID-32818059": [
+      {
+        "file": "evidence/references.md",
+        "section": "肘部活动与伸肘负荷",
+        "line": 181
+      },
+      {
+        "file": "exercises/accessory-selection.md",
+        "section": "证据与限制",
+        "line": 205
+      }
+    ],
+    "PMID-32825976": [
+      {
+        "file": "knowledge/hip-extension-and-effort.md",
+        "section": "周内分配与恢复",
+        "line": 35
+      }
+    ],
+    "PMID-32917000": [
+      {
+        "file": "evidence/references.md",
+        "section": "每周一次的证据有多强",
+        "line": 97
+      },
+      {
+        "file": "knowledge/principles.md",
+        "section": "",
+        "line": 12
+      }
+    ],
+    "PMID-32922646": [
+      {
+        "file": "exercises/accessory-selection.md",
+        "section": "增肌候选",
+        "line": 19
+      },
+      {
+        "file": "exercises/selection.md",
+        "section": "",
+        "line": 7
+      }
+    ],
+    "PMID-33009197": [
+      {
+        "file": "exercises/accessory-selection.md",
+        "section": "增肌候选",
+        "line": 30
+      },
+      {
+        "file": "exercises/selection.md",
+        "section": "",
+        "line": 11
+      }
+    ],
+    "PMID-33143175": [
+      {
+        "file": "methods/readiness.md",
+        "section": "证据边界",
+        "line": 73
+      }
+    ],
+    "PMID-33246163": [
+      {
+        "file": "evidence/references.md",
+        "section": "系统综述、荟萃分析和立场声明",
+        "line": 45
+      },
+      {
+        "file": "methods/readiness.md",
+        "section": "证据边界",
+        "line": 74
+      }
+    ],
+    "PMID-33359798": [
+      {
+        "file": "evidence/references.md",
+        "section": "篮球与膝髋踝训练",
+        "line": 170
+      },
+      {
+        "file": "exercises/accessory-selection.md",
+        "section": "常规篮球准备与辅助动作",
+        "line": 236
+      }
+    ],
+    "PMID-33433148": [
+      {
+        "file": "evidence/references.md",
+        "section": "系统综述、荟萃分析和立场声明",
+        "line": 20
+      },
+      {
+        "file": "personal/strength-hypertrophy-function.md",
+        "section": "这次为什么调整",
+        "line": 18
+      },
+      {
+        "file": "personal/strength-hypertrophy-function.md",
+        "section": "高等级证据支持什么",
+        "line": 113
+      }
+    ],
+    "PMID-33520457": [
+      {
+        "file": "methods/readiness.md",
+        "section": "证据边界",
+        "line": 78
+      }
+    ],
+    "PMID-33634677": [
+      {
+        "file": "evidence/references.md",
+        "section": "系统综述、荟萃分析和立场声明",
+        "line": 38
+      },
+      {
+        "file": "personal/strength-hypertrophy-function.md",
+        "section": "这次为什么调整",
+        "line": 16
+      }
+    ],
+    "PMID-33917036": [
+      {
+        "file": "exercises/accessory-selection.md",
+        "section": "常规篮球准备与辅助动作",
+        "line": 241
+      }
+    ],
+    "PMID-34150494": [
+      {
+        "file": "evidence/references.md",
+        "section": "肘部活动与伸肘负荷",
+        "line": 183
+      }
+    ],
+    "PMID-34527944": [
+      {
+        "file": "evidence/references.md",
+        "section": "每周一次的证据有多强",
+        "line": 94
+      }
+    ],
+    "PMID-34529179": [
+      {
+        "file": "evidence/references.md",
+        "section": "篮球与膝髋踝训练",
+        "line": 167
+      },
+      {
+        "file": "exercises/accessory-selection.md",
+        "section": "常规篮球准备与辅助动作",
+        "line": 235
+      },
+      {
+        "file": "function/functional-warmups.md",
+        "section": "证据能支持到哪一步",
+        "line": 33
+      }
+    ],
+    "PMID-34542869": [
+      {
+        "file": "evidence/references.md",
+        "section": "每周一次的证据有多强",
+        "line": 95
+      }
+    ],
+    "PMID-34639599": [
+      {
+        "file": "evidence/references.md",
+        "section": "系统综述、荟萃分析和立场声明",
+        "line": 44
+      },
+      {
+        "file": "methods/readiness.md",
+        "section": "证据边界",
+        "line": 73
+      }
+    ],
+    "PMID-34719942": [
+      {
+        "file": "evidence/references.md",
+        "section": "系统综述、荟萃分析和立场声明",
+        "line": 52
+      }
+    ],
+    "PMID-34757594": [
+      {
+        "file": "evidence/references.md",
+        "section": "系统综述、荟萃分析和立场声明",
+        "line": 39
+      },
+      {
+        "file": "personal/strength-hypertrophy-function.md",
+        "section": "这次为什么调整",
+        "line": 21
+      }
+    ],
+    "PMID-35015560": [
+      {
+        "file": "evidence/references.md",
+        "section": "系统综述、荟萃分析和立场声明",
+        "line": 21
+      },
+      {
+        "file": "evidence/references.md",
+        "section": "渐进超负荷与加重时机",
+        "line": 189
+      },
+      {
+        "file": "personal/strength-hypertrophy-function.md",
+        "section": "高等级证据支持什么",
+        "line": 112
+      }
+    ],
+    "PMID-35025093": [
+      {
+        "file": "evidence/references.md",
+        "section": "系统综述、荟萃分析和立场声明",
+        "line": 33
+      },
+      {
+        "file": "personal/strength-hypertrophy-function.md",
+        "section": "没有全部直接加回的内容",
+        "line": 44
+      }
+    ],
+    "PMID-35038063": [
+      {
+        "file": "evidence/references.md",
+        "section": "系统综述、荟萃分析和立场声明",
+        "line": 35
+      },
+      {
+        "file": "evidence/references.md",
+        "section": "渐进超负荷与加重时机",
+        "line": 191
+      },
+      {
+        "file": "methods/readiness.md",
+        "section": "证据边界",
+        "line": 78
+      },
+      {
+        "file": "personal/strength-hypertrophy-function.md",
+        "section": "高等级证据支持什么",
+        "line": 114
+      }
+    ],
+    "PMID-35044672": [
+      {
+        "file": "evidence/references.md",
+        "section": "系统综述、荟萃分析和立场声明",
+        "line": 34
+      },
+      {
+        "file": "evidence/references.md",
+        "section": "渐进超负荷与加重时机",
+        "line": 190
+      },
+      {
+        "file": "models/selection.md",
+        "section": "怎样改变负荷",
+        "line": 27
+      }
+    ],
+    "PMID-35061213": [
+      {
+        "file": "function/functional-warmups.md",
+        "section": "证据能支持到哪一步",
+        "line": 31
+      },
+      {
+        "file": "function/selection.md",
+        "section": "",
+        "line": 9
+      }
+    ],
+    "PMID-35065297": [
+      {
+        "file": "evidence/references.md",
+        "section": "系统综述、荟萃分析和立场声明",
+        "line": 32
+      }
+    ],
+    "PMID-35724360": [
+      {
+        "file": "function/functional-warmups.md",
+        "section": "证据能支持到哪一步",
+        "line": 26
+      },
+      {
+        "file": "function/selection.md",
+        "section": "",
+        "line": 7
+      }
+    ],
+    "PMID-35819335": [
+      {
+        "file": "exercises/accessory-selection.md",
+        "section": "增肌候选",
+        "line": 28
+      }
+    ],
+    "PMID-35853460": [
+      {
+        "file": "evidence/references.md",
+        "section": "系统综述、荟萃分析和立场声明",
+        "line": 47
+      },
+      {
+        "file": "methods/readiness.md",
+        "section": "采集规范",
+        "line": 24
+      }
+    ],
+    "PMID-36199287": [
+      {
+        "file": "evidence/references.md",
+        "section": "渐进超负荷与加重时机",
+        "line": 192
+      },
+      {
+        "file": "knowledge/principles.md",
+        "section": "",
+        "line": 11
+      },
+      {
+        "file": "README.md",
+        "section": "怎样读一篇训练研究",
+        "line": 74
+      }
+    ],
+    "PMID-36334240": [
+      {
+        "file": "evidence/references.md",
+        "section": "系统综述、荟萃分析和立场声明",
+        "line": 29
+      }
+    ],
+    "PMID-37414459": [
+      {
+        "file": "evidence/references.md",
+        "section": "系统综述、荟萃分析和立场声明",
+        "line": 23
+      },
+      {
+        "file": "evidence/references.md",
+        "section": "每周一次的证据有多强",
+        "line": 92
+      },
+      {
+        "file": "knowledge/principles.md",
+        "section": "",
+        "line": 7
+      },
+      {
+        "file": "personal/strength-hypertrophy-function.md",
+        "section": "这次为什么调整",
+        "line": 18
+      }
+    ],
+    "PMID-37730925": [
+      {
+        "file": "evidence/references.md",
+        "section": "系统综述、荟萃分析和立场声明",
+        "line": 41
+      }
+    ],
+    "PMID-37877099": [
+      {
+        "file": "exercises/selection.md",
+        "section": "",
+        "line": 10
+      },
+      {
+        "file": "knowledge/hip-extension-and-effort.md",
+        "section": "研究与适用范围",
+        "line": 27
+      }
+    ],
+    "PMID-37949605": [
+      {
+        "file": "function/functional-warmups.md",
+        "section": "证据能支持到哪一步",
+        "line": 26
+      }
+    ],
+    "PMID-38156065": [
+      {
+        "file": "exercises/accessory-selection.md",
+        "section": "增肌候选",
+        "line": 33
+      }
+    ],
+    "PMID-38274324": [
+      {
+        "file": "evidence/references.md",
+        "section": "减载与疲劳管理",
+        "line": 108
+      }
+    ],
+    "PMID-38499934": [
+      {
+        "file": "evidence/references.md",
+        "section": "减载与疲劳管理",
+        "line": 110
+      }
+    ],
+    "PMID-38595233": [
+      {
+        "file": "evidence/references.md",
+        "section": "研究与局限",
+        "line": 71
+      },
+      {
+        "file": "knowledge/principles.md",
+        "section": "",
+        "line": 10
+      },
+      {
+        "file": "models/selection.md",
+        "section": "怎样改变负荷",
+        "line": 27
+      }
+    ],
+    "PMID-38706660": [
+      {
+        "file": "function/functional-warmups.md",
+        "section": "证据能支持到哪一步",
+        "line": 28
+      }
+    ],
+    "PMID-38802121": [
+      {
+        "file": "evidence/references.md",
+        "section": "肘部活动与伸肘负荷",
+        "line": 182
+      },
+      {
+        "file": "exercises/accessory-selection.md",
+        "section": "证据与限制",
+        "line": 205
+      }
+    ],
+    "PMID-38910451": [
+      {
+        "file": "evidence/references.md",
+        "section": "系统综述、荟萃分析和立场声明",
+        "line": 49
+      },
+      {
+        "file": "methods/readiness.md",
+        "section": "证据边界",
+        "line": 77
+      }
+    ],
+    "PMID-38970765": [
+      {
+        "file": "evidence/references.md",
+        "section": "系统综述、荟萃分析和立场声明",
+        "line": 30
+      },
+      {
+        "file": "evidence/references.md",
+        "section": "每周一次的证据有多强",
+        "line": 93
+      },
+      {
+        "file": "knowledge/hip-extension-and-effort.md",
+        "section": "研究与适用范围",
+        "line": 26
+      },
+      {
+        "file": "knowledge/principles.md",
+        "section": "",
+        "line": 9
+      },
+      {
+        "file": "personal/strength-hypertrophy-function.md",
+        "section": "这次为什么调整",
+        "line": 19
+      },
+      {
+        "file": "personal/strength-hypertrophy-function.md",
+        "section": "高等级证据支持什么",
+        "line": 113
+      }
+    ],
+    "PMID-39401870": [
+      {
+        "file": "evidence/references.md",
+        "section": "篮球与膝髋踝训练",
+        "line": 168
+      }
+    ],
+    "PMID-39446750": [
+      {
+        "file": "evidence/references.md",
+        "section": "减载与疲劳管理",
+        "line": 111
+      }
+    ],
+    "PMID-39647778": [
+      {
+        "file": "evidence/references.md",
+        "section": "系统综述、荟萃分析和立场声明",
+        "line": 50
+      },
+      {
+        "file": "methods/readiness.md",
+        "section": "证据边界",
+        "line": 79
+      }
+    ],
+    "PMID-39809454": [
+      {
+        "file": "exercises/accessory-selection.md",
+        "section": "增肌候选",
+        "line": 27
+      }
+    ],
+    "PMID-40276368": [
+      {
+        "file": "exercises/accessory-selection.md",
+        "section": "增肌候选",
+        "line": 31
+      }
+    ],
+    "PMID-40692697": [
+      {
+        "file": "exercises/accessory-selection.md",
+        "section": "增肌候选",
+        "line": 25
+      },
+      {
+        "file": "exercises/selection.md",
+        "section": "",
+        "line": 9
+      }
+    ],
+    "PMID-40791980": [
+      {
+        "file": "evidence/references.md",
+        "section": "渐进超负荷与加重时机",
+        "line": 191
+      }
+    ],
+    "PMID-40981044": [
+      {
+        "file": "evidence/references.md",
+        "section": "高位下拉的把手与握法",
+        "line": 147
+      }
+    ],
+    "PMID-41035524": [
+      {
+        "file": "function/functional-warmups.md",
+        "section": "证据能支持到哪一步",
+        "line": 29
+      }
+    ],
+    "PMID-41343037": [
+      {
+        "file": "evidence/references.md",
+        "section": "系统综述、荟萃分析和立场声明",
+        "line": 37
+      },
+      {
+        "file": "evidence/references.md",
+        "section": "渐进超负荷与加重时机",
+        "line": 195
+      },
+      {
+        "file": "evidence/references.md",
+        "section": "教材查阅提示",
+        "line": 204
+      },
+      {
+        "file": "exercises/accessory-selection.md",
+        "section": "证据怎么读",
+        "line": 13
+      },
+      {
+        "file": "knowledge/hip-extension-and-effort.md",
+        "section": "研究与适用范围",
+        "line": 29
+      },
+      {
+        "file": "knowledge/principles.md",
+        "section": "",
+        "line": 8
+      },
+      {
+        "file": "personal/strength-hypertrophy-function.md",
+        "section": "这次为什么调整",
+        "line": 15
+      },
+      {
+        "file": "personal/strength-hypertrophy-function.md",
+        "section": "这次为什么调整",
+        "line": 17
+      },
+      {
+        "file": "personal/strength-hypertrophy-function.md",
+        "section": "第 1 周训练量核对",
+        "line": 73
+      }
+    ],
+    "PMID-41516438": [
+      {
+        "file": "evidence/references.md",
+        "section": "系统综述、荟萃分析和立场声明",
+        "line": 47
+      },
+      {
+        "file": "methods/readiness.md",
+        "section": "原则",
+        "line": 11
+      }
+    ],
+    "PMID-41630124": [
+      {
+        "file": "exercises/accessory-selection.md",
+        "section": "增肌候选",
+        "line": 29
+      }
+    ],
+    "PMID-41730991": [
+      {
+        "file": "evidence/references.md",
+        "section": "减载与疲劳管理",
+        "line": 109
+      }
+    ],
+    "PMID-41824225": [
+      {
+        "file": "evidence/references.md",
+        "section": "系统综述、荟萃分析和立场声明",
+        "line": 51
+      },
+      {
+        "file": "methods/readiness.md",
+        "section": "证据边界",
+        "line": 80
+      }
+    ],
+    "PMID-41843416": [
+      {
+        "file": "evidence/references.md",
+        "section": "系统综述、荟萃分析和立场声明",
+        "line": 19
+      },
+      {
+        "file": "evidence/references.md",
+        "section": "每周一次的证据有多强",
+        "line": 85
+      },
+      {
+        "file": "evidence/references.md",
+        "section": "渐进超负荷与加重时机",
+        "line": 189
+      },
+      {
+        "file": "exercises/accessory-selection.md",
+        "section": "证据怎么读",
+        "line": 13
+      },
+      {
+        "file": "personal/strength-hypertrophy-function.md",
+        "section": "这次为什么调整",
+        "line": 17
+      },
+      {
+        "file": "personal/strength-hypertrophy-function.md",
+        "section": "第 1 周训练量核对",
+        "line": 73
+      },
+      {
+        "file": "personal/strength-hypertrophy-function.md",
+        "section": "高等级证据支持什么",
+        "line": 112
+      }
+    ],
+    "PMID-41850271": [
+      {
+        "file": "function/functional-warmups.md",
+        "section": "证据能支持到哪一步",
+        "line": 30
+      }
+    ],
+    "PMID-42289715": [
+      {
+        "file": "exercises/accessory-selection.md",
+        "section": "常规篮球准备与辅助动作",
+        "line": 238
+      }
+    ],
+    "PMID-7775488": [
+      {
+        "file": "evidence/references.md",
+        "section": "高位下拉的把手与握法",
+        "line": 149
+      }
+    ],
+    "WEB-01": [
+      {
+        "file": "evidence/references.md",
+        "section": "公开课表实例",
+        "line": 62
+      },
+      {
+        "file": "models/selection.md",
+        "section": "每周怎样分配",
+        "line": 12
+      }
+    ],
+    "WEB-02": [
+      {
+        "file": "evidence/references.md",
+        "section": "公开课表实例",
+        "line": 63
+      },
+      {
+        "file": "models/selection.md",
+        "section": "怎样改变负荷",
+        "line": 24
+      }
+    ],
+    "WEB-03": [
+      {
+        "file": "evidence/references.md",
+        "section": "篮球与膝髋踝训练",
+        "line": 172
+      }
+    ],
+    "WEB-04": [
+      {
+        "file": "exercises/accessory-selection.md",
+        "section": "肘部活动与伸肘负荷准备",
+        "line": 107
+      }
+    ],
+    "WEB-05": [
+      {
+        "file": "exercises/accessory-selection.md",
+        "section": "肘部活动与伸肘负荷准备",
+        "line": 107
+      }
+    ],
+    "WEB-06": [
+      {
+        "file": "evidence/references.md",
+        "section": "篮球与膝髋踝训练",
+        "line": 172
+      }
+    ],
+    "WEB-07": [
+      {
+        "file": "evidence/references.md",
+        "section": "公开课表实例",
+        "line": 64
+      }
+    ]
+  },
+  "registry": "evidence/studies.json",
+  "catalog": "evidence/README.md"
+}

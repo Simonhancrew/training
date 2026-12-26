@@ -1,5 +1,7 @@
 # 训记数据导入和导出 API v3
 
+[知识库](../README.md) · 接口与运行说明
+
 Content-Type: application/json
 Accept-Encoding: gzip
 Authorization: Bearer <XUNJI_KEY>

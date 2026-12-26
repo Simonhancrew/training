@@ -1,0 +1,1551 @@
+[
+  {
+    "id": "PMID-41343037",
+    "title": "The Resistance Training Dose Response: Meta-Regressions Exploring the Effects of Weekly Volume and Frequency on Muscle Hypertrophy and Strength Gains.",
+    "year": 2026,
+    "doi": "10.1007/s40279-025-02344-w",
+    "pmcid": null,
+    "design": "meta-analysis",
+    "topics": [
+      "训练量",
+      "频率",
+      "力量",
+      "增肌"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41343037/"
+  },
+  {
+    "id": "PMID-40981044",
+    "title": "Electromyographic Analysis of Back Muscle Activation During Lat Pulldown Exercise: Effects of Grip Variations and Forearm Orientation.",
+    "year": 2025,
+    "doi": "10.3390/jfmk10030345",
+    "pmcid": "PMC12452428",
+    "design": "emg",
+    "topics": [
+      "背部",
+      "下拉",
+      "握法",
+      "肌电"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40981044/",
+    "aliases": [
+      "https://www.mdpi.com/2411-5142/10/3/345"
+    ]
+  },
+  {
+    "id": "PMID-42289715",
+    "title": "Effects of core training on physical performance in team-sport athletes: a systematic review and meta-analysis.",
+    "year": 2026,
+    "doi": "10.1186/s13102-026-01807-5",
+    "pmcid": "PMC13317330",
+    "design": "meta-analysis",
+    "topics": [
+      "核心",
+      "团队运动"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42289715/"
+  },
+  {
+    "id": "PMID-41850271",
+    "title": "Acute Effect of Thoracic Mobility Exercises on Respiratory Function and Thoracolumbar Mobility in Healthy Adults: A Pilot Crossover Trial.",
+    "year": 2026,
+    "doi": "10.1123/jsr.2025-0061",
+    "pmcid": null,
+    "design": "article",
+    "topics": [
+      "脊柱",
+      "胸椎",
+      "活动度"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41850271/"
+  },
+  {
+    "id": "PMID-41824225",
+    "title": "Monitoring Training Effects in Athletes: A Multidimensional Framework for Decision-Making.",
+    "year": 2026,
+    "doi": "10.1007/s40279-026-02417-4",
+    "pmcid": "PMC13388359",
+    "design": "review",
+    "topics": [
+      "恢复",
+      "监测"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41824225/"
+  },
+  {
+    "id": "PMID-41843416",
+    "title": "American College of Sports Medicine Position Stand. Resistance Training Prescription for Muscle Function, Hypertrophy, and Physical Performance in Healthy Adults: An Overview of Reviews.",
+    "year": 2026,
+    "doi": "10.1249/mss.0000000000003897",
+    "pmcid": "PMC12965823",
+    "design": "guideline",
+    "topics": [
+      "力量",
+      "增肌",
+      "指南"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41843416/"
+  },
+  {
+    "id": "PMID-41730991",
+    "title": "Effects of deload periods in resistance training on muscle hypertrophy and strength endurance in untrained young men using a randomized within subject design.",
+    "year": 2026,
+    "doi": "10.1038/s41598-026-40612-5",
+    "pmcid": "PMC13031491",
+    "design": "rct",
+    "topics": [
+      "减载",
+      "增肌"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41730991/"
+  },
+  {
+    "id": "PMID-41630124",
+    "title": "Hypertrophic Effects of Single- versus Multi-Joint Exercise: A Direct Comparison between Knee Extension and Leg Press.",
+    "year": 2026,
+    "doi": "10.1249/mss.0000000000003957",
+    "pmcid": "PMC13215645",
+    "design": "article",
+    "topics": [
+      "增肌",
+      "动作选择"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41630124/"
+  },
+  {
+    "id": "PMID-41516438",
+    "title": "Monitoring Training Adaptation and Recovery Status in Athletes Using Heart Rate Variability via Mobile Devices: A Narrative Review.",
+    "year": 2025,
+    "doi": "10.3390/s26010003",
+    "pmcid": "PMC12787763",
+    "design": "review",
+    "topics": [
+      "监测",
+      "恢复"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41516438/"
+  },
+  {
+    "id": "PMID-33433148",
+    "title": "Resistance Training Load Effects on Muscle Hypertrophy and Strength Gain: Systematic Review and Network Meta-analysis.",
+    "year": 2021,
+    "doi": "10.1249/mss.0000000000002585",
+    "pmcid": "PMC8126497",
+    "design": "meta-analysis",
+    "topics": [
+      "负荷",
+      "增肌",
+      "力量"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33433148/"
+  },
+  {
+    "id": "PMID-41035524",
+    "title": "Shoulder injuries prevention programmes in handball: a systematic review with meta-analysis.",
+    "year": 2025,
+    "doi": "10.1136/bmjsem-2024-002416",
+    "pmcid": "PMC12481263",
+    "design": "meta-analysis",
+    "topics": [
+      "肩部",
+      "防伤",
+      "手球"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41035524/"
+  },
+  {
+    "id": "PMID-40791980",
+    "title": "Autoregulated resistance training for maximal strength enhancement: A systematic review and network meta-analysis.",
+    "year": 2025,
+    "doi": "10.1016/j.jesf.2025.07.006",
+    "pmcid": "PMC12336695",
+    "design": "meta-analysis",
+    "topics": [
+      "自我调节",
+      "力量"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40791980/"
+  },
+  {
+    "id": "PMID-40692697",
+    "title": "Dumbbell versus cable lateral raises for lateral deltoid hypertrophy: an experimental study.",
+    "year": 2025,
+    "doi": "10.3389/fphys.2025.1611468",
+    "pmcid": "PMC12277279",
+    "design": "article",
+    "topics": [
+      "肩部",
+      "侧平举",
+      "增肌"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40692697/"
+  },
+  {
+    "id": "PMID-40276368",
+    "title": "The impact of resistance training on gluteus maximus hypertrophy: a systematic review and meta-analysis.",
+    "year": 2025,
+    "doi": "10.3389/fphys.2025.1542334",
+    "pmcid": "PMC12018462",
+    "design": "meta-analysis",
+    "topics": [
+      "臀部",
+      "增肌"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40276368/"
+  },
+  {
+    "id": "PMID-37414459",
+    "title": "Resistance training prescription for muscle strength and hypertrophy in healthy adults: a systematic review and Bayesian network meta-analysis.",
+    "year": 2023,
+    "doi": "10.1136/bjsports-2023-106807",
+    "pmcid": "PMC10579494",
+    "design": "meta-analysis",
+    "topics": [
+      "负荷",
+      "力量",
+      "增肌"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37414459/",
+    "aliases": [
+      "https://bjsm.bmj.com/content/57/18/1211"
+    ]
+  },
+  {
+    "id": "PMID-39809454",
+    "title": "Distinct muscle growth and strength adaptations after preacher and incline biceps curls.",
+    "year": 2025,
+    "doi": "10.1055/a-2517-0509",
+    "pmcid": null,
+    "design": "rct",
+    "topics": [
+      "二头",
+      "弯举",
+      "增肌"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39809454/"
+  },
+  {
+    "id": "PMID-39401870",
+    "title": "Best practice guide for patellofemoral pain based on synthesis of a systematic review, the patient voice and expert clinical reasoning.",
+    "year": 2024,
+    "doi": "10.1136/bjsports-2024-108110",
+    "pmcid": null,
+    "design": "guideline",
+    "topics": [
+      "膝",
+      "髌股疼痛"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39401870/"
+  },
+  {
+    "id": "PMID-39647778",
+    "title": "International norms for adult handgrip strength: A systematic review of data on 2.4 million adults aged 20 to 100+ years from 69 countries and regions.",
+    "year": 2025,
+    "doi": "10.1016/j.jshs.2024.101014",
+    "pmcid": "PMC11863340",
+    "design": "systematic-review",
+    "topics": [
+      "握力",
+      "监测"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39647778/"
+  },
+  {
+    "id": "PMID-39446750",
+    "title": "Resistance Training Prescription During Planned Deloading Periods: A Survey of Strength and Conditioning Coaches Across Varying Sporting Codes.",
+    "year": 2024,
+    "doi": "10.1519/jsc.0000000000004932",
+    "pmcid": null,
+    "design": "article",
+    "topics": [
+      "减载"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39446750/"
+  },
+  {
+    "id": "PMID-38970765",
+    "title": "Exploring the Dose-Response Relationship Between Estimated Resistance Training Proximity to Failure, Strength Gain, and Muscle Hypertrophy: A Series of Meta-Regressions.",
+    "year": 2024,
+    "doi": "10.1007/s40279-024-02069-2",
+    "pmcid": null,
+    "design": "meta-analysis",
+    "topics": [
+      "RIR",
+      "力量",
+      "增肌",
+      "力竭"
+    ],
+    "status": "reviewed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38970765/",
+    "population": "纳入抗阻训练干预研究的参与者",
+    "comparison": "不同估计剩余次数的探索性剂量回归",
+    "outcome": "肌肥大与力量",
+    "finding": "估计余力与力量变化关联较弱，增肌收益与更接近力竭相关。",
+    "limitations": "余力是估计值，不能据此推出通用最佳阈值。",
+    "certainty": "未正式评价",
+    "reviewed_on": "2026-12-26",
+    "review_scope": "摘要与既有笔记，未做全文偏倚评价"
+  },
+  {
+    "id": "PMID-38910451",
+    "title": "Validity of Rating of Perceived Exertion Scales in Relation to Movement Velocity and Exercise Intensity During Resistance-Exercise: A Systematic Review.",
+    "year": 2025,
+    "doi": "10.1177/19417381241260412",
+    "pmcid": "PMC11569527",
+    "design": "systematic-review",
+    "topics": [
+      "RPE",
+      "负荷"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38910451/"
+  },
+  {
+    "id": "PMID-38802121",
+    "title": "Manual therapy and exercise for lateral elbow pain.",
+    "year": 2024,
+    "doi": "10.1002/14651858.cd013042.pub2",
+    "pmcid": "PMC11129914",
+    "design": "meta-analysis",
+    "topics": [
+      "肘",
+      "疼痛"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38802121/"
+  },
+  {
+    "id": "PMID-38595233",
+    "title": "Efficacy of Split Versus Full-Body Resistance Training on Strength and Muscle Growth: A Systematic Review With Meta-Analysis.",
+    "year": 2024,
+    "doi": "10.1519/jsc.0000000000004774",
+    "pmcid": null,
+    "design": "meta-analysis",
+    "topics": [
+      "分化",
+      "力量",
+      "增肌"
+    ],
+    "status": "reviewed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38595233/",
+    "population": "健康成人，14 项研究共 392 人",
+    "comparison": "等周量的分化和全身训练",
+    "outcome": "力量与肌肥大",
+    "finding": "汇总结果未发现两种安排有显著差异。",
+    "limitations": "不能证明所有训练组合等效，也不确定个人最佳频率。",
+    "certainty": "未正式评价",
+    "reviewed_on": "2026-12-26",
+    "review_scope": "摘要与既有笔记，未做全文偏倚评价"
+  },
+  {
+    "id": "PMID-35065297",
+    "title": "Is hamstrings-to-quadriceps torque ratio useful for predicting anterior cruciate ligament and hamstring injuries? A systematic and critical review.",
+    "year": 2023,
+    "doi": "10.1016/j.jshs.2022.01.002",
+    "pmcid": "PMC10199143",
+    "design": "systematic-review",
+    "topics": [
+      "膝",
+      "腘绳肌"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35065297/"
+  },
+  {
+    "id": "PMID-35025093",
+    "title": "Comparison of Weightlifting, Traditional Resistance Training and Plyometrics on Strength, Power and Speed: A Systematic Review with Meta-Analysis.",
+    "year": 2022,
+    "doi": "10.1007/s40279-021-01627-2",
+    "pmcid": "PMC9213388",
+    "design": "meta-analysis",
+    "topics": [
+      "举重",
+      "爆发力"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35025093/"
+  },
+  {
+    "id": "PMID-38274324",
+    "title": "Gaining more from doing less? The effects of a one-week deload period during supervised resistance training on muscular adaptations.",
+    "year": 2024,
+    "doi": "10.7717/peerj.16777",
+    "pmcid": "PMC10809978",
+    "design": "rct",
+    "topics": [
+      "减载"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38274324/"
+  },
+  {
+    "id": "PMID-38499934",
+    "title": "Deloading Practices in Strength and Physique Sports: A Cross-sectional Survey.",
+    "year": 2024,
+    "doi": "10.1186/s40798-024-00691-y",
+    "pmcid": "PMC10948666",
+    "design": "article",
+    "topics": [
+      "减载"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38499934/"
+  },
+  {
+    "id": "PMID-38706660",
+    "title": "Effectiveness of specific scapular therapeutic exercises in patients with shoulder pain: a systematic review with meta-analysis.",
+    "year": 2024,
+    "doi": "10.1016/j.xrrt.2023.12.006",
+    "pmcid": "PMC11065746",
+    "design": "meta-analysis",
+    "topics": [
+      "肩胛",
+      "功能"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38706660/"
+  },
+  {
+    "id": "PMID-34719942",
+    "title": "Interventions for the Management of Acute and Chronic Low Back Pain: Revision 2021.",
+    "year": 2021,
+    "doi": "10.2519/jospt.2021.0304",
+    "pmcid": "PMC10508241",
+    "design": "guideline",
+    "topics": [
+      "下背",
+      "腰痛"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34719942/"
+  },
+  {
+    "id": "PMID-38156065",
+    "title": "Triceps surae muscle hypertrophy is greater after standing <i>versus</i> seated calf-raise training.",
+    "year": 2023,
+    "doi": "10.3389/fphys.2023.1272106",
+    "pmcid": "PMC10753835",
+    "design": "article",
+    "topics": [
+      "小腿",
+      "提踵",
+      "增肌"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38156065/"
+  },
+  {
+    "id": "PMID-35724360",
+    "title": "Evidence for Intrinsic Foot Muscle Training in Improving Foot Function: A Systematic Review and Meta-Analysis.",
+    "year": 2023,
+    "doi": "10.4085/1062-6050-0162.22",
+    "pmcid": "PMC10784881",
+    "design": "meta-analysis",
+    "topics": [
+      "足底",
+      "平衡"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35724360/"
+  },
+  {
+    "id": "PMID-37877099",
+    "title": "Hip thrust and back squat training elicit similar gluteus muscle hypertrophy and transfer similarly to the deadlift.",
+    "year": 2023,
+    "doi": "10.3389/fphys.2023.1279170",
+    "pmcid": "PMC10593473",
+    "design": "article",
+    "topics": [
+      "臀推",
+      "深蹲",
+      "增肌"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37877099/"
+  },
+  {
+    "id": "PMID-37949605",
+    "title": "Effects of intrinsic foot muscle strengthening on the medial longitudinal arch mobility and function: A systematic review.",
+    "year": 2023,
+    "doi": "10.1016/j.jbmt.2023.05.010",
+    "pmcid": null,
+    "design": "systematic-review",
+    "topics": [
+      "足底",
+      "短足"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37949605/"
+  },
+  {
+    "id": "PMID-36199287",
+    "title": "Progressive overload without progressing load? The effects of load or repetition progression on muscular adaptations.",
+    "year": 2022,
+    "doi": "10.7717/peerj.14142",
+    "pmcid": "PMC9528903",
+    "design": "rct",
+    "topics": [
+      "渐进超负荷",
+      "加重",
+      "次数"
+    ],
+    "status": "reviewed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36199287/",
+    "population": "有抗阻训练经验者，下肢训练",
+    "comparison": "8 周增加重量与增加次数",
+    "outcome": "肌肉厚度和力量",
+    "finding": "两种渐进方法均可获得适应。",
+    "limitations": "短期下肢试验不能指定其他动作的个人加重速度。",
+    "certainty": "未正式评价",
+    "reviewed_on": "2026-12-26",
+    "review_scope": "摘要与既有笔记，未做全文偏倚评价"
+  },
+  {
+    "id": "PMID-36334240",
+    "title": "Influence of Resistance Training Proximity-to-Failure on Skeletal Muscle Hypertrophy: A Systematic Review with Meta-analysis.",
+    "year": 2023,
+    "doi": "10.1007/s40279-022-01784-y",
+    "pmcid": "PMC9935748",
+    "design": "meta-analysis",
+    "topics": [
+      "力竭",
+      "增肌"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36334240/"
+  },
+  {
+    "id": "PMID-35819335",
+    "title": "Triceps brachii hypertrophy is substantially greater after elbow extension training performed in the overhead versus neutral arm position.",
+    "year": 2023,
+    "doi": "10.1080/17461391.2022.2100279",
+    "pmcid": null,
+    "design": "article",
+    "topics": [
+      "三头",
+      "增肌"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35819335/"
+  },
+  {
+    "id": "PMID-35853460",
+    "title": "Practices and Applications of Heart Rate Variability Monitoring in Endurance Athletes.",
+    "year": 2023,
+    "doi": "10.1055/a-1864-9726",
+    "pmcid": null,
+    "design": "review",
+    "topics": [
+      "HRV",
+      "耐力"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35853460/"
+  },
+  {
+    "id": "PMID-35061213",
+    "title": "The Effects of Trunk Muscle Training on Physical Fitness and Sport-Specific Performance in Young and Adult Athletes: A Systematic Review and Meta-Analysis.",
+    "year": 2022,
+    "doi": "10.1007/s40279-021-01637-0",
+    "pmcid": "PMC9213339",
+    "design": "meta-analysis",
+    "topics": [
+      "核心",
+      "运动表现"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35061213/"
+  },
+  {
+    "id": "PMID-35038063",
+    "title": "The Effect of Load and Volume Autoregulation on Muscular Strength and Hypertrophy: A Systematic Review and Meta-Analysis.",
+    "year": 2022,
+    "doi": "10.1186/s40798-021-00404-9",
+    "pmcid": "PMC8762534",
+    "design": "meta-analysis",
+    "topics": [
+      "自我调节",
+      "力量",
+      "增肌"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35038063/"
+  },
+  {
+    "id": "PMID-34757594",
+    "title": "Compatibility of Concurrent Aerobic and Strength Training for Skeletal Muscle Size and Function: An Updated Systematic Review and Meta-Analysis.",
+    "year": 2022,
+    "doi": "10.1007/s40279-021-01587-7",
+    "pmcid": "PMC8891239",
+    "design": "meta-analysis",
+    "topics": [
+      "有氧",
+      "并行训练"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34757594/"
+  },
+  {
+    "id": "PMID-35044672",
+    "title": "Effects of Periodization on Strength and Muscle Hypertrophy in Volume-Equated Resistance Training Programs: A Systematic Review and Meta-analysis.",
+    "year": 2022,
+    "doi": "10.1007/s40279-021-01636-1",
+    "pmcid": null,
+    "design": "meta-analysis",
+    "topics": [
+      "周期化",
+      "力量",
+      "增肌"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35044672/"
+  },
+  {
+    "id": "PMID-35015560",
+    "title": "Muscle hypertrophy and strength gains after resistance training with different volume-matched loads: a systematic review and meta-analysis.",
+    "year": 2022,
+    "doi": "10.1139/apnm-2021-0515",
+    "pmcid": null,
+    "design": "meta-analysis",
+    "topics": [
+      "力量",
+      "增肌",
+      "负荷"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35015560/"
+  },
+  {
+    "id": "PMID-34639599",
+    "title": "Heart Rate Variability-Guided Training for Enhancing Cardiac-Vagal Modulation, Aerobic Fitness, and Endurance Performance: A Methodological Systematic Review with Meta-Analysis.",
+    "year": 2021,
+    "doi": "10.3390/ijerph181910299",
+    "pmcid": "PMC8507742",
+    "design": "meta-analysis",
+    "topics": [
+      "HRV",
+      "耐力"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34639599/"
+  },
+  {
+    "id": "PMID-34542869",
+    "title": "Accuracy in Predicting Repetitions to Task Failure in Resistance Exercise: A Scoping Review and Exploratory Meta-analysis.",
+    "year": 2022,
+    "doi": "10.1007/s40279-021-01559-x",
+    "pmcid": null,
+    "design": "meta-analysis",
+    "topics": [
+      "RIR",
+      "余力"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34542869/"
+  },
+  {
+    "id": "PMID-34529179",
+    "title": "The Effectiveness of Neuromuscular Warmups for Lower Extremity Injury Prevention in Basketball: A Systematic Review.",
+    "year": 2021,
+    "doi": "10.1186/s40798-021-00355-1",
+    "pmcid": "PMC8446130",
+    "design": "systematic-review",
+    "topics": [
+      "篮球",
+      "热身",
+      "防伤"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34529179/"
+  },
+  {
+    "id": "PMID-33917036",
+    "title": "Strength Training versus Stretching for Improving Range of Motion: A Systematic Review and Meta-Analysis.",
+    "year": 2021,
+    "doi": "10.3390/healthcare9040427",
+    "pmcid": "PMC8067745",
+    "design": "meta-analysis",
+    "topics": [
+      "拉伸",
+      "活动度"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33917036/"
+  },
+  {
+    "id": "PMID-33009197",
+    "title": "Greater Hamstrings Muscle Hypertrophy but Similar Damage Protection after Training at Long versus Short Muscle Lengths.",
+    "year": 2021,
+    "doi": "10.1249/mss.0000000000002523",
+    "pmcid": "PMC7969179",
+    "design": "article",
+    "topics": [
+      "腘绳肌",
+      "腿弯举"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33009197/"
+  },
+  {
+    "id": "PMID-33634677",
+    "title": "Twice-daily sessions result in a greater muscle strength and a similar muscle hypertrophy compared to once-daily session in resistance-trained men.",
+    "year": 2022,
+    "doi": "10.23736/s0022-4707.21.12118-8",
+    "pmcid": null,
+    "design": "rct",
+    "topics": [
+      "频率",
+      "双练"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33634677/"
+  },
+  {
+    "id": "PMID-33520457",
+    "title": "Effects of subjective and objective autoregulation methods for intensity and volume on enhancing maximal strength during resistance-training interventions: a systematic review.",
+    "year": 2021,
+    "doi": "10.7717/peerj.10663",
+    "pmcid": "PMC7810043",
+    "design": "systematic-review",
+    "topics": [
+      "自我调节",
+      "力量"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33520457/"
+  },
+  {
+    "id": "PMID-33359798",
+    "title": "The effects of plyometric jump training on physical fitness attributes in basketball players: A meta-analysis.",
+    "year": 2022,
+    "doi": "10.1016/j.jshs.2020.12.005",
+    "pmcid": "PMC9729929",
+    "design": "meta-analysis",
+    "topics": [
+      "篮球",
+      "跳跃"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33359798/"
+  },
+  {
+    "id": "PMID-33337690",
+    "title": "Estimating Repetitions in Reserve in Four Commonly Used Resistance Exercises.",
+    "year": 2020,
+    "doi": "10.1519/jsc.0000000000003865",
+    "pmcid": null,
+    "design": "article",
+    "topics": [
+      "RIR"
+    ],
+    "status": "retracted",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33337690/"
+  },
+  {
+    "id": "PMID-33246163",
+    "title": "Factors that affect heart rate variability following acute resistance exercise: A systematic review and meta-analysis.",
+    "year": 2022,
+    "doi": "10.1016/j.jshs.2020.11.008",
+    "pmcid": "PMC9189698",
+    "design": "meta-analysis",
+    "topics": [
+      "HRV",
+      "恢复"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33246163/"
+  },
+  {
+    "id": "PMID-33143175",
+    "title": "HRV-Based Training for Improving VO2max in Endurance Athletes. A Systematic Review with Meta-Analysis.",
+    "year": 2020,
+    "doi": "10.3390/ijerph17217999",
+    "pmcid": "PMC7663087",
+    "design": "meta-analysis",
+    "topics": [
+      "HRV",
+      "耐力"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33143175/"
+  },
+  {
+    "id": "PMID-32818059",
+    "title": "Effectiveness of isometric exercise in the management of tendinopathy: a systematic review and meta-analysis of randomised trials.",
+    "year": 2020,
+    "doi": "10.1136/bmjsem-2020-000760",
+    "pmcid": "PMC7406028",
+    "design": "meta-analysis",
+    "topics": [
+      "等长",
+      "肌腱"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32818059/"
+  },
+  {
+    "id": "PMID-32922646",
+    "title": "Effects of Horizontal and Incline Bench Press on Neuromuscular Adaptations in Untrained Young Men.",
+    "year": 2020,
+    "doi": "10.70252/fdnb1158",
+    "pmcid": "PMC7449336",
+    "design": "article",
+    "topics": [
+      "卧推",
+      "胸",
+      "上斜"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32922646/"
+  },
+  {
+    "id": "PMID-32681399",
+    "title": "Test-Retest Reliability of the One-Repetition Maximum (1RM) Strength Assessment: a Systematic Review.",
+    "year": 2020,
+    "doi": "10.1186/s40798-020-00260-z",
+    "pmcid": "PMC7367986",
+    "design": "systematic-review",
+    "topics": [
+      "1RM",
+      "测试"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32681399/"
+  },
+  {
+    "id": "PMID-32341799",
+    "title": "Clinical reasoning framework for thoracic spine exercise prescription in sport: a systematic review and narrative synthesis.",
+    "year": 2020,
+    "doi": "10.1136/bmjsem-2019-000713",
+    "pmcid": "PMC7173996",
+    "design": "systematic-review",
+    "topics": [
+      "脊柱",
+      "胸椎"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32341799/"
+  },
+  {
+    "id": "PMID-32172680",
+    "title": "Effects of tapering on neuromuscular and metabolic fitness in team sports: a systematic review and meta-analysis.",
+    "year": 2021,
+    "doi": "10.1080/17461391.2020.1736183",
+    "pmcid": null,
+    "design": "meta-analysis",
+    "topics": [
+      "减量",
+      "团队运动"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32172680/"
+  },
+  {
+    "id": "PMID-32077380",
+    "title": "What influence does resistance exercise order have on muscular strength gains and muscle hypertrophy? A systematic review and meta-analysis.",
+    "year": 2021,
+    "doi": "10.1080/17461391.2020.1733672",
+    "pmcid": null,
+    "design": "meta-analysis",
+    "topics": [
+      "动作顺序",
+      "力量",
+      "增肌"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32077380/"
+  },
+  {
+    "id": "PMID-32825976",
+    "title": "A systematic review and meta-analysis of the effects of foam rolling on range of motion, recovery and markers of athletic performance.",
+    "year": 2020,
+    "doi": "10.1016/j.jbmt.2020.01.007",
+    "pmcid": null,
+    "design": "meta-analysis",
+    "topics": [
+      "泡沫轴",
+      "活动度"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32825976/"
+  },
+  {
+    "id": "PMID-31635206",
+    "title": "Heart Rate Variability, Neuromuscular and Perceptual Recovery Following Resistance Training.",
+    "year": 2019,
+    "doi": "10.3390/sports7100225",
+    "pmcid": "PMC6835520",
+    "design": "article",
+    "topics": [
+      "HRV",
+      "恢复"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31635206/"
+  },
+  {
+    "id": "PMID-31584855",
+    "title": "Serratus Anterior and Upper Trapezius Electromyographic Analysis of the Push-Up Plus Exercise: A Systematic Review and Meta-Analysis.",
+    "year": 2019,
+    "doi": "10.4085/1062-6050-237-18",
+    "pmcid": "PMC6863690",
+    "design": "meta-analysis",
+    "topics": [
+      "肩胛",
+      "前锯肌",
+      "肌电"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31584855/"
+  },
+  {
+    "id": "PMID-31178746",
+    "title": "Heart Rate Variability Monitoring During Strength and High-Intensity Interval Training Overload Microcycles.",
+    "year": 2019,
+    "doi": "10.3389/fphys.2019.00582",
+    "pmcid": "PMC6538885",
+    "design": "article",
+    "topics": [
+      "HRV",
+      "恢复"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31178746/"
+  },
+  {
+    "id": "PMID-30808663",
+    "title": "Including the Nordic hamstring exercise in injury prevention programmes halves the rate of hamstring injuries: a systematic review and meta-analysis of 8459 athletes.",
+    "year": 2019,
+    "doi": "10.1136/bjsports-2018-100045",
+    "pmcid": null,
+    "design": "meta-analysis",
+    "topics": [
+      "北欧挺",
+      "腘绳肌",
+      "防伤"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30808663/"
+  },
+  {
+    "id": "PMID-30374942",
+    "title": "Effects of Evening Exercise on Sleep in Healthy Participants: A Systematic Review and Meta-Analysis.",
+    "year": 2019,
+    "doi": "10.1007/s40279-018-1015-0",
+    "pmcid": null,
+    "design": "meta-analysis",
+    "topics": [
+      "晚练",
+      "睡眠"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30374942/"
+  },
+  {
+    "id": "PMID-30558493",
+    "title": "How many times per week should a muscle be trained to maximize muscle hypertrophy? A systematic review and meta-analysis of studies examining the effects of resistance training frequency.",
+    "year": 2019,
+    "doi": "10.1080/02640414.2018.1555906",
+    "pmcid": null,
+    "design": "meta-analysis",
+    "topics": [
+      "频率",
+      "增肌"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30558493/"
+  },
+  {
+    "id": "PMID-30411350",
+    "title": "The moment arms of the muscles spanning the glenohumeral joint: a systematic review.",
+    "year": 2019,
+    "doi": "10.1111/joa.12903",
+    "pmcid": null,
+    "design": "systematic-review",
+    "topics": [
+      "肩",
+      "背",
+      "力臂"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30411350/"
+  },
+  {
+    "id": "PMID-30662500",
+    "title": "An electromyographic and kinetic comparison of conventional and Romanian deadlifts.",
+    "year": 2018,
+    "doi": "10.1016/j.jesf.2018.08.001",
+    "pmcid": "PMC6323186",
+    "design": "emg",
+    "topics": [
+      "硬拉",
+      "RDL",
+      "肌电"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30662500/"
+  },
+  {
+    "id": "PMID-29891614",
+    "title": "The Adductor Strengthening Programme prevents groin problems among male football players: a cluster-randomised controlled trial.",
+    "year": 2019,
+    "doi": "10.1136/bjsports-2017-098937",
+    "pmcid": null,
+    "design": "rct",
+    "topics": [
+      "髋",
+      "内收",
+      "腹股沟"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29891614/"
+  },
+  {
+    "id": "PMID-30038824",
+    "title": "THE EFFECT OF BRACING AND BALANCE TRAINING ON ANKLE SPRAIN INCIDENCE AMONG ATHLETES: A SYSTEMATIC REVIEW WITH META-ANALYSIS.",
+    "year": 2018,
+    "doi": "10.26603/ijspt20180379",
+    "pmcid": "PMC6044595",
+    "design": "meta-analysis",
+    "topics": [
+      "踝",
+      "平衡",
+      "防伤"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30038824/"
+  },
+  {
+    "id": "PMID-29470825",
+    "title": "Effect of Resistance Training Frequency on Gains in Muscular Strength: A Systematic Review and Meta-Analysis.",
+    "year": 2018,
+    "doi": "10.1007/s40279-018-0872-x",
+    "pmcid": null,
+    "design": "meta-analysis",
+    "topics": [
+      "频率",
+      "力量"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29470825/"
+  },
+  {
+    "id": "PMID-28755103",
+    "title": "The Effect of Weekly Set Volume on Strength Gain: A Meta-Analysis.",
+    "year": 2017,
+    "doi": "10.1007/s40279-017-0762-7",
+    "pmcid": "PMC5684266",
+    "design": "meta-analysis",
+    "topics": [
+      "训练量",
+      "力量"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28755103/"
+  },
+  {
+    "id": "PMID-27663764",
+    "title": "The countermovement jump to monitor neuromuscular status: A meta-analysis.",
+    "year": 2017,
+    "doi": "10.1016/j.jsams.2016.08.011",
+    "pmcid": null,
+    "design": "meta-analysis",
+    "topics": [
+      "纵跳",
+      "监测"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27663764/"
+  },
+  {
+    "id": "PMID-27433992",
+    "title": "Dose-response relationship between weekly resistance training volume and increases in muscle mass: A systematic review and meta-analysis.",
+    "year": 2017,
+    "doi": "10.1080/02640414.2016.1210197",
+    "pmcid": null,
+    "design": "meta-analysis",
+    "topics": [
+      "训练量",
+      "增肌"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27433992/"
+  },
+  {
+    "id": "PMID-27313171",
+    "title": "Preventing overuse shoulder injuries among throwing athletes: a cluster-randomised controlled trial in 660 elite handball players.",
+    "year": 2017,
+    "doi": "10.1136/bjsports-2016-096226",
+    "pmcid": null,
+    "design": "rct",
+    "topics": [
+      "肩",
+      "手球",
+      "防伤"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27313171/"
+  },
+  {
+    "id": "PMID-26589483",
+    "title": "Large eccentric strength increase using the Copenhagen Adduction exercise in football: A randomized controlled trial.",
+    "year": 2016,
+    "doi": "10.1111/sms.12585",
+    "pmcid": null,
+    "design": "rct",
+    "topics": [
+      "髋",
+      "内收",
+      "哥本哈根"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26589483/"
+  },
+  {
+    "id": "PMID-26491608",
+    "title": "AN EXAMINATION OF THE GLUTEAL MUSCLE ACTIVITY ASSOCIATED WITH DYNAMIC HIP ABDUCTION AND HIP EXTERNAL ROTATION EXERCISE: A SYSTEMATIC REVIEW.",
+    "year": 2015,
+    "doi": null,
+    "pmcid": "PMC4595911",
+    "design": "systematic-review",
+    "topics": [
+      "臀部",
+      "髋外展",
+      "肌电"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26491608/"
+  },
+  {
+    "id": "PMID-26176615",
+    "title": "Determinant factors of pull-up performance in trained athletes.",
+    "year": 2016,
+    "doi": null,
+    "pmcid": null,
+    "design": "article",
+    "topics": [
+      "背部",
+      "引体"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26176615/"
+  },
+  {
+    "id": "PMID-26423706",
+    "title": "Monitoring the athlete training response: subjective self-reported measures trump commonly used objective measures: a systematic review.",
+    "year": 2016,
+    "doi": "10.1136/bjsports-2015-094758",
+    "pmcid": "PMC4789708",
+    "design": "systematic-review",
+    "topics": [
+      "恢复",
+      "主观反馈"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26423706/"
+  },
+  {
+    "id": "PMID-25546444",
+    "title": "Dose-response of 1, 3, and 5 sets of resistance exercise on strength, local muscular endurance, and hypertrophy.",
+    "year": 2015,
+    "doi": "10.1519/jsc.0000000000000758",
+    "pmcid": null,
+    "design": "rct",
+    "topics": [
+      "训练量",
+      "增肌"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25546444/"
+  },
+  {
+    "id": "PMID-25694615",
+    "title": "A systematic review of the effects of upper body warm-up on performance and injury.",
+    "year": 2015,
+    "doi": "10.1136/bjsports-2014-094228",
+    "pmcid": null,
+    "design": "systematic-review",
+    "topics": [
+      "热身",
+      "上肢"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25694615/"
+  },
+  {
+    "id": "PMID-24662157",
+    "title": "Effects of grip width on muscle strength and activation in the lat pull-down.",
+    "year": 2014,
+    "doi": "10.1097/jsc.0000000000000232",
+    "pmcid": null,
+    "design": "emg",
+    "topics": [
+      "背部",
+      "下拉",
+      "握距"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24662157/"
+  },
+  {
+    "id": "PMID-23247672",
+    "title": "Prevention, diagnosis, and treatment of the overtraining syndrome: joint consensus statement of the European College of Sport Science and the American College of Sports Medicine.",
+    "year": 2013,
+    "doi": "10.1249/mss.0b013e318279a10a",
+    "pmcid": null,
+    "design": "guideline",
+    "topics": [
+      "疲劳",
+      "过度训练"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23247672/"
+  },
+  {
+    "id": "PMID-20847705",
+    "title": "The effect of an upper-body agonist-antagonist resistance training protocol on volume load and efficiency.",
+    "year": 2010,
+    "doi": "10.1519/jsc.0b013e3181e3826e",
+    "pmcid": null,
+    "design": "article",
+    "topics": [
+      "推拉",
+      "配对",
+      "卧推",
+      "划船"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20847705/"
+  },
+  {
+    "id": "PMID-20543740",
+    "title": "Grip width and forearm orientation effects on muscle activity during the lat pull-down.",
+    "year": 2010,
+    "doi": "10.1519/jsc.0b013e3181ddb0ab",
+    "pmcid": null,
+    "design": "rct",
+    "topics": [
+      "背部",
+      "下拉",
+      "握法"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20543740/"
+  },
+  {
+    "id": "PMID-20300012",
+    "title": "Single vs. multiple sets of resistance exercise for muscle hypertrophy: a meta-analysis.",
+    "year": 2010,
+    "doi": "10.1519/jsc.0b013e3181d4d436",
+    "pmcid": null,
+    "design": "meta-analysis",
+    "topics": [
+      "训练量",
+      "增肌"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20300012/"
+  },
+  {
+    "id": "PMID-19967584",
+    "title": "Effects of agonist-antagonist complex resistance training on upper body strength and power development.",
+    "year": 2009,
+    "doi": "10.1080/02640410903365677",
+    "pmcid": null,
+    "design": "rct",
+    "topics": [
+      "推拉",
+      "拮抗组",
+      "卧推",
+      "划船"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19967584/"
+  },
+  {
+    "id": "PMID-19204579",
+    "title": "American College of Sports Medicine position stand. Progression models in resistance training for healthy adults.",
+    "year": 2009,
+    "doi": "10.1249/mss.0b013e3181915670",
+    "pmcid": null,
+    "design": "guideline",
+    "topics": [
+      "渐进超负荷",
+      "指南"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19204579/"
+  },
+  {
+    "id": "PMID-18691376",
+    "title": "Moment arms of the muscles crossing the anatomical shoulder.",
+    "year": 2008,
+    "doi": "10.1111/j.1469-7580.2008.00965.x",
+    "pmcid": null,
+    "design": "article",
+    "topics": [
+      "肩",
+      "力臂"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/18691376/"
+  },
+  {
+    "id": "PMID-17762369",
+    "title": "Effects of tapering on performance: a meta-analysis.",
+    "year": 2007,
+    "doi": "10.1249/mss.0b013e31806010e0",
+    "pmcid": null,
+    "design": "meta-analysis",
+    "topics": [
+      "减量",
+      "Peaking"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17762369/"
+  },
+  {
+    "id": "PMID-16476915",
+    "title": "The effect of a balance training program on the risk of ankle sprains in high school athletes.",
+    "year": 2006,
+    "doi": "10.1177/0363546505284191",
+    "pmcid": null,
+    "design": "rct",
+    "topics": [
+      "踝",
+      "平衡",
+      "篮球"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16476915/"
+  },
+  {
+    "id": "PMID-10912892",
+    "title": "A three-dimensional biomechanical analysis of sumo and conventional style deadlifts.",
+    "year": 2000,
+    "doi": "10.1097/00005768-200007000-00013",
+    "pmcid": null,
+    "design": "article",
+    "topics": [
+      "相扑",
+      "传统硬拉"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/10912892/"
+  },
+  {
+    "id": "PMID-7775488",
+    "title": "Variation of muscle moment arms with elbow and forearm position.",
+    "year": 1995,
+    "doi": "10.1016/0021-9290(94)00114-j",
+    "pmcid": null,
+    "design": "article",
+    "topics": [
+      "肘",
+      "前臂",
+      "力臂"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/7775488/"
+  },
+  {
+    "id": "PMID-37730925",
+    "title": "Integrating Deloading into Strength and Physique Sports Training Programmes: An International Delphi Consensus Approach.",
+    "year": 2023,
+    "doi": "10.1186/s40798-023-00633-0",
+    "pmcid": "PMC10511399",
+    "design": "consensus",
+    "topics": [
+      "减载",
+      "共识"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37730925/"
+  },
+  {
+    "id": "PMID-34527944",
+    "title": "The Minimum Effective Training Dose Required for 1RM Strength in Powerlifters.",
+    "year": 2021,
+    "doi": "10.3389/fspor.2021.713655",
+    "pmcid": "PMC8435792",
+    "design": "multi-study",
+    "topics": [
+      "力量举",
+      "重单次",
+      "回退",
+      "TopSingle"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34527944/"
+  },
+  {
+    "id": "PMID-34150494",
+    "title": "Common tendinopathies around the elbow; what does current evidence say?",
+    "year": 2021,
+    "doi": "10.1016/j.jcot.2021.05.021",
+    "pmcid": "PMC8190485",
+    "design": "article",
+    "topics": [
+      "肘",
+      "肌腱"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34150494/"
+  },
+  {
+    "id": "PMID-32917000",
+    "title": "Tapering and Peaking Maximal Strength for Powerlifting Performance: A Review.",
+    "year": 2020,
+    "doi": "10.3390/sports8090125",
+    "pmcid": "PMC7552788",
+    "design": "review",
+    "topics": [
+      "力量举",
+      "减量",
+      "Peaking"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32917000/"
+  },
+  {
+    "id": "DOI-10.3390/app122111138",
+    "title": "Comparison of Electromyographic Activity during Barbell Pullover and Straight Arm Pulldown Exercises",
+    "year": 2022,
+    "doi": "10.3390/app122111138",
+    "design": "emg",
+    "topics": [
+      "直臂下压",
+      "仰卧上拉",
+      "背部"
+    ],
+    "status": "metadata",
+    "url": "https://doi.org/10.3390/app122111138",
+    "aliases": [
+      "https://www.mdpi.com/2076-3417/12/21/11138"
+    ]
+  },
+  {
+    "id": "WEB-01",
+    "title": "Brandon Campbell · PHUL",
+    "url": "https://www.muscleandstrength.com/workouts/phul-workout",
+    "design": "program",
+    "topics": [
+      "课表",
+      "推拉"
+    ],
+    "status": "metadata"
+  },
+  {
+    "id": "WEB-02",
+    "title": "Jim Wendler · 5/3/1 Boring But Big",
+    "url": "https://www.jimwendler.com/blogs/jimwendler-com/101077382-boring-but-big",
+    "design": "program",
+    "topics": [
+      "课表",
+      "推拉"
+    ],
+    "status": "metadata"
+  },
+  {
+    "id": "WEB-03",
+    "title": "Leeds NHS 分阶段恢复运动建议",
+    "url": "https://leedscommunityhealthcare.nhs.uk/our-services-a-z/musculoskeletal-msk/return-to-activity-or-sport-after-injury/",
+    "design": "patient-guide",
+    "topics": [
+      "膝",
+      "恢复"
+    ],
+    "status": "metadata"
+  },
+  {
+    "id": "WEB-04",
+    "title": "Leeds 教学医院肘部活动练习",
+    "url": "https://www.leedsth.nhs.uk/patients/resources/elbow-exercises/",
+    "design": "patient-guide",
+    "topics": [
+      "肘"
+    ],
+    "status": "metadata"
+  },
+  {
+    "id": "WEB-05",
+    "title": "NHS inform 渐进及次晨反应指引",
+    "url": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/arm-shoulder-and-hand-problems-and-conditions/exercises-for-elbow-problems/",
+    "design": "patient-guide",
+    "topics": [
+      "肘"
+    ],
+    "status": "metadata"
+  },
+  {
+    "id": "WEB-06",
+    "title": "NHS 膝痛分诊",
+    "url": "https://www.nhs.uk/symptoms/knee-pain/",
+    "design": "patient-guide",
+    "topics": [
+      "膝",
+      "恢复"
+    ],
+    "status": "metadata"
+  },
+  {
+    "id": "WEB-07",
+    "title": "StrengthLog · Upper/Lower/Full Body",
+    "url": "https://www.strengthlog.com/upper-lower-full-body-split/",
+    "design": "program",
+    "topics": [
+      "课表",
+      "推拉"
+    ],
+    "status": "metadata"
+  },
+  {
+    "id": "BOOK-01",
+    "title": "Science and Practice of Strength Training, 3rd ed.",
+    "design": "book",
+    "topics": [
+      "力量",
+      "教材"
+    ],
+    "status": "metadata"
+  },
+  {
+    "id": "BOOK-02",
+    "title": "Science and Development of Muscle Hypertrophy, 2nd ed.",
+    "design": "book",
+    "topics": [
+      "增肌",
+      "教材"
+    ],
+    "status": "metadata"
+  },
+  {
+    "id": "BOOK-03",
+    "title": "Triphasic Training",
+    "design": "book",
+    "topics": [
+      "力量",
+      "教材"
+    ],
+    "status": "metadata"
+  }
+]

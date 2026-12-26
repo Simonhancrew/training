@@ -1,6 +1,8 @@
 # 功能热身与恢复动作
 
-[动作库](accessory-selection.md) · [周计划](../plan/weeks/README.md) · [复盘方法](weekly-review.md)
+[知识库](../README.md) · 含当前训练者的应用示例，不直接用于其他人
+
+[动作库](../exercises/accessory-selection.md) · [周计划](../../plan/weeks/README.md) · [复盘方法](../methods/weekly-review.md)
 
 优先选择能解决眼前问题、可重复测量、不会拖累主课的动作。以下是起始剂量，研究结果对应的是各自的人群和完整方案。尤其要区分伤病发生率、功能测试成绩、关节活动度和肌电。
 

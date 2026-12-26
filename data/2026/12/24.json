@@ -59,6 +59,7 @@
             ],
             "truncated": false,
             "note": "",
+            "singleSide": false,
             "restTime": 30,
             "warn_restTime": 60
           },
@@ -85,6 +86,7 @@
             ],
             "truncated": false,
             "note": "",
+            "singleSide": false,
             "restTime": 30,
             "warn_restTime": 60
           },
@@ -111,6 +113,7 @@
             ],
             "truncated": false,
             "note": "",
+            "singleSide": false,
             "restTime": 30,
             "warn_restTime": 60
           },
@@ -207,6 +210,7 @@
             ],
             "truncated": false,
             "note": "",
+            "singleSide": false,
             "restTime": 180,
             "warn_restTime": 60
           },
@@ -303,6 +307,7 @@
             ],
             "truncated": false,
             "note": "",
+            "singleSide": false,
             "restTime": 180,
             "warn_restTime": 60
           },
@@ -371,6 +376,7 @@
             ],
             "truncated": false,
             "note": "",
+            "singleSide": false,
             "restTime": 120,
             "warn_restTime": 60
           },
@@ -453,6 +459,7 @@
             ],
             "truncated": false,
             "note": "",
+            "singleSide": false,
             "restTime": 120,
             "warn_restTime": 60
           },
@@ -507,21 +514,22 @@
             ],
             "truncated": false,
             "note": "",
+            "singleSide": false,
             "restTime": 60
           }
         ],
         "truncated": false,
-        "version": 1077357310
+        "version": 1079302897
       },
       {
         "localid": 1798090350854,
         "datestr": "2026-12-24",
         "title": "第2周 周四1224 晚胸托划船肩部",
-        "note": "calorie:23",
-        "start": 1798091022609,
-        "end": 1798091214949,
-        "started_at": 1798091022609,
-        "ended_at": 1798091214949,
+        "note": "calorie:79",
+        "start": 1798110952940,
+        "end": 1798111979953,
+        "started_at": 1798110952940,
+        "ended_at": 1798111979953,
         "movements": [
           {
             "index": 1,
@@ -546,6 +554,7 @@
             ],
             "truncated": false,
             "note": "",
+            "singleSide": false,
             "restTime": 30,
             "warn_restTime": 60
           },
@@ -572,6 +581,7 @@
             ],
             "truncated": false,
             "note": "",
+            "singleSide": false,
             "restTime": 30,
             "warn_restTime": 60
           },
@@ -654,6 +664,7 @@
             ],
             "truncated": false,
             "note": "",
+            "singleSide": false,
             "restTime": 120,
             "warn_restTime": 60
           },
@@ -665,11 +676,11 @@
             "sets": [
               {
                 "index": 1,
-                "done": false,
+                "done": true,
                 "weight": "5",
                 "unit": "kg",
                 "reps": "5",
-                "time": 0,
+                "time": 60,
                 "timeLabel": "",
                 "selfWeight": false,
                 "rpe": "",
@@ -679,8 +690,8 @@
               },
               {
                 "index": 2,
-                "done": false,
-                "weight": "7.5",
+                "done": true,
+                "weight": "10",
                 "unit": "kg",
                 "reps": "10",
                 "time": 0,
@@ -693,11 +704,11 @@
               },
               {
                 "index": 3,
-                "done": false,
-                "weight": "7.5",
+                "done": true,
+                "weight": "10",
                 "unit": "kg",
                 "reps": "10",
-                "time": 0,
+                "time": 90,
                 "timeLabel": "",
                 "selfWeight": false,
                 "rpe": "",
@@ -707,11 +718,11 @@
               },
               {
                 "index": 4,
-                "done": false,
-                "weight": "7.5",
+                "done": true,
+                "weight": "10",
                 "unit": "kg",
                 "reps": "10",
-                "time": 0,
+                "time": 90,
                 "timeLabel": "",
                 "selfWeight": false,
                 "rpe": "",
@@ -722,6 +733,7 @@
             ],
             "truncated": false,
             "note": "",
+            "singleSide": false,
             "restTime": 90,
             "warn_restTime": 60
           },
@@ -733,11 +745,11 @@
             "sets": [
               {
                 "index": 1,
-                "done": false,
+                "done": true,
                 "weight": "25",
                 "unit": "kg",
                 "reps": "5",
-                "time": 0,
+                "time": 60,
                 "timeLabel": "",
                 "selfWeight": false,
                 "rpe": "",
@@ -747,28 +759,28 @@
               },
               {
                 "index": 2,
-                "done": false,
+                "done": true,
                 "weight": "54",
                 "unit": "kg",
                 "reps": "10",
                 "time": 0,
                 "timeLabel": "",
                 "selfWeight": false,
-                "rpe": "",
+                "rpe": "7",
                 "note": "",
                 "comment": "晚间 反向飞鸟 工作 54 10 RPE7",
                 "setType": ""
               },
               {
                 "index": 3,
-                "done": false,
+                "done": true,
                 "weight": "54",
                 "unit": "kg",
                 "reps": "10",
                 "time": 0,
                 "timeLabel": "",
                 "selfWeight": false,
-                "rpe": "",
+                "rpe": "7",
                 "note": "",
                 "comment": "晚间 反向飞鸟 工作 54 10 RPE8",
                 "setType": ""
@@ -776,12 +788,13 @@
             ],
             "truncated": false,
             "note": "",
+            "singleSide": false,
             "restTime": 90,
             "warn_restTime": 60
           }
         ],
         "truncated": false,
-        "version": 1077413335
+        "version": 1079268167
       }
     ]
   }

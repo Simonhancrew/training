@@ -53,6 +53,40 @@ def previous_files(path, baseline):
             yield parse(copy, review)
 
 
+def check_layout(data, counts, errors, warnings):
+    lines = data['lines']
+    header = '| 日期 | 主题 | 抗阻组（含选做） | 控制组 |'
+    start = lines.index(header) if header in lines else -1
+    calendar = lines[start+1:start+9]
+    if (start < 0 or len(calendar) != 8 or not re.fullmatch(r'\|(?:\s*:?-{3,}:?\s*\|){4}', calendar[0])
+            or any(not re.match(r'\|\s*\d\d-\d\d\s*\|', row) for row in calendar[1:])):
+        errors.append('周历表头、分隔行与七天预算必须连续')
+    if any(line.strip() in ('## 周内调整与反馈', '## 逐组记录') for line in lines):
+        errors.append('周内调整与逐组记录只能写入同周复盘')
+    titles = set()
+    for line in lines:
+        if line.startswith('## '):
+            titles.clear()
+        elif line.startswith('### '):
+            if line.strip() in titles:
+                errors.append('同日时段重复：' + line[4:])
+            titles.add(line.strip())
+    intro = '\n'.join(lines[:start])
+    for muscle, total in counts.items():
+        for number in re.findall(r'(?:^|[\s，、；。])' + re.escape(muscle) + r'(?:部)? +(\d+) *组', intro):
+            if int(number) != total:
+                errors.append(f'周目标 {muscle} {number} 组与逐行上限 {total} 组不符')
+    parts = list(dict.fromkeys(part for _, part, _ in data['days'][2]['rows']))
+    stages = ['升温|有氧', '滚压|泡沫轴', '活动', '控制', '拉伸', '放松|呼吸']
+    if len(parts) != len(stages) or not all(re.search(pattern, part) for pattern, part in zip(stages, parts)):
+        warnings['恢复分段'] = '周三按升温、滚压、活动、控制、拉伸、呼吸放松分段'
+    for day in data['days']:
+        wrist = Counter(cells[1] for _, _, cells in day['rows'] if cells[2] == '准备' and
+                        cells[1] in ('腕伸等长', '腕屈等长', '尺偏等长'))
+        if wrist and (len(wrist) != 3 or set(wrist.values()) != {2}):
+            warnings['腕部准备'] = '安排腕部等长时核对腕伸、腕屈、尺偏各 2 组'
+
+
 def check(path, baseline=None, today=None):
     path = path.resolve()
     if not re.fullmatch(r"\d{4}-\d\d-\d\d_week\d{2}\.md", path.name):
@@ -180,6 +214,8 @@ def check(path, baseline=None, today=None):
     if (len(lines) != 1 or len(entries) != len(expected) or len(entries) != len(lines[0].split())
             or dict(counts) != expected):
         errors.append("部位上限与逐行统计不符，应为 " + " ".join(f"{k}={v}" for k,v in counts.items()))
+    if data['compact']:
+        check_layout(data, counts, errors, warnings)
     reasons = dict(re.findall(r"^- 例外 ([^｜\n]+)｜(.+)$", text, re.M))
     pending = [key for key in warnings if not reasons.get(key, "").strip()
                or "__" in reasons[key]]

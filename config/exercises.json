@@ -207,10 +207,27 @@
     "equipment": "assisted"
   },
   {
-    "name": "轮换背部",
+    "name": "悍马全肩伸下拉",
     "match": [
-      "大剪刀",
-      "直臂下压"
+      "悍马全肩伸下拉",
+      "悍马机全肩伸下拉"
+    ],
+    "primary": "背",
+    "secondary": [
+      "二头"
+    ],
+    "pattern": "垂直拉（肩伸）",
+    "watch": [
+      "肩",
+      "肘",
+      "腕"
+    ],
+    "equipment": "machine"
+  },
+  {
+    "name": "大剪刀",
+    "match": [
+      "大剪刀"
     ],
     "primary": "背",
     "secondary": [],
@@ -219,6 +236,19 @@
       "肩"
     ],
     "equipment": "pullover"
+  },
+  {
+    "name": "直臂下压",
+    "match": [
+      "直臂下压"
+    ],
+    "primary": "背",
+    "secondary": [],
+    "pattern": "肩伸",
+    "watch": [
+      "肩"
+    ],
+    "equipment": "handle"
   },
   {
     "name": "推举",

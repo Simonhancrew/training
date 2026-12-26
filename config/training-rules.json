@@ -49,24 +49,32 @@
       "min_sets": 3,
       "min_days": 1
     },
-    "轮换背部": {
+    "悍马全肩伸下拉": {
+      "min_sets": 0,
+      "min_days": 0
+    },
+    "大剪刀": {
+      "min_sets": 0,
+      "min_days": 0
+    },
+    "直臂下压": {
       "min_sets": 0,
       "min_days": 0
     },
     "推举": {
-      "min_sets": 1,
+      "min_sets": 2,
       "min_days": 1
     },
     "中束": {
-      "min_sets": 1,
+      "min_sets": 2,
       "min_days": 1
     },
     "后束": {
-      "min_sets": 1,
+      "min_sets": 2,
       "min_days": 1
     },
     "屈膝": {
-      "min_sets": 1,
+      "min_sets": 2,
       "min_days": 1
     },
     "二头": {
@@ -78,7 +86,7 @@
       "min_days": 1
     },
     "蹲主项": {
-      "min_sets": 1,
+      "min_sets": 2,
       "min_days": 1
     },
     "单腿": {
@@ -86,15 +94,15 @@
       "min_days": 0
     },
     "腿举": {
-      "min_sets": 1,
+      "min_sets": 2,
       "min_days": 1
     },
     "腿屈伸": {
-      "min_sets": 1,
+      "min_sets": 2,
       "min_days": 1
     },
     "主要髋铰链": {
-      "min_sets": 1,
+      "min_sets": 2,
       "min_days": 1
     },
     "地面硬拉": {
@@ -110,15 +118,15 @@
       "min_days": 1
     },
     "小腿": {
-      "min_sets": 1,
+      "min_sets": 2,
       "min_days": 1
     },
     "内收": {
-      "min_sets": 1,
+      "min_sets": 2,
       "min_days": 1
     },
     "外展": {
-      "min_sets": 1,
+      "min_sets": 2,
       "min_days": 1
     },
     "负重行走": {

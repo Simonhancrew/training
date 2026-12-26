@@ -44,6 +44,11 @@ def cache_path(day: str) -> Path:
     return RAW_DIR / f"{date:%Y}" / f"{date:%m}" / f"{date:%d}.json"
 
 
+def use_cache(path: Path, day: dt.date, *, force: bool, offline: bool, today: dt.date) -> bool:
+    """Today is always re-fetched: cache written earlier in the day may miss a later session."""
+    return path.exists() and (offline or (not force and day != today))
+
+
 def load_or_fetch(day: str, force: bool = False) -> dict:
     p = cache_path(day)
     p.parent.mkdir(parents=True, exist_ok=True)
@@ -323,14 +328,16 @@ def main() -> int:
     for d in daterange(start, end):
         day = d.isoformat()
         path = cache_path(day)
-        cached = path.exists() and (args.offline or not args.force)
+        cached = use_cache(path, d, force=args.force, offline=args.offline, today=dt.date.today())
+        if path.exists() and d == dt.date.today() and not args.offline:
+            print(f"  {day}  当天缓存可能缺少晚间训练，重新拉取", flush=True)
         if args.offline and not cached:
             continue
         try:
             if args.offline:
                 body = json.loads(path.read_text(encoding="utf-8"))
             else:
-                body = load_or_fetch(day, force=args.force)
+                body = load_or_fetch(day, force=args.force or d == dt.date.today())
         except Exception as exc:  # noqa: BLE001
             errors.append(f"{day}: {exc}")
             print(f"  {day}  ERROR {exc}", flush=True)

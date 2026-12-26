@@ -31,6 +31,42 @@ def sample():
 
 
 class PlanTests(unittest.TestCase):
+    def compact_sample(self):
+        from plan_layout import table
+        lines = ['| 日期 | 主题 | 抗阻组（含选做） | 控制组 |', '|---|---|---|---|']
+        rows = []
+        for line in sample().splitlines():
+            if line.startswith('| [ ]'):
+                rows.append([value.strip() for value in line.strip('|').split('|')])
+                continue
+            if rows:
+                lines.extend(table(rows))
+                rows = []
+            if not line.startswith('| 完成'):
+                lines.append(line)
+        return '\n'.join(lines)
+
+    def test_compact_layout(self):
+        text = self.compact_sample()
+        errors, _, pending, _, _ = self.check(text)
+        self.assertFalse(errors)
+        self.assertIn('恢复分段', pending)
+        for old, new in [('| 12-21', '\n| 12-21'), ('### 午间', '### 午间\n### 午间'),
+                         ('## 训练量核对', '## 周内调整与反馈\n## 训练量核对'),
+                         ('| 日期', '胸 8 组。\n| 日期')]:
+            with self.subTest(new=new):
+                self.assertTrue(self.check(text.replace(old, new, 1))[0])
+        wrist = text.replace('轻走', '腕伸等长').replace('恢复 1/1', '准备 1/1')
+        self.assertIn('腕部准备', self.check(wrist)[2])
+
+    def test_static_targets(self):
+        from week_checklist import static_page, parse
+        self.check(self.compact_sample())
+        page = static_page(parse(self.path, review=''))
+        self.assertEqual(page.count('<th rowspan="3">平板卧推</th>'), 2)
+        self.assertEqual(page.count('<td>工作 '), 9)
+        self.assertNotIn('实做', page)
+
     def setUp(self):
         self.root = Path(self.enterContext(tempfile.TemporaryDirectory()))
         self.path = self.root / "2026-12-21_week02.md"

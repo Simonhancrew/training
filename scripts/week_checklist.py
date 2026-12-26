@@ -1,11 +1,13 @@
 """Check a weekly Markdown log and optionally render a standalone check-in page."""
 import argparse
 import datetime as dt
+from html import escape
+from itertools import groupby
 import json
 import re
 from pathlib import Path
 
-from plan_layout import TABLE, expand, review_path
+from plan_layout import TABLE, expand, review_path, table
 
 HEADER = '完成 动作 类型 组次 计划kg 次数或时长 目标RPE 休息 实做kg 实做次数或时长 实际RPE'.split()
 WORK = {'工作', '选做', '顶组', '回退'}
@@ -84,6 +86,28 @@ def parse(path, review=None):
     return dict(lines=lines, days=days, name=path.stem, compact=compact)
 
 
+def static_page(data):
+    title = escape(data['lines'][0].removeprefix('# '))
+    output = [f'''<!doctype html><html lang="zh"><meta charset="utf-8"><title>{title}</title>
+<style>body{{max-width:960px;margin:auto;padding:16px;font:15px/1.5 system-ui;color:#163535}}
+table{{width:100%;border-collapse:collapse}}th,td{{border:1px solid #ccd9d8;padding:6px;text-align:left}}
+th{{background:#eef6f5}}h3{{color:#11645d}}h2,h3{{break-after:avoid}}tr{{break-inside:avoid}}</style>
+<h1>{title}</h1>''']
+    for line in data['lines'][1:]:
+        if line.startswith('## 周'):
+            break
+        if line.startswith('- '):
+            output.append(f'<p>{escape(line[2:])}</p>')
+    for day in data['days']:
+        output.append(f"<h2>{escape(day['title'])}</h2>")
+        output.append(f"<p>抗阻上限 {day['counts'][0]} 组 · 控制 {day['counts'][1]} 组</p>")
+        output.extend(f'<p>{escape(note)}</p>' for note in day['notes'])
+        for part, rows in groupby(day['rows'], key=lambda row: row[1]):
+            output.append(f'<h3>{escape(part)}</h3>')
+            output.extend(table(row[2] for row in rows))
+    return '\n'.join(output + ['</html>'])
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('week', type=Path)
@@ -104,6 +128,10 @@ def main():
         payload = json.dumps(data,ensure_ascii=False).replace('<',r'\u003c')
         out.write_text(PAGE.replace('PAYLOAD',payload),encoding='utf-8')
         print(out)
+        if data['compact']:
+            static = out.with_name(args.week.stem + '_full.html')
+            static.write_text(static_page(parse(args.week, review='')), encoding='utf-8')
+            print(static)
 
 
 PAGE = r'''<!doctype html><html lang="zh"><meta charset="utf-8">

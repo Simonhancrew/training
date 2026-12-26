@@ -115,6 +115,10 @@
       "load_basis": "同机档位",
       "increment_kg": null
     },
+    "悍马全肩伸下拉": {
+      "load_basis": "同机另记，注明单侧或合计",
+      "increment_kg": null
+    },
     "大剪刀": {
       "load_basis": "同机另记",
       "increment_kg": null

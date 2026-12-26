@@ -11,6 +11,16 @@ from performance import strength
 
 
 class ConfigTests(unittest.TestCase):
+    def test_hammer_back_machines_are_distinct(self):
+        catalog = Catalog()
+        for name, category in [('悍马全肩伸下拉', '悍马全肩伸下拉'), ('悍马机大剪刀', '大剪刀'),
+                               ('绳索直臂下压', '直臂下压'), ('悍马机划船', '悍马划船'),
+                               ('中距对握下拉', '高位下拉')]:
+            with self.subTest(name=name):
+                self.assertEqual(classify(name, catalog.table), category)
+                self.assertEqual(catalog.group(name), category)
+                self.assertEqual(catalog.table[category].primary, '背')
+
     def setUp(self):
         self.folder = Path(self.enterContext(tempfile.TemporaryDirectory()))
         for source in CONFIG.glob('*.json'):

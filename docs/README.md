@@ -25,6 +25,8 @@
 | 我想知道 | 先查 | 再查 |
 |---|---|---|
 | 每周一次重单次有多大把握，何时改为隔周 | [证据分层](references.md#每周一次的证据有多强) | [卧推四周试行](weekly-review.md#卧推四周试行) |
+| 胸背能否同日，如何轮换优先项 | [上肢三日波动](programming-rules.md#上肢三日波动) | [三份课表与四项研究](references.md#胸背同日与上肢三日波动) |
+| 周一重卧推和第二次容量卧推怎么分工 | [卧推双课分工](weekly-review.md#卧推双课分工) | [重单次试行](weekly-review.md#卧推四周试行) |
 | 什么时候做 Top Single，回退组如何选重 | [重单次与回退组](weekly-review.md#重单次与回退组) | [负荷、余力与直接试验](references.md#重单次与峰值调整) |
 | 怎样判断引体、划船和大剪刀有没有变强 | [力量与背部指标](weekly-review.md#力量与背部指标) | [周复盘模板](../report/templates/week-review.md) |
 | 哪一周做 Peaking，如何验收最大力量 | [峰值时间与流程](../plan/macrocycles/2026-12-14_2027-07-25_strength-macrocycle.md#四专项练习与峰值验收) | [减量及测试证据](references.md#重单次与峰值调整) |

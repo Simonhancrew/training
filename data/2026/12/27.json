@@ -1,0 +1,302 @@
+{
+  "success": true,
+  "res": {
+    "schema": "train_open_api_v2",
+    "schema_version": "train_open_api_v2",
+    "version": 2,
+    "mode": "full",
+    "datestr": "2026-12-27",
+    "includeFullData": true,
+    "include_full_data": true,
+    "movementCatalogUrl": "/open/v3/train/movements",
+    "movement_catalog_url": "/open/v3/train/movements",
+    "limits": {
+      "maxTrainsPerDay": 6,
+      "maxWriteTrainsPerDay": 4,
+      "maxMovesPerTrain": 40,
+      "maxSetsPerMove": 60,
+      "maxWriteMovesPerTrain": 15,
+      "maxWriteSetsPerMove": 20,
+      "maxPayloadBytes": 131072,
+      "maxResponseBytes": 196608,
+      "readRateLimitSecondsLight": 15,
+      "readRateLimitSecondsFull": 30,
+      "writeRateLimitSeconds": 45,
+      "readRateLimitSeconds": 30
+    },
+    "truncated": false,
+    "trains": [
+      {
+        "localid": 1798357891517,
+        "datestr": "2026-12-27",
+        "title": "",
+        "note": "calorie:157",
+        "start": 1798358620839,
+        "end": 1798361279840,
+        "started_at": 1798358620839,
+        "ended_at": 1798361279840,
+        "movements": [
+          {
+            "index": 1,
+            "name": "坐姿髋内收",
+            "type": "",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "0",
+                "unit": "kg",
+                "reps": "5",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "髋内收 热身 轻档 5 RPE轻松 休60 秒",
+                "setType": "热"
+              },
+              {
+                "index": 2,
+                "done": true,
+                "weight": "43.75",
+                "unit": "kg",
+                "reps": "10",
+                "time": 90,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "髋内收 选做 37.5 10 RPE6–7 休90 秒",
+                "setType": ""
+              },
+              {
+                "index": 3,
+                "done": true,
+                "weight": "43.75",
+                "unit": "kg",
+                "reps": "10",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "髋内收 选做 37.5 10 RPE6–7 休90 秒",
+                "setType": ""
+              },
+              {
+                "index": 4,
+                "done": true,
+                "weight": "48.75",
+                "unit": "kg",
+                "reps": "10",
+                "time": 90,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": "",
+            "singleSide": false,
+            "restTime": 90,
+            "warn_restTime": 60
+          },
+          {
+            "index": 2,
+            "name": "高翻",
+            "type": "腿",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "70",
+                "unit": "kg",
+                "reps": "3",
+                "time": 180,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              },
+              {
+                "index": 2,
+                "done": true,
+                "weight": "82.5",
+                "unit": "kg",
+                "reps": "1",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              },
+              {
+                "index": 3,
+                "done": true,
+                "weight": "75",
+                "unit": "kg",
+                "reps": "1",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": "",
+            "singleSide": false,
+            "restTime": 180
+          },
+          {
+            "index": 3,
+            "name": "仰卧抬腿",
+            "type": "腿",
+            "exetype": "weight",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "",
+                "unit": "kg",
+                "reps": "10",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              },
+              {
+                "index": 2,
+                "done": true,
+                "weight": "",
+                "unit": "kg",
+                "reps": "10",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              },
+              {
+                "index": 3,
+                "done": true,
+                "weight": "",
+                "unit": "kg",
+                "reps": "10",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": "",
+            "singleSide": false,
+            "restTime": 60
+          },
+          {
+            "index": 4,
+            "name": "反向山羊挺身",
+            "type": "腹部",
+            "exetype": "plus_weight",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "",
+                "unit": "kg",
+                "reps": "10",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              },
+              {
+                "index": 2,
+                "done": true,
+                "weight": "",
+                "unit": "kg",
+                "reps": "10",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": "",
+            "singleSide": false
+          },
+          {
+            "index": 5,
+            "name": "绳索Pallof推",
+            "type": "",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "17.5",
+                "unit": "kg",
+                "reps": "8",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "Pallof 推 控制 轻档试重 8/侧 RPE≤6",
+                "setType": ""
+              },
+              {
+                "index": 2,
+                "done": true,
+                "weight": "17.5",
+                "unit": "kg",
+                "reps": "8",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "Pallof 推 控制 轻档试重 8/侧 RPE≤6",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": "",
+            "singleSide": false,
+            "restTime": 60,
+            "warn_restTime": 60
+          }
+        ],
+        "truncated": false,
+        "version": 1089622549
+      }
+    ]
+  }
+}

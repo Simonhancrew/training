@@ -59,6 +59,7 @@
             ],
             "truncated": false,
             "note": "",
+            "singleSide": false,
             "restTime": 30,
             "warn_restTime": 60
           },
@@ -183,6 +184,7 @@
             ],
             "truncated": false,
             "note": "",
+            "singleSide": false,
             "restTime": 180,
             "warn_restTime": 60
           },
@@ -251,6 +253,7 @@
             ],
             "truncated": false,
             "note": "",
+            "singleSide": false,
             "restTime": 120,
             "warn_restTime": 60
           },
@@ -319,6 +322,7 @@
             ],
             "truncated": false,
             "note": "",
+            "singleSide": false,
             "restTime": 90,
             "warn_restTime": 60
           },
@@ -373,6 +377,7 @@
             ],
             "truncated": false,
             "note": "",
+            "singleSide": false,
             "restTime": 90,
             "warn_restTime": 60
           },
@@ -413,6 +418,7 @@
             ],
             "truncated": false,
             "note": "",
+            "singleSide": false,
             "restTime": 60,
             "warn_restTime": 60
           }
@@ -453,6 +459,7 @@
             ],
             "truncated": false,
             "note": "",
+            "singleSide": false,
             "restTime": 30,
             "warn_restTime": 60
           },
@@ -493,6 +500,7 @@
             ],
             "truncated": false,
             "note": "",
+            "singleSide": false,
             "restTime": 90,
             "warn_restTime": 60
           }

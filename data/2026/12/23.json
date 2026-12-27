@@ -59,6 +59,7 @@
             ],
             "truncated": false,
             "note": "",
+            "singleSide": false,
             "restTime": 30,
             "warn_restTime": 60
           },
@@ -85,6 +86,7 @@
             ],
             "truncated": false,
             "note": "",
+            "singleSide": false,
             "restTime": 30,
             "warn_restTime": 60
           },
@@ -111,6 +113,7 @@
             ],
             "truncated": false,
             "note": "",
+            "singleSide": false,
             "restTime": 30,
             "warn_restTime": 60
           },
@@ -137,6 +140,7 @@
             ],
             "truncated": false,
             "note": "",
+            "singleSide": false,
             "restTime": 30,
             "warn_restTime": 60
           },
@@ -163,6 +167,7 @@
             ],
             "truncated": false,
             "note": "",
+            "singleSide": false,
             "restTime": 30,
             "warn_restTime": 60
           },
@@ -189,6 +194,7 @@
             ],
             "truncated": false,
             "note": "",
+            "singleSide": false,
             "restTime": 30,
             "warn_restTime": 60
           },
@@ -215,6 +221,7 @@
             ],
             "truncated": false,
             "note": "",
+            "singleSide": false,
             "restTime": 30,
             "warn_restTime": 60
           },
@@ -255,6 +262,7 @@
             ],
             "truncated": false,
             "note": "",
+            "singleSide": false,
             "restTime": 30,
             "warn_restTime": 60
           },
@@ -295,6 +303,7 @@
             ],
             "truncated": false,
             "note": "",
+            "singleSide": false,
             "restTime": 30,
             "warn_restTime": 60
           },
@@ -335,6 +344,7 @@
             ],
             "truncated": false,
             "note": "",
+            "singleSide": false,
             "restTime": 30,
             "warn_restTime": 60
           },
@@ -375,6 +385,7 @@
             ],
             "truncated": false,
             "note": "",
+            "singleSide": false,
             "restTime": 30,
             "warn_restTime": 60
           },
@@ -415,6 +426,7 @@
             ],
             "truncated": false,
             "note": "",
+            "singleSide": false,
             "restTime": 30,
             "warn_restTime": 60
           },
@@ -455,6 +467,7 @@
             ],
             "truncated": false,
             "note": "",
+            "singleSide": false,
             "restTime": 30,
             "warn_restTime": 60
           }

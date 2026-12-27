@@ -1547,5 +1547,54 @@
       "教材"
     ],
     "status": "metadata"
+  },
+  {
+    "id": "PMID-37967832",
+    "title": "Accuracy of Intraset Repetitions-in-Reserve Predictions During the Bench Press Exercise in Resistance-Trained Male and Female Subjects.",
+    "year": 2024,
+    "doi": "10.1519/jsc.0000000000004653",
+    "pmcid": null,
+    "design": "article",
+    "topics": [
+      "e1RM",
+      "配重",
+      "RIR",
+      "卧推"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37967832/"
+  },
+  {
+    "id": "PMID-37792272",
+    "title": "Maximal Number of Repetitions at Percentages of the One Repetition Maximum: A Meta-Regression and Moderator Analysis of Sex, Age, Training Status, and Exercise.",
+    "year": 2024,
+    "doi": "10.1007/s40279-023-01937-7",
+    "pmcid": "PMC10933212",
+    "design": "meta-analysis",
+    "topics": [
+      "e1RM",
+      "配重",
+      "次数",
+      "相对负荷"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37792272/"
+  },
+  {
+    "id": "PMID-36196346",
+    "title": "Accuracy of Predicting One-Repetition Maximum from Submaximal Velocity in The Barbell Back Squat and Bench Press.",
+    "year": 2022,
+    "doi": "10.2478/hukin-2022-0046",
+    "pmcid": "PMC9465738",
+    "design": "article",
+    "topics": [
+      "e1RM",
+      "配重",
+      "Epley",
+      "卧推",
+      "深蹲"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36196346/"
   }
 ]

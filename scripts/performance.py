@@ -2,6 +2,7 @@
 from collections import Counter, defaultdict
 import datetime as dt
 from report import fnum
+from load_prescription import epley
 
 
 def source(date):
@@ -68,7 +69,7 @@ def strength(rows, catalog):
             all_sets.extend(valid)
             tops.append(best(valid))
             estimate = best(s for s in valid if 2 <= s[1] <= 10)
-            value = f'{estimate[0]*(1+estimate[1]/30):.1f}' if estimate and name in catalog.barbell else '—'
+            value = f'{epley(estimate[0], estimate[1]):.1f}' if estimate and name in catalog.barbell else '—'
             recent.append(f'| {source(date)} | {"、".join(details)} | {value} |')
         if all_sets and not mixed:
             lines.append('最重记录 ' + show(best(all_sets)))

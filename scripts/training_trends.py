@@ -9,6 +9,7 @@ from plan_layout import TABLE, review_path
 from report import fnum, is_done
 from exercise_catalog import Catalog
 from performance import inventory, strength, volume
+from load_prescription import report as load_report
 from week_checklist import WORK, parse
 
 
@@ -145,7 +146,7 @@ def execution(entries):
 
 def build(root, sample=None):
     lines = history(*(sample or cached(root)))
-    lines[2:2] = ['[力量档案](strength-profile.md) · [周容量](volume-analysis.md) · [动作索引](exercise-history.md) · [关节反馈](../health/joint-history.md)', '']
+    lines[2:2] = ['[力量档案](strength-profile.md) · [配重参考](load-prescription.md) · [周容量](volume-analysis.md) · [动作索引](exercise-history.md) · [关节反馈](../health/joint-history.md)', '']
     split = lines.index('## 主项趋势')
     entries, weeks = [], []
     for path in sorted((root / 'plan/weeks').glob('????/*_week??.md')):
@@ -166,6 +167,7 @@ def generate(root):
         'training-trends': build(root, (days, rows, catalog)),
         'exercise-history': inventory(done, catalog),
         'strength-profile': strength(rows, catalog),
+        'load-prescription': load_report(rows, catalog.barbell, max(days)),
         'volume-analysis': volume(days, rows, catalog),
     }
     folder = root / 'report/_generated'

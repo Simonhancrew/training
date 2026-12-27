@@ -52,12 +52,13 @@ report/
 
 ## 离线趋势报告
 
-在仓库根目录使用 Python 3.12 或更新版本运行 `python3 scripts/training_trends.py`，在 `report/_generated/` 查看下列四份报告。脚本按[当前配置](../config/README.md)读取本地文件，无需密钥或预先导出 CSV。更新日记录或逐组复盘后重新生成。
+在仓库根目录使用 Python 3.12 或更新版本运行 `python3 scripts/training_trends.py`，在 `report/_generated/` 查看下列五份报告。脚本按[当前配置](../config/README.md)读取本地文件，无需密钥或预先导出 CSV。更新日记录或逐组复盘后重新生成。
 
 | 文件 | 用途 |
 |---|---|
 | `exercise-history.md` | 全部已勾选记录的原名、分类、年度计数与最近原始记录，含热身及非抗阻活动 |
 | `strength-profile.md` | 已归类动作最近四场、各次数段最重记录与部分杠铃主项的可比加重、估算 1RM。原名不同分别保留，同名换器械仍需查原记录 |
+| `load-prescription.md` | [Epley 与 RIR 配重参考](../docs/methods/load-prescription.md)，分开列首个最重组与降重组，余力未知或可比样本不足时不自动加重 |
 | `volume-analysis.md` | 最新缓存所在周和此前 12 周，列出直接组、协同参与、RPE 分布、动作模式及连续受力日期。统计按[动作规则](../docs/exercises/exercise-requirements.md#实练分类与协同参与)，与[关节反馈时间线](health/joint-history.md)对照 |
 | `training-trends.md` | 跨周汇总、计划偏差、加练后表现和主项趋势，详见下表 |
 

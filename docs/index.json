@@ -21,6 +21,7 @@
         "胸背同日与上肢三日波动",
         "公开课表实例",
         "研究与局限",
+        "估算最大力量与反向配重",
         "重单次与峰值调整",
         "每周一次的证据有多强",
         "减载与疲劳管理",
@@ -80,10 +81,13 @@
         "PMID-35044672",
         "PMID-35065297",
         "PMID-35853460",
+        "PMID-36196346",
         "PMID-36199287",
         "PMID-36334240",
         "PMID-37414459",
         "PMID-37730925",
+        "PMID-37792272",
+        "PMID-37967832",
         "PMID-38274324",
         "PMID-38499934",
         "PMID-38595233",
@@ -308,6 +312,21 @@
         "提取给通用模板时"
       ],
       "sources": []
+    },
+    {
+      "path": "methods/load-prescription.md",
+      "title": "Epley 与余力修正配重",
+      "scope": "local",
+      "sections": [
+        "从实际表现出发",
+        "离线命令",
+        "如何阅读报告"
+      ],
+      "sources": [
+        "PMID-36196346",
+        "PMID-37792272",
+        "PMID-37967832"
+      ]
     },
     {
       "path": "methods/programming-rules.md",
@@ -544,6 +563,13 @@
       ]
     },
     {
+      "question": "如何用 Epley、RIR 和 RPE 反推重量或次数",
+      "links": [
+        "methods/load-prescription.md",
+        "evidence/references.md#估算最大力量与反向配重"
+      ]
+    },
+    {
       "question": "查最近四场、各次数段表现和协同训练量",
       "links": [
         "../report/README.md#离线趋势报告",
@@ -687,7 +713,7 @@
       {
         "file": "evidence/references.md",
         "section": "直臂下压",
-        "line": 157
+        "line": 169
       }
     ],
     "PMID-10912892": [
@@ -708,21 +734,21 @@
       {
         "file": "evidence/references.md",
         "section": "减载与疲劳管理",
-        "line": 112
+        "line": 124
       }
     ],
     "PMID-18691376": [
       {
         "file": "evidence/references.md",
         "section": "高位下拉的把手与握法",
-        "line": 149
+        "line": 161
       }
     ],
     "PMID-19204579": [
       {
         "file": "evidence/references.md",
         "section": "渐进超负荷与加重时机",
-        "line": 193
+        "line": 205
       }
     ],
     "PMID-19967584": [
@@ -743,7 +769,7 @@
       {
         "file": "evidence/references.md",
         "section": "高位下拉的把手与握法",
-        "line": 146
+        "line": 158
       },
       {
         "file": "exercises/selection.md",
@@ -762,14 +788,14 @@
       {
         "file": "evidence/references.md",
         "section": "减载与疲劳管理",
-        "line": 114
+        "line": 126
       }
     ],
     "PMID-24662157": [
       {
         "file": "evidence/references.md",
         "section": "高位下拉的把手与握法",
-        "line": 145
+        "line": 157
       }
     ],
     "PMID-25546444": [
@@ -783,7 +809,7 @@
       {
         "file": "evidence/references.md",
         "section": "肘部活动与伸肘负荷",
-        "line": 180
+        "line": 192
       },
       {
         "file": "exercises/accessory-selection.md",
@@ -795,7 +821,7 @@
       {
         "file": "evidence/references.md",
         "section": "每周一次的证据有多强",
-        "line": 98
+        "line": 110
       }
     ],
     "PMID-26423706": [
@@ -885,7 +911,7 @@
       {
         "file": "evidence/references.md",
         "section": "篮球与膝髋踝训练",
-        "line": 169
+        "line": 181
       },
       {
         "file": "function/functional-warmups.md",
@@ -907,7 +933,7 @@
       {
         "file": "methods/weekly-review.md",
         "section": "疲劳与恢复",
-        "line": 110
+        "line": 112
       },
       {
         "file": "personal/strength-hypertrophy-function.md",
@@ -919,7 +945,7 @@
       {
         "file": "evidence/references.md",
         "section": "高位下拉的把手与握法",
-        "line": 149
+        "line": 161
       }
     ],
     "PMID-30558493": [
@@ -938,7 +964,7 @@
       {
         "file": "evidence/references.md",
         "section": "教材查阅提示",
-        "line": 199
+        "line": 211
       },
       {
         "file": "personal/strength-hypertrophy-function.md",
@@ -1015,7 +1041,7 @@
       {
         "file": "evidence/references.md",
         "section": "减载与疲劳管理",
-        "line": 113
+        "line": 125
       }
     ],
     "PMID-32341799": [
@@ -1034,14 +1060,14 @@
       {
         "file": "evidence/references.md",
         "section": "每周一次的证据有多强",
-        "line": 96
+        "line": 108
       }
     ],
     "PMID-32818059": [
       {
         "file": "evidence/references.md",
         "section": "肘部活动与伸肘负荷",
-        "line": 181
+        "line": 193
       },
       {
         "file": "exercises/accessory-selection.md",
@@ -1060,7 +1086,7 @@
       {
         "file": "evidence/references.md",
         "section": "每周一次的证据有多强",
-        "line": 97
+        "line": 109
       },
       {
         "file": "knowledge/principles.md",
@@ -1115,7 +1141,7 @@
       {
         "file": "evidence/references.md",
         "section": "篮球与膝髋踝训练",
-        "line": 170
+        "line": 182
       },
       {
         "file": "exercises/accessory-selection.md",
@@ -1170,21 +1196,21 @@
       {
         "file": "evidence/references.md",
         "section": "肘部活动与伸肘负荷",
-        "line": 183
+        "line": 195
       }
     ],
     "PMID-34527944": [
       {
         "file": "evidence/references.md",
         "section": "每周一次的证据有多强",
-        "line": 94
+        "line": 106
       }
     ],
     "PMID-34529179": [
       {
         "file": "evidence/references.md",
         "section": "篮球与膝髋踝训练",
-        "line": 167
+        "line": 179
       },
       {
         "file": "exercises/accessory-selection.md",
@@ -1200,8 +1226,13 @@
     "PMID-34542869": [
       {
         "file": "evidence/references.md",
+        "section": "估算最大力量与反向配重",
+        "line": 85
+      },
+      {
+        "file": "evidence/references.md",
         "section": "每周一次的证据有多强",
-        "line": 95
+        "line": 107
       }
     ],
     "PMID-34639599": [
@@ -1244,7 +1275,7 @@
       {
         "file": "evidence/references.md",
         "section": "渐进超负荷与加重时机",
-        "line": 189
+        "line": 201
       },
       {
         "file": "personal/strength-hypertrophy-function.md",
@@ -1273,7 +1304,7 @@
       {
         "file": "evidence/references.md",
         "section": "渐进超负荷与加重时机",
-        "line": 191
+        "line": 203
       },
       {
         "file": "methods/readiness.md",
@@ -1295,7 +1326,7 @@
       {
         "file": "evidence/references.md",
         "section": "渐进超负荷与加重时机",
-        "line": 190
+        "line": 202
       },
       {
         "file": "models/selection.md",
@@ -1353,11 +1384,23 @@
         "line": 24
       }
     ],
+    "PMID-36196346": [
+      {
+        "file": "evidence/references.md",
+        "section": "估算最大力量与反向配重",
+        "line": 83
+      },
+      {
+        "file": "methods/load-prescription.md",
+        "section": "从实际表现出发",
+        "line": 16
+      }
+    ],
     "PMID-36199287": [
       {
         "file": "evidence/references.md",
         "section": "渐进超负荷与加重时机",
-        "line": 192
+        "line": 204
       },
       {
         "file": "knowledge/principles.md",
@@ -1367,7 +1410,7 @@
       {
         "file": "README.md",
         "section": "怎样读一篇训练研究",
-        "line": 74
+        "line": 75
       }
     ],
     "PMID-36334240": [
@@ -1386,7 +1429,7 @@
       {
         "file": "evidence/references.md",
         "section": "每周一次的证据有多强",
-        "line": 92
+        "line": 104
       },
       {
         "file": "knowledge/principles.md",
@@ -1404,6 +1447,18 @@
         "file": "evidence/references.md",
         "section": "系统综述、荟萃分析和立场声明",
         "line": 41
+      }
+    ],
+    "PMID-37792272": [
+      {
+        "file": "evidence/references.md",
+        "section": "估算最大力量与反向配重",
+        "line": 84
+      },
+      {
+        "file": "methods/load-prescription.md",
+        "section": "从实际表现出发",
+        "line": 16
       }
     ],
     "PMID-37877099": [
@@ -1425,6 +1480,18 @@
         "line": 26
       }
     ],
+    "PMID-37967832": [
+      {
+        "file": "evidence/references.md",
+        "section": "估算最大力量与反向配重",
+        "line": 85
+      },
+      {
+        "file": "methods/load-prescription.md",
+        "section": "从实际表现出发",
+        "line": 16
+      }
+    ],
     "PMID-38156065": [
       {
         "file": "exercises/accessory-selection.md",
@@ -1436,14 +1503,14 @@
       {
         "file": "evidence/references.md",
         "section": "减载与疲劳管理",
-        "line": 108
+        "line": 120
       }
     ],
     "PMID-38499934": [
       {
         "file": "evidence/references.md",
         "section": "减载与疲劳管理",
-        "line": 110
+        "line": 122
       }
     ],
     "PMID-38595233": [
@@ -1474,7 +1541,7 @@
       {
         "file": "evidence/references.md",
         "section": "肘部活动与伸肘负荷",
-        "line": 182
+        "line": 194
       },
       {
         "file": "exercises/accessory-selection.md",
@@ -1503,7 +1570,7 @@
       {
         "file": "evidence/references.md",
         "section": "每周一次的证据有多强",
-        "line": 93
+        "line": 105
       },
       {
         "file": "knowledge/hip-extension-and-effort.md",
@@ -1530,14 +1597,14 @@
       {
         "file": "evidence/references.md",
         "section": "篮球与膝髋踝训练",
-        "line": 168
+        "line": 180
       }
     ],
     "PMID-39446750": [
       {
         "file": "evidence/references.md",
         "section": "减载与疲劳管理",
-        "line": 111
+        "line": 123
       }
     ],
     "PMID-39647778": [
@@ -1582,14 +1649,14 @@
       {
         "file": "evidence/references.md",
         "section": "渐进超负荷与加重时机",
-        "line": 191
+        "line": 203
       }
     ],
     "PMID-40981044": [
       {
         "file": "evidence/references.md",
         "section": "高位下拉的把手与握法",
-        "line": 147
+        "line": 159
       }
     ],
     "PMID-41035524": [
@@ -1608,12 +1675,12 @@
       {
         "file": "evidence/references.md",
         "section": "渐进超负荷与加重时机",
-        "line": 195
+        "line": 207
       },
       {
         "file": "evidence/references.md",
         "section": "教材查阅提示",
-        "line": 204
+        "line": 216
       },
       {
         "file": "exercises/accessory-selection.md",
@@ -1669,7 +1736,7 @@
       {
         "file": "evidence/references.md",
         "section": "减载与疲劳管理",
-        "line": 109
+        "line": 121
       }
     ],
     "PMID-41824225": [
@@ -1693,12 +1760,12 @@
       {
         "file": "evidence/references.md",
         "section": "每周一次的证据有多强",
-        "line": 85
+        "line": 97
       },
       {
         "file": "evidence/references.md",
         "section": "渐进超负荷与加重时机",
-        "line": 189
+        "line": 201
       },
       {
         "file": "exercises/accessory-selection.md",
@@ -1739,7 +1806,7 @@
       {
         "file": "evidence/references.md",
         "section": "高位下拉的把手与握法",
-        "line": 149
+        "line": 161
       }
     ],
     "WEB-01": [
@@ -1770,7 +1837,7 @@
       {
         "file": "evidence/references.md",
         "section": "篮球与膝髋踝训练",
-        "line": 172
+        "line": 184
       }
     ],
     "WEB-04": [
@@ -1791,7 +1858,7 @@
       {
         "file": "evidence/references.md",
         "section": "篮球与膝髋踝训练",
-        "line": 172
+        "line": 184
       }
     ],
     "WEB-07": [

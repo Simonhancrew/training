@@ -89,6 +89,12 @@ class PlanTests(unittest.TestCase):
             self.assertNotIn("强度-平板卧推", warnings)
         self.assertNotIn(key, self.check(case + "\n- 例外 " + key + "｜峰值验收，当日复核")[2])
 
+    def test_multiple_bench_singles_need_review(self):
+        text = sample().replace("平板卧推 | 工作 | 1/3 | 自重 | 10 |",
+                                "平板卧推 | 工作 | 1/3 | 95 | 1 |")
+        self.assertIn("卧推单次", self.check(text)[2])
+        self.assertNotIn("卧推单次", self.check(text + "\n- 例外 卧推单次｜阶段验收，有异常立即停")[2])
+
     def test_summary(self):
         errors, _, pending, counts, done = self.check(sample())
         self.assertEqual(errors, [])

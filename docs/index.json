@@ -27,6 +27,7 @@
         "减载与疲劳管理",
         "高位下拉的把手与握法",
         "直臂下压",
+        "功能测试与伤病风险",
         "篮球与膝髋踝训练",
         "肘部活动与伸肘负荷",
         "渐进超负荷与加重时机",
@@ -46,11 +47,14 @@
         "PMID-24662157",
         "PMID-25546444",
         "PMID-25694615",
+        "PMID-25704110",
         "PMID-26176615",
         "PMID-26423706",
+        "PMID-27095747",
         "PMID-27433992",
         "PMID-27663764",
         "PMID-28755103",
+        "PMID-28886865",
         "PMID-29470825",
         "PMID-30038824",
         "PMID-30374942",
@@ -72,6 +76,7 @@
         "PMID-34527944",
         "PMID-34529179",
         "PMID-34542869",
+        "PMID-34631241",
         "PMID-34639599",
         "PMID-34719942",
         "PMID-34757594",
@@ -109,7 +114,8 @@
         "WEB-02",
         "WEB-03",
         "WEB-06",
-        "WEB-07"
+        "WEB-07",
+        "WEB-08"
       ]
     },
     {
@@ -310,6 +316,17 @@
         "查阅",
         "录入和检查",
         "提取给通用模板时"
+      ],
+      "sources": []
+    },
+    {
+      "path": "methods/function-assessment.md",
+      "title": "身体功能复测与训练调整",
+      "scope": "local",
+      "sections": [
+        "什么时候测",
+        "怎样保持可比",
+        "测完如何调整"
       ],
       "sources": []
     },
@@ -518,6 +535,20 @@
       "links": [
         "evidence/README.md",
         "evidence/grading.md"
+      ]
+    },
+    {
+      "question": "如何跨周期定目标、何时挑战卧推 125 kg",
+      "links": [
+        "../plan/lifetime.md",
+        "../plan/macrocycles/2026-12-14_2027-07-25_strength-macrocycle.md#一月卧推挑战"
+      ]
+    },
+    {
+      "question": "身体功能多久测一次，怎么调整练习",
+      "links": [
+        "methods/function-assessment.md",
+        "evidence/references.md#功能测试与伤病风险"
       ]
     },
     {
@@ -748,7 +779,7 @@
       {
         "file": "evidence/references.md",
         "section": "渐进超负荷与加重时机",
-        "line": 205
+        "line": 216
       }
     ],
     "PMID-19967584": [
@@ -809,12 +840,19 @@
       {
         "file": "evidence/references.md",
         "section": "肘部活动与伸肘负荷",
-        "line": 192
+        "line": 203
       },
       {
         "file": "exercises/accessory-selection.md",
         "section": "常规篮球准备与辅助动作",
         "line": 239
+      }
+    ],
+    "PMID-25704110": [
+      {
+        "file": "evidence/references.md",
+        "section": "功能测试与伤病风险",
+        "line": 177
       }
     ],
     "PMID-26176615": [
@@ -855,6 +893,13 @@
         "line": 237
       }
     ],
+    "PMID-27095747": [
+      {
+        "file": "evidence/references.md",
+        "section": "功能测试与伤病风险",
+        "line": 179
+      }
+    ],
     "PMID-27313171": [
       {
         "file": "function/functional-warmups.md",
@@ -888,6 +933,13 @@
         "line": 28
       }
     ],
+    "PMID-28886865": [
+      {
+        "file": "evidence/references.md",
+        "section": "功能测试与伤病风险",
+        "line": 178
+      }
+    ],
     "PMID-29470825": [
       {
         "file": "evidence/references.md",
@@ -911,7 +963,7 @@
       {
         "file": "evidence/references.md",
         "section": "篮球与膝髋踝训练",
-        "line": 181
+        "line": 192
       },
       {
         "file": "function/functional-warmups.md",
@@ -933,7 +985,7 @@
       {
         "file": "methods/weekly-review.md",
         "section": "疲劳与恢复",
-        "line": 112
+        "line": 114
       },
       {
         "file": "personal/strength-hypertrophy-function.md",
@@ -964,7 +1016,7 @@
       {
         "file": "evidence/references.md",
         "section": "教材查阅提示",
-        "line": 211
+        "line": 222
       },
       {
         "file": "personal/strength-hypertrophy-function.md",
@@ -1067,7 +1119,7 @@
       {
         "file": "evidence/references.md",
         "section": "肘部活动与伸肘负荷",
-        "line": 193
+        "line": 204
       },
       {
         "file": "exercises/accessory-selection.md",
@@ -1141,7 +1193,7 @@
       {
         "file": "evidence/references.md",
         "section": "篮球与膝髋踝训练",
-        "line": 182
+        "line": 193
       },
       {
         "file": "exercises/accessory-selection.md",
@@ -1196,7 +1248,7 @@
       {
         "file": "evidence/references.md",
         "section": "肘部活动与伸肘负荷",
-        "line": 195
+        "line": 206
       }
     ],
     "PMID-34527944": [
@@ -1210,7 +1262,7 @@
       {
         "file": "evidence/references.md",
         "section": "篮球与膝髋踝训练",
-        "line": 179
+        "line": 190
       },
       {
         "file": "exercises/accessory-selection.md",
@@ -1233,6 +1285,13 @@
         "file": "evidence/references.md",
         "section": "每周一次的证据有多强",
         "line": 107
+      }
+    ],
+    "PMID-34631241": [
+      {
+        "file": "evidence/references.md",
+        "section": "功能测试与伤病风险",
+        "line": 179
       }
     ],
     "PMID-34639599": [
@@ -1275,7 +1334,7 @@
       {
         "file": "evidence/references.md",
         "section": "渐进超负荷与加重时机",
-        "line": 201
+        "line": 212
       },
       {
         "file": "personal/strength-hypertrophy-function.md",
@@ -1304,7 +1363,7 @@
       {
         "file": "evidence/references.md",
         "section": "渐进超负荷与加重时机",
-        "line": 203
+        "line": 214
       },
       {
         "file": "methods/readiness.md",
@@ -1326,7 +1385,7 @@
       {
         "file": "evidence/references.md",
         "section": "渐进超负荷与加重时机",
-        "line": 202
+        "line": 213
       },
       {
         "file": "models/selection.md",
@@ -1400,7 +1459,7 @@
       {
         "file": "evidence/references.md",
         "section": "渐进超负荷与加重时机",
-        "line": 204
+        "line": 215
       },
       {
         "file": "knowledge/principles.md",
@@ -1410,7 +1469,7 @@
       {
         "file": "README.md",
         "section": "怎样读一篇训练研究",
-        "line": 75
+        "line": 77
       }
     ],
     "PMID-36334240": [
@@ -1541,7 +1600,7 @@
       {
         "file": "evidence/references.md",
         "section": "肘部活动与伸肘负荷",
-        "line": 194
+        "line": 205
       },
       {
         "file": "exercises/accessory-selection.md",
@@ -1597,7 +1656,7 @@
       {
         "file": "evidence/references.md",
         "section": "篮球与膝髋踝训练",
-        "line": 180
+        "line": 191
       }
     ],
     "PMID-39446750": [
@@ -1649,7 +1708,7 @@
       {
         "file": "evidence/references.md",
         "section": "渐进超负荷与加重时机",
-        "line": 203
+        "line": 214
       }
     ],
     "PMID-40981044": [
@@ -1675,12 +1734,12 @@
       {
         "file": "evidence/references.md",
         "section": "渐进超负荷与加重时机",
-        "line": 207
+        "line": 218
       },
       {
         "file": "evidence/references.md",
         "section": "教材查阅提示",
-        "line": 216
+        "line": 227
       },
       {
         "file": "exercises/accessory-selection.md",
@@ -1765,7 +1824,7 @@
       {
         "file": "evidence/references.md",
         "section": "渐进超负荷与加重时机",
-        "line": 201
+        "line": 212
       },
       {
         "file": "exercises/accessory-selection.md",
@@ -1837,7 +1896,7 @@
       {
         "file": "evidence/references.md",
         "section": "篮球与膝髋踝训练",
-        "line": 184
+        "line": 195
       }
     ],
     "WEB-04": [
@@ -1857,8 +1916,13 @@
     "WEB-06": [
       {
         "file": "evidence/references.md",
+        "section": "功能测试与伤病风险",
+        "line": 180
+      },
+      {
+        "file": "evidence/references.md",
         "section": "篮球与膝髋踝训练",
-        "line": 184
+        "line": 195
       }
     ],
     "WEB-07": [
@@ -1866,6 +1930,13 @@
         "file": "evidence/references.md",
         "section": "公开课表实例",
         "line": 64
+      }
+    ],
+    "WEB-08": [
+      {
+        "file": "evidence/references.md",
+        "section": "功能测试与伤病风险",
+        "line": 180
       }
     ]
   },

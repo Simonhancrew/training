@@ -1596,5 +1596,72 @@
     ],
     "status": "metadata",
     "url": "https://pubmed.ncbi.nlm.nih.gov/36196346/"
+  },
+  {
+    "id": "PMID-34631241",
+    "title": "Systematic Review and Meta-Analysis of the Y-Balance Test Lower Quarter: Reliability, Discriminant Validity, and Predictive Validity.",
+    "year": 2021,
+    "doi": "10.26603/001c.27634",
+    "pmcid": "PMC8486397",
+    "design": "meta-analysis",
+    "topics": [
+      "平衡",
+      "功能测试"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34631241/"
+  },
+  {
+    "id": "PMID-28886865",
+    "title": "Updated reliability and normative values for the standing heel-rise test in healthy adults.",
+    "year": 2017,
+    "doi": "10.1016/j.physio.2017.03.002",
+    "pmcid": null,
+    "design": "observational",
+    "topics": [
+      "提踵",
+      "重测"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28886865/"
+  },
+  {
+    "id": "PMID-27095747",
+    "title": "Why screening tests to predict injury do not work-and probably never will…: a critical review.",
+    "year": 2016,
+    "doi": "10.1136/bjsports-2016-096256",
+    "pmcid": null,
+    "design": "review",
+    "topics": [
+      "伤病预测",
+      "筛查"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27095747/"
+  },
+  {
+    "id": "PMID-25704110",
+    "title": "Reliability and minimal detectable change of the weight-bearing lunge test: A systematic review.",
+    "year": 2015,
+    "doi": "10.1016/j.math.2015.01.004",
+    "pmcid": null,
+    "design": "systematic-review",
+    "topics": [
+      "踝背屈",
+      "重测"
+    ],
+    "status": "metadata",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25704110/"
+  },
+  {
+    "id": "WEB-08",
+    "title": "NHS 手腕疼痛与就医指引",
+    "design": "patient-guide",
+    "topics": [
+      "手腕",
+      "症状"
+    ],
+    "status": "metadata",
+    "url": "https://www.nhs.uk/symptoms/hand-pain/wrist-pain/"
   }
 ]

@@ -4,7 +4,7 @@
 
 由注册表生成。metadata 仅表示已收录，不能据此认定证据可靠。reviewed 表示已记录人工评价。停用条目不得用于编排。
 
-## 研究论文（100）
+## 研究论文（104）
 
 | ID | 年份 | 来源 | 类型 | 主题 | 状态 | 相关章节 |
 |---|---|---|---|---|---|---|
@@ -68,6 +68,7 @@
 | PMID-32077380 | 2021 | [What influence does resistance exercise order have on muscular strength gains and muscle hypertrophy? A systematic review and meta-analysis.](https://pubmed.ncbi.nlm.nih.gov/32077380/) | meta-analysis | 动作顺序、力量、增肌 | metadata | [系统综述、荟萃分析和立场声明](../evidence/references.md#系统综述荟萃分析和立场声明) · [研究与局限](../evidence/references.md#研究与局限) · [决策示例](../knowledge/principles.md#决策示例) · [这次为什么调整](../personal/strength-hypertrophy-function.md#这次为什么调整) |
 | PMID-34527944 | 2021 | [The Minimum Effective Training Dose Required for 1RM Strength in Powerlifters.](https://pubmed.ncbi.nlm.nih.gov/34527944/) | multi-study | 力量举、重单次、回退、TopSingle | metadata | [每周一次的证据有多强](../evidence/references.md#每周一次的证据有多强) |
 | PMID-34150494 | 2021 | [Common tendinopathies around the elbow; what does current evidence say?](https://pubmed.ncbi.nlm.nih.gov/34150494/) | article | 肘、肌腱 | metadata | [肘部活动与伸肘负荷](../evidence/references.md#肘部活动与伸肘负荷) |
+| PMID-34631241 | 2021 | [Systematic Review and Meta-Analysis of the Y-Balance Test Lower Quarter: Reliability, Discriminant Validity, and Predictive Validity.](https://pubmed.ncbi.nlm.nih.gov/34631241/) | meta-analysis | 平衡、功能测试 | metadata | [功能测试与伤病风险](../evidence/references.md#功能测试与伤病风险) |
 | PMID-33143175 | 2020 | [HRV-Based Training for Improving VO2max in Endurance Athletes. A Systematic Review with Meta-Analysis.](https://pubmed.ncbi.nlm.nih.gov/33143175/) | meta-analysis | HRV、耐力 | metadata | [证据边界](../methods/readiness.md#证据边界) |
 | PMID-32818059 | 2020 | [Effectiveness of isometric exercise in the management of tendinopathy: a systematic review and meta-analysis of randomised trials.](https://pubmed.ncbi.nlm.nih.gov/32818059/) | meta-analysis | 等长、肌腱 | metadata | [肘部活动与伸肘负荷](../evidence/references.md#肘部活动与伸肘负荷) · [证据与限制](../exercises/accessory-selection.md#证据与限制) |
 | PMID-32922646 | 2020 | [Effects of Horizontal and Incline Bench Press on Neuromuscular Adaptations in Untrained Young Men.](https://pubmed.ncbi.nlm.nih.gov/32922646/) | article | 卧推、胸、上斜 | metadata | [增肌候选](../exercises/accessory-selection.md#增肌候选) · [selection](../exercises/selection.md) |
@@ -90,12 +91,15 @@
 | PMID-27663764 | 2017 | [The countermovement jump to monitor neuromuscular status: A meta-analysis.](https://pubmed.ncbi.nlm.nih.gov/27663764/) | meta-analysis | 纵跳、监测 | metadata | [系统综述、荟萃分析和立场声明](../evidence/references.md#系统综述荟萃分析和立场声明) · [证据边界](../methods/readiness.md#证据边界) |
 | PMID-27433992 | 2017 | [Dose-response relationship between weekly resistance training volume and increases in muscle mass: A systematic review and meta-analysis.](https://pubmed.ncbi.nlm.nih.gov/27433992/) | meta-analysis | 训练量、增肌 | metadata | [系统综述、荟萃分析和立场声明](../evidence/references.md#系统综述荟萃分析和立场声明) |
 | PMID-27313171 | 2017 | [Preventing overuse shoulder injuries among throwing athletes: a cluster-randomised controlled trial in 660 elite handball players.](https://pubmed.ncbi.nlm.nih.gov/27313171/) | rct | 肩、手球、防伤 | metadata | [证据能支持到哪一步](../function/functional-warmups.md#证据能支持到哪一步) |
+| PMID-28886865 | 2017 | [Updated reliability and normative values for the standing heel-rise test in healthy adults.](https://pubmed.ncbi.nlm.nih.gov/28886865/) | observational | 提踵、重测 | metadata | [功能测试与伤病风险](../evidence/references.md#功能测试与伤病风险) |
 | PMID-26589483 | 2016 | [Large eccentric strength increase using the Copenhagen Adduction exercise in football: A randomized controlled trial.](https://pubmed.ncbi.nlm.nih.gov/26589483/) | rct | 髋、内收、哥本哈根 | metadata | [常规篮球准备与辅助动作](../exercises/accessory-selection.md#常规篮球准备与辅助动作) |
 | PMID-26176615 | 2016 | [Determinant factors of pull-up performance in trained athletes.](https://pubmed.ncbi.nlm.nih.gov/26176615/) | article | 背部、引体 | metadata | [每周一次的证据有多强](../evidence/references.md#每周一次的证据有多强) |
 | PMID-26423706 | 2016 | [Monitoring the athlete training response: subjective self-reported measures trump commonly used objective measures: a systematic review.](https://pubmed.ncbi.nlm.nih.gov/26423706/) | systematic-review | 恢复、主观反馈 | metadata | [系统综述、荟萃分析和立场声明](../evidence/references.md#系统综述荟萃分析和立场声明) · [原则](../methods/readiness.md#原则) |
+| PMID-27095747 | 2016 | [Why screening tests to predict injury do not work-and probably never will…: a critical review.](https://pubmed.ncbi.nlm.nih.gov/27095747/) | review | 伤病预测、筛查 | metadata | [功能测试与伤病风险](../evidence/references.md#功能测试与伤病风险) |
 | PMID-26491608 | 2015 | [AN EXAMINATION OF THE GLUTEAL MUSCLE ACTIVITY ASSOCIATED WITH DYNAMIC HIP ABDUCTION AND HIP EXTERNAL ROTATION EXERCISE: A SYSTEMATIC REVIEW.](https://pubmed.ncbi.nlm.nih.gov/26491608/) | systematic-review | 臀部、髋外展、肌电 | metadata | [证据能支持到哪一步](../function/functional-warmups.md#证据能支持到哪一步) |
 | PMID-25546444 | 2015 | [Dose-response of 1, 3, and 5 sets of resistance exercise on strength, local muscular endurance, and hypertrophy.](https://pubmed.ncbi.nlm.nih.gov/25546444/) | rct | 训练量、增肌 | metadata | [系统综述、荟萃分析和立场声明](../evidence/references.md#系统综述荟萃分析和立场声明) |
 | PMID-25694615 | 2015 | [A systematic review of the effects of upper body warm-up on performance and injury.](https://pubmed.ncbi.nlm.nih.gov/25694615/) | systematic-review | 热身、上肢 | metadata | [肘部活动与伸肘负荷](../evidence/references.md#肘部活动与伸肘负荷) · [常规篮球准备与辅助动作](../exercises/accessory-selection.md#常规篮球准备与辅助动作) |
+| PMID-25704110 | 2015 | [Reliability and minimal detectable change of the weight-bearing lunge test: A systematic review.](https://pubmed.ncbi.nlm.nih.gov/25704110/) | systematic-review | 踝背屈、重测 | metadata | [功能测试与伤病风险](../evidence/references.md#功能测试与伤病风险) |
 | PMID-24662157 | 2014 | [Effects of grip width on muscle strength and activation in the lat pull-down.](https://pubmed.ncbi.nlm.nih.gov/24662157/) | emg | 背部、下拉、握距 | metadata | [高位下拉的把手与握法](../evidence/references.md#高位下拉的把手与握法) |
 | PMID-23247672 | 2013 | [Prevention, diagnosis, and treatment of the overtraining syndrome: joint consensus statement of the European College of Sport Science and the American College of Sports Medicine.](https://pubmed.ncbi.nlm.nih.gov/23247672/) | guideline | 疲劳、过度训练 | metadata | [减载与疲劳管理](../evidence/references.md#减载与疲劳管理) |
 | PMID-20847705 | 2010 | [The effect of an upper-body agonist-antagonist resistance training protocol on volume load and efficiency.](https://pubmed.ncbi.nlm.nih.gov/20847705/) | article | 推拉、配对、卧推、划船 | metadata | [研究与局限](../evidence/references.md#研究与局限) |
@@ -109,7 +113,7 @@
 | PMID-10912892 | 2000 | [A three-dimensional biomechanical analysis of sumo and conventional style deadlifts.](https://pubmed.ncbi.nlm.nih.gov/10912892/) | article | 相扑、传统硬拉 | metadata | [研究与适用范围](../knowledge/hip-extension-and-effort.md#研究与适用范围) |
 | PMID-7775488 | 1995 | [Variation of muscle moment arms with elbow and forearm position.](https://pubmed.ncbi.nlm.nih.gov/7775488/) | article | 肘、前臂、力臂 | metadata | [高位下拉的把手与握法](../evidence/references.md#高位下拉的把手与握法) |
 
-## 机构资料与公开课表（7）
+## 机构资料与公开课表（8）
 
 | ID | 年份 | 来源 | 类型 | 主题 | 状态 | 相关章节 |
 |---|---|---|---|---|---|---|
@@ -118,8 +122,9 @@
 | WEB-03 | — | [Leeds NHS 分阶段恢复运动建议](https://leedscommunityhealthcare.nhs.uk/our-services-a-z/musculoskeletal-msk/return-to-activity-or-sport-after-injury/) | patient-guide | 膝、恢复 | metadata | [篮球与膝髋踝训练](../evidence/references.md#篮球与膝髋踝训练) |
 | WEB-04 | — | [Leeds 教学医院肘部活动练习](https://www.leedsth.nhs.uk/patients/resources/elbow-exercises/) | patient-guide | 肘 | metadata | [肘部活动与伸肘负荷准备](../exercises/accessory-selection.md#肘部活动与伸肘负荷准备) |
 | WEB-05 | — | [NHS inform 渐进及次晨反应指引](https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/arm-shoulder-and-hand-problems-and-conditions/exercises-for-elbow-problems/) | patient-guide | 肘 | metadata | [肘部活动与伸肘负荷准备](../exercises/accessory-selection.md#肘部活动与伸肘负荷准备) |
-| WEB-06 | — | [NHS 膝痛分诊](https://www.nhs.uk/symptoms/knee-pain/) | patient-guide | 膝、恢复 | metadata | [篮球与膝髋踝训练](../evidence/references.md#篮球与膝髋踝训练) |
+| WEB-06 | — | [NHS 膝痛分诊](https://www.nhs.uk/symptoms/knee-pain/) | patient-guide | 膝、恢复 | metadata | [功能测试与伤病风险](../evidence/references.md#功能测试与伤病风险) · [篮球与膝髋踝训练](../evidence/references.md#篮球与膝髋踝训练) |
 | WEB-07 | — | [StrengthLog · Upper/Lower/Full Body](https://www.strengthlog.com/upper-lower-full-body-split/) | program | 课表、推拉 | metadata | [公开课表实例](../evidence/references.md#公开课表实例) |
+| WEB-08 | — | [NHS 手腕疼痛与就医指引](https://www.nhs.uk/symptoms/hand-pain/wrist-pain/) | patient-guide | 手腕、症状 | metadata | [功能测试与伤病风险](../evidence/references.md#功能测试与伤病风险) |
 
 ## 教材（3）
 

@@ -46,7 +46,7 @@ def strength(rows, catalog):
         if catalog.group(name):
             by_name[name][row['datestr'], row['localid']].append(row)
     lines = ['# 个人力量表现', '', '[本人确认的基线](../../docs/personal/training-profile.md) · [关节反馈](../health/joint-history.md) · [动作索引](exercise-history.md)', '',
-             '按训记原名和场次分开。每条为 kg × 次 @RPE，空值记为 —。带“辅助”的动作中重量表示助力，普通引体和双杠的重量栏需回查原始口径。各次数段取最高记录重量，同重取次数较多者。器械、握法、停顿和深度需回查原记录。', '',
+             '按动作名和场次分开，已确认的工作组更正见[更正表](../movement-corrections.json)。每条为 kg × 次 @RPE，空值记为 —。带“辅助”的动作中重量表示助力，普通引体和双杠的重量栏需回查原始口径。各次数段取最高记录重量，同重取次数较多者。器械、握法、停顿和深度需回查原记录。', '',
              '仅明确的杠铃主项按当堂最重的 2–10 次组估算 e1RM（Epley），未按余力修正。单次实做和本人报告另看。自重、辅助和混合计重保留原值，不排重量纪录。', '',
              '“加重”仅指相邻课最重组同次数、两次都有 RPE 且后一次未升时的重量增加。“持平”统计最近连续同重同次且 RPE 相同的课间次数。数据不足时不判断停滞。', '']
     for name in sorted(by_name, key=lambda n: (n not in catalog.barbell, n)):

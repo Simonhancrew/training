@@ -114,6 +114,7 @@ def check(path, baseline=None, today=None):
     by_day = defaultdict(Counter)
     individual = Counter()
     main_effort = defaultdict(list)
+    bench_singles = []
     hinges = set()
     recovery = []
     for index, day in enumerate(data["days"]):
@@ -153,6 +154,8 @@ def check(path, baseline=None, today=None):
             if data["compact"] and cells[4] == "计划外":
                 continue
             counts[muscle] += 1
+            if group == "平板" and cells[5] in ("1", "1次", "1 次") and mark != "[-]":
+                bench_singles.append(mark)
             if mark == "[-]" or (kind == "选做" and mark != "[x]"):
                 continue
             by_day[group][date] += 1
@@ -174,6 +177,8 @@ def check(path, baseline=None, today=None):
                 warnings["强度"] = "待练工作组缺目标 RPE"
         if by_day["蹲主项"][date] and (by_day["平板"][date] or by_day["上斜"][date]):
             warnings["蹲推分日"] = f"{date} 蹲与卧推同日"
+    if len(bench_singles) > 1 and "[ ]" in bench_singles:
+        warnings["卧推单次"] = "常规周只安排一次正式卧推单次，峰值试举须写明例外与停止条件"
     for group, (_, minimum, days, _) in table.items():
         freq = by_day[group].copy()
         if group == catalog.hinges[0]:
@@ -242,7 +247,7 @@ def main():
     except (OSError, ValueError, KeyError, TypeError, subprocess.CalledProcessError) as exc:
         parser.error(str(exc))
     print("抗阻上限", sum(counts.values()), dict(counts))
-    print("实际完成", sum(done.values()), dict(done))
+    print("逐组区已完成（含可匹配加练，未含正文另记动作）", sum(done.values()), dict(done))
     for error in errors:
         print("错误", error)
     for key, detail in warnings.items():

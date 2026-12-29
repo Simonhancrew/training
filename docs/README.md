@@ -40,6 +40,8 @@
 |---|---|---|
 | 如何按时间和训练经历选模型 | [选择模型](models/selection.md) | [通用原则](knowledge/principles.md) |
 | 怎样找到某篇研究并判断可信度 | [全部来源](evidence/README.md) | [评价方法](evidence/grading.md) |
+| 如何跨周期定目标、何时挑战卧推 125 kg | [终身训练框架](../plan/lifetime.md) | [一月挑战条件](../plan/macrocycles/2026-12-14_2027-07-25_strength-macrocycle.md#一月卧推挑战) |
+| 身体功能多久测一次，怎么调整练习 | [复测步骤](methods/function-assessment.md) | [测量与风险边界](evidence/references.md#功能测试与伤病风险) |
 | 每周一次重单次有多大把握，何时改为隔周 | [证据分层](evidence/references.md#每周一次的证据有多强) | [卧推四周试行](methods/weekly-review.md#卧推四周试行) |
 | 胸背能否同日，如何轮换优先项 | [上肢三日波动](methods/programming-rules.md#上肢三日波动) | [三份课表与四项研究](evidence/references.md#胸背同日与上肢三日波动) |
 | 周一重卧推和第二次容量卧推怎么分工 | [卧推双课分工](methods/weekly-review.md#卧推双课分工) | [重单次试行](methods/weekly-review.md#卧推四周试行) |

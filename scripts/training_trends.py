@@ -32,11 +32,42 @@ def cached(root, *, all_done=False):
     if not days:
         raise ValueError('缺少每日缓存')
     done = [r for r in flatten_set(trains)[1] if is_done(r['done'])]
-    return days, done if all_done else work_sets(done)
+    return days, done if all_done else corrected_work_sets(root, done)
 
 
 def work_sets(done):
     return [r for r in done if r['kind'] == 'strength' and r['set_type'].strip() != '热']
+
+
+def corrected_work_sets(root, done):
+    """Apply reviewed label fixes only to matching work sets, never to the cache."""
+    rows = work_sets(done)
+    path = root / 'report/movement-corrections.json'
+    if not path.exists():
+        return rows
+    sessions = defaultdict(lambda: defaultdict(list))
+    for i, row in enumerate(rows):
+        sessions[row['datestr'], str(row['localid'])][row['movement']].append(i)
+    seen = set()
+    for patch in json.loads(path.read_text(encoding='utf8')):
+        session = (patch['date'], str(patch['localid']))
+        if session not in sessions:
+            continue
+        changes = patch['changes']
+        def matches(change, field):
+            group = sessions[session].get(change[field], [])
+            return bool(group) and [[rows[i]['weight_kg'], fnum(rows[i]['reps'])] for i in group] == change['sets']
+        if all(matches(c, 'to') for c in changes):
+            continue  # the source has since been corrected
+        if not all(matches(c, 'from') for c in changes):
+            raise ValueError(f"动作更正与缓存不符，请核对 {patch['source']}")
+        for change in changes:
+            for i in sessions[session][change['from']]:
+                if i in seen:
+                    raise ValueError("同一工作组重复更正")
+                seen.add(i)
+                rows[i] = dict(rows[i], movement=change['to'])
+    return rows
 
 
 def history(days, rows, catalog=None):
@@ -87,10 +118,10 @@ def history(days, rows, catalog=None):
 def over(target, actual):
     """Compare explicit upper limits only, leaving ambiguous loads unscored."""
     num = r'\d+(?:\.\d+)?'
-    match = re.fullmatch(rf'(?:单手 |轻档起，)?≤?({num})(?:\s*(?:或|–|-|~|至)\s*({num}))?(?:/手)?', target)
+    match = re.fullmatch(rf'(?:单手 |轻档起，)?≤?{num}(?:\s*(?:或|–|-|~|至)\s*{num})*(?:/手)?', target)
     value = re.fullmatch(rf'({num})(?:/手)?', actual)
     if match and value:
-        return float(value[1]) > max(float(match[1]), float(match[2] or match[1]))
+        return float(value[1]) > max(map(float, re.findall(num, target)))
     return None
 
 
@@ -108,7 +139,7 @@ def execution(entries):
         if c[4] != '计划外':
             last[day, part, c[1], c[2]] = c[3]
     for day, part, c in entries:
-        mark, name, kind, number, load, _, effort, _, kg, reps, rpe = c
+        mark, name, kind, number, load, target_reps, effort, _, kg, reps, rpe = c
         if kind not in WORK:
             continue
         label = f'{day} {part} {name} {kind} {number.split("/")[0]}'
@@ -123,6 +154,9 @@ def execution(entries):
         if extra:
             events.append(f'- {label} 加练 {kg or "—"} × {reps or "—"}')
             continue
+        if target_reps in ('1', '1次', '1 次') and fnum(reps) and fnum(reps) > 1:
+            counts['单次改多次'] += 1
+            events.append(f'- {label} 计划单次，实际 {reps} 次，不能作为单次样本')
         if over(load, kg):
             counts['超重'] += 1
             events.append(f'- {label} 重量 {kg} kg，目标 {load}')
@@ -138,8 +172,8 @@ def execution(entries):
                 continue
             later = describe(*items[i+1]) if i+1 < len(items) else '待下次同名动作记录'
             follow.append(f'- {name}　{describe(key, sets)} → {later}')
-    return ['## 计划执行偏差', '', '仅统计配对复盘已确认的抗阻组。重量和 RPE 只比较明确数值上限，两个指标可能重叠。超重表示高于表列值，需另核对允许加档的条件。', '',
-            ' · '.join(f'{k} {counts[k]} 组' for k in ('计划内完成', '跳过', '加练', '超重', 'RPE 超标')), '',
+    return ['## 计划执行偏差', '', '仅统计配对复盘逐组区已确认的抗阻组，正文另记的新动作不计入此处。单次改多次另列。重量和 RPE 只比较明确数值上限，两个指标可能重叠。超重表示高于表列值，需另核对允许加档的条件。', '',
+            ' · '.join(f'{k} {counts[k]} 组' for k in ('计划内完成', '跳过', '加练', '超重', 'RPE 超标', '单次改多次')), '',
             *events, '', '## 加练后的表现', '', '按逐组复盘顺序列出加练当堂及下一堂同名动作的重量×次数 @RPE。结合器械、握法、睡眠和症状判断，无法单独归因于加练。', '',
             *(follow or ['暂无已确认加练。'])]
 
@@ -161,7 +195,7 @@ def build(root, sample=None):
 
 def generate(root):
     days, done = cached(root, all_done=True)
-    rows = work_sets(done)
+    rows = corrected_work_sets(root, done)
     catalog = Catalog()
     reports = {
         'training-trends': build(root, (days, rows, catalog)),

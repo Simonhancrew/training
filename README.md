@@ -1,6 +1,6 @@
 # Training · 力量与形体训练档案
 
-[训练周时间线](plan/weeks/README.md) · [32 周训练计划](plan/macrocycles/2026-12-14_2027-07-25_strength-macrocycle.md) · [研究与方法索引](docs/README.md) · [文献目录](docs/evidence/README.md)
+[训练周时间线](plan/weeks/README.md) · [终身训练框架](plan/lifetime.md) · [32 周训练计划](plan/macrocycles/2026-12-14_2027-07-25_strength-macrocycle.md) · [研究与方法索引](docs/README.md) · [文献目录](docs/evidence/README.md)
 
 本仓库记录个人训练计划、实际完成情况和周期复盘。通过每周对照训练表现与恢复情况，调整下一阶段的负荷、组数和动作选择。
 
@@ -23,7 +23,7 @@
 | --- | --- |
 | 每次训练 | 各组重量、次数、主观用力程度（RPE）和关节反应 |
 | 每周 | 主项表现、各肌群实际训练量、额外运动和恢复情况 |
-| 每四周 | 同条件下的围度、形体与力量变化 |
+| 每四周 | 同条件下的围度、形体、力量变化与[功能复测](docs/methods/function-assessment.md) |
 
 ## 文档导航
 

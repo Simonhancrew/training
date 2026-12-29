@@ -39,6 +39,34 @@ class TrendsTests(unittest.TestCase):
         self.assertIn('计划内完成 3 组 · 跳过 1 组 · 加练 1 组 · 超重 0 组 · RPE 超标 2 组', text)
         self.assertIn('→ 周六 午间 80×5 @8', text)
 
+    def test_multiple_load_options_and_reps(self):
+        self.assertTrue(over("95 或 97.5 或 100", "102.5"))
+        self.assertFalse(over("95 或 97.5 或 100", "100"))
+        row = ["[x]", "卧推", "顶组", "1/1", "95 或 97.5 或 100", "1", "7–7.5", "4 分钟", "100", "3", "8"]
+        report = "\n".join(execution([("周一", "上午", row)]))
+        self.assertIn("单次改多次 1 组", report)
+        self.assertIn("计划单次，实际 3 次", report)
+
+    def test_correction_scoped_and_idempotent(self):
+        from training_trends import corrected_work_sets
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            (root / "report").mkdir()
+            change = dict(date="2026-12-29", localid="1", source="review", changes=[
+                {"from":"A", "to":"B", "sets":[[89,8]]},
+                {"from":"B", "to":"A", "sets":[[68,10]]}])
+            (root / "report/movement-corrections.json").write_text(json.dumps([change]))
+            rows = [dict(datestr=change["date"], localid=i, movement=n, kind="strength",
+                         set_type="", weight_kg=w, reps=r)
+                    for i,n,w,r in [(1,"A",89,8),(1,"B",68,10),(2,"A",89,8)]]
+            valid = corrected_work_sets(root, rows)
+            self.assertEqual([x["movement"] for x in valid], ["B","A","A"])
+            self.assertEqual(rows[0]["movement"], "A")
+            self.assertEqual(corrected_work_sets(root, valid), valid)
+            rows[0]["weight_kg"] = 88
+            with self.assertRaises(ValueError):
+                corrected_work_sets(root, rows)
+
     def test_truncation(self):
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)

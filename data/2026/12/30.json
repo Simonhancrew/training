@@ -1,0 +1,381 @@
+{
+  "success": true,
+  "res": {
+    "schema": "train_open_api_v2",
+    "schema_version": "train_open_api_v2",
+    "version": 2,
+    "mode": "full",
+    "datestr": "2026-12-30",
+    "includeFullData": true,
+    "include_full_data": true,
+    "movementCatalogUrl": "/open/v3/train/movements",
+    "movement_catalog_url": "/open/v3/train/movements",
+    "limits": {
+      "maxTrainsPerDay": 6,
+      "maxWriteTrainsPerDay": 4,
+      "maxMovesPerTrain": 40,
+      "maxSetsPerMove": 60,
+      "maxWriteMovesPerTrain": 15,
+      "maxWriteSetsPerMove": 20,
+      "maxPayloadBytes": 131072,
+      "maxResponseBytes": 196608,
+      "readRateLimitSecondsLight": 15,
+      "readRateLimitSecondsFull": 30,
+      "writeRateLimitSeconds": 45,
+      "readRateLimitSeconds": 30
+    },
+    "truncated": false,
+    "trains": [
+      {
+        "localid": 1798637340112,
+        "datestr": "2026-12-30",
+        "title": "第3周 周三1230 全身恢复",
+        "note": "calorie:25",
+        "start": 1798637349345,
+        "end": 1798637380812,
+        "started_at": 1798637349345,
+        "ended_at": 1798637380812,
+        "movements": [
+          {
+            "index": 1,
+            "name": "跑步机步行",
+            "type": "",
+            "exetype": "cardio",
+            "sets": [
+              {
+                "index": 1,
+                "done": false,
+                "weight": "0",
+                "unit": "kg",
+                "reps": "1",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "轻走或单车 恢复 — 10–15 分钟 RPE轻松 休按需",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": "",
+            "singleSide": false,
+            "restTime": 30,
+            "warn_restTime": 60,
+            "key": "f_s_f329"
+          },
+          {
+            "index": 2,
+            "name": "泡沫轴小腿放松",
+            "type": "",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "0",
+                "unit": "kg",
+                "reps": "1",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "泡沫轴小腿放松 恢复 自重 1 分钟 RPE轻松 休按需",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": "",
+            "singleSide": false,
+            "restTime": 30,
+            "warn_restTime": 60,
+            "key": "f_s_f257"
+          },
+          {
+            "index": 3,
+            "name": "泡沫轴腘绳肌松解",
+            "type": "",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "0",
+                "unit": "kg",
+                "reps": "1",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "泡沫轴腘绳肌松解 恢复 自重 1 分钟 RPE轻松 休按需",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": "",
+            "singleSide": false,
+            "restTime": 30,
+            "warn_restTime": 60,
+            "key": "f_s_f249"
+          },
+          {
+            "index": 4,
+            "name": "坐姿臀部泡沫轴放松",
+            "type": "",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "0",
+                "unit": "kg",
+                "reps": "1",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "坐姿臀部泡沫轴放松 恢复 自重 1 分钟 RPE轻松 休按需",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": "",
+            "singleSide": false,
+            "restTime": 30,
+            "warn_restTime": 60,
+            "key": "f_s_f269"
+          },
+          {
+            "index": 5,
+            "name": "侧卧背阔肌泡沫轴放松",
+            "type": "",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "0",
+                "unit": "kg",
+                "reps": "1",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "侧卧背阔肌泡沫轴放松 恢复 自重 1 分钟 RPE轻松 休按需",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": "",
+            "singleSide": false,
+            "restTime": 30,
+            "warn_restTime": 60,
+            "key": "f_s_f279"
+          },
+          {
+            "index": 6,
+            "name": "泡沫轴胸肌放松滚动",
+            "type": "",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "0",
+                "unit": "kg",
+                "reps": "1",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "泡沫轴胸肌放松滚动 恢复 自重 1 分钟 RPE轻松 休按需",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": "",
+            "singleSide": false,
+            "restTime": 30,
+            "warn_restTime": 60,
+            "key": "f_s_f252"
+          },
+          {
+            "index": 7,
+            "name": "9090旋转",
+            "type": "",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "0",
+                "unit": "kg",
+                "reps": "6",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "9090 旋转 恢复 自重 6/侧 RPE轻松 休按需 另膝触墙踝背屈6/侧",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": "",
+            "singleSide": false,
+            "restTime": 30,
+            "warn_restTime": 60,
+            "key": "78981201.mp4"
+          },
+          {
+            "index": 8,
+            "name": "胸椎拉伸和打开",
+            "type": "",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "0",
+                "unit": "kg",
+                "reps": "6",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "胸椎旋转 恢复 自重 6/侧 RPE轻松 休按需",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": "",
+            "singleSide": false,
+            "restTime": 30,
+            "warn_restTime": 60,
+            "key": "thoracicSpineStretchAndOpening"
+          },
+          {
+            "index": 9,
+            "name": "肩内外旋动态拉伸",
+            "type": "",
+            "exetype": "plus_weight",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "0",
+                "unit": "kg",
+                "reps": "8",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "弹力带肩外旋 恢复 轻阻力 8/侧 RPE轻松 休按需 另墙滑8 另前臂旋前旋后6/侧",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": "",
+            "singleSide": false,
+            "restTime": 30,
+            "warn_restTime": 60,
+            "key": "52791201-Chest-Raise-and-Rotate_Shoulders_.gif"
+          },
+          {
+            "index": 10,
+            "name": "弹力带蚌式开合",
+            "type": "",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "0",
+                "unit": "kg",
+                "reps": "10",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "弹力带蚌式开合 恢复 轻阻力 10/侧 RPE轻松 休按需 另扶稳站姿足弓短足3/侧×5 秒 另扶稳单腿站立20 秒/侧",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": "",
+            "singleSide": false,
+            "restTime": 30,
+            "warn_restTime": 60,
+            "key": "57801201.mp4"
+          },
+          {
+            "index": 11,
+            "name": "死虫",
+            "type": "",
+            "exetype": "plus_weight",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "0",
+                "unit": "kg",
+                "reps": "6",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "死虫 恢复 自重 6/侧 RPE轻松 休按需",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": "",
+            "singleSide": false,
+            "restTime": 30,
+            "warn_restTime": 60,
+            "key": "02761201-Dead-Bug_Waist"
+          },
+          {
+            "index": 12,
+            "name": "坐姿腿拉伸",
+            "type": "",
+            "exetype": "stretch",
+            "sets": [
+              {
+                "index": 1,
+                "done": false,
+                "weight": "0",
+                "unit": "kg",
+                "reps": "",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false,
+                "rpe": "",
+                "note": "",
+                "comment": "坐姿腿拉伸 恢复 自重 30 秒/侧 RPE轻松 休按需",
+                "setType": ""
+              }
+            ],
+            "truncated": false,
+            "note": "",
+            "singleSide": false,
+            "restTime": 30,
+            "warn_restTime": 60,
+            "key": "06921301-Seated-Single-Leg-Hamstring-Stretch"
+          }
+        ],
+        "truncated": false,
+        "version": 1105369528
+      }
+    ]
+  }
+}

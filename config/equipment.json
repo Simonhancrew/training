@@ -79,6 +79,10 @@
     "calf": {
       "note": "同机同站姿",
       "rank_weight": true
+    },
+    "copenhagen": {
+      "note": "自重，按侧记秒数或次数，左右合为一组",
+      "rank_weight": false
     }
   },
   "barbell_lifts": [

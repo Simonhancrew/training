@@ -490,6 +490,23 @@
     "equipment": "calf"
   },
   {
+    "name": "哥本哈根",
+    "match": [
+      "哥本哈根",
+      "Copenhagen"
+    ],
+    "primary": "髋内收",
+    "secondary": [],
+    "pattern": "髋内收与抗侧屈",
+    "watch": [
+      "髋",
+      "膝",
+      "肩",
+      "肘"
+    ],
+    "equipment": "copenhagen"
+  },
+  {
     "name": "内收",
     "match": [
       "髋内收"

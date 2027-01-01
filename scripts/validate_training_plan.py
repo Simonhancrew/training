@@ -181,6 +181,8 @@ def check(path, baseline=None, today=None):
         warnings["卧推单次"] = "常规周只安排一次正式卧推单次，峰值试举须写明例外与停止条件"
     for group, (_, minimum, days, _) in table.items():
         freq = by_day[group].copy()
+        if group == "内收":
+            freq.update(by_day["哥本哈根"])
         if group == catalog.hinges[0]:
             for alternative in catalog.hinges[1:]:
                 freq.update(by_day[alternative])

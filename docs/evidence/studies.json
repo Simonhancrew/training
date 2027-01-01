@@ -1014,10 +1014,20 @@
     "topics": [
       "髋",
       "内收",
-      "腹股沟"
+      "腹股沟",
+      "哥本哈根",
+      "Copenhagen"
     ],
-    "status": "metadata",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/29891614/"
+    "status": "reviewed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29891614/",
+    "population": "挪威 35 支半职业男足球队，共 652 人",
+    "comparison": "按队随机，渐进内收训练方案与常规训练比较",
+    "outcome": "赛季每周自报腹股沟问题的平均患病率",
+    "finding": "干预组 13.5%，对照组 21.3%，OR 0.59（95% CI 0.40–0.86）。",
+    "limitations": "自报问题包含未停训的不适。不能直接推算篮球人群或单组静态支撑的防伤效果。",
+    "certainty": "未正式评价",
+    "reviewed_on": "2027-01-01",
+    "review_scope": "PubMed 摘要，未作全文偏倚评价"
   },
   {
     "id": "PMID-30038824",
@@ -1115,10 +1125,19 @@
     "topics": [
       "髋",
       "内收",
-      "哥本哈根"
+      "哥本哈根",
+      "Copenhagen"
     ],
-    "status": "metadata",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/26589483/"
+    "status": "reviewed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26589483/",
+    "population": "24 名 U19 男足运动员",
+    "comparison": "常规训练加 8 周渐进哥本哈根内收训练，对照组仅常规训练",
+    "outcome": "离心髋内收力量",
+    "finding": "组别与时间交互显著，干预组较自身基线提高 35.7%。",
+    "limitations": "小样本，组内涨幅不能视为组间差值。未检验短时等长支撑或伤病发生率。",
+    "certainty": "未正式评价",
+    "reviewed_on": "2027-01-01",
+    "review_scope": "PubMed 摘要，未作全文偏倚评价"
   },
   {
     "id": "PMID-26491608",

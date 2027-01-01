@@ -95,6 +95,17 @@ class PlanTests(unittest.TestCase):
         self.assertIn("卧推单次", self.check(text)[2])
         self.assertNotIn("卧推单次", self.check(text + "\n- 例外 卧推单次｜阶段验收，有异常立即停")[2])
 
+    def test_copenhagen_shares_adduction_volume_without_double_counting(self):
+        text = sample().replace("俯卧撑 | 工作 | 1/3", "坐姿髋内收 | 工作 | 1/1")
+        text = text.replace("俯卧撑 | 工作 | 2/3 | 自重 | 10", "短杠杆哥本哈根支撑 | 工作 | 1/1 | 自重 | 10 秒/侧")
+        text = text.replace("俯卧撑 | 工作 | 3/3", "俯卧撑 | 工作 | 1/1").replace("胸=9", "胸=7 髋内收=2")
+        errors, _, pending, counts, _ = self.check(text)
+        self.assertFalse(errors)
+        self.assertNotIn("内收", pending)
+        self.assertEqual(counts, {"胸": 7, "髋内收": 2})
+        optional = text.replace("哥本哈根支撑 | 工作", "哥本哈根支撑 | 选做")
+        self.assertIn("内收", self.check(optional)[2])
+
     def test_summary(self):
         errors, _, pending, counts, done = self.check(sample())
         self.assertEqual(errors, [])

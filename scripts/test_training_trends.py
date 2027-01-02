@@ -89,7 +89,11 @@ class PerformanceTests(unittest.TestCase):
 
     def test_history_only_alias(self):
         from exercise_catalog import classify
-        self.assertEqual(self.catalog.group('杠铃单腿硬拉'), '主要髋铰链')
+        for name in ('杠铃单腿硬拉', '单腿哑铃硬拉', '单腿 RDL', '单腿罗马尼亚硬拉'):
+            self.assertEqual(self.catalog.group(name), '单腿髋铰链')
+            self.assertEqual(classify(name, self.catalog.table), '单腿髋铰链')
+        self.assertEqual(self.catalog.group('三点支撑单臂哑铃划船'), '自由划船')
+        self.assertEqual(self.catalog.group('单臂绳索划船'), '绳索划船')
         self.assertIsNone(classify('宽距下拉', self.catalog.table))
         self.assertEqual(self.catalog.group('宽距下拉'), '高位下拉')
         self.assertEqual(self.catalog.group('上斜哑铃卧推'), '上斜')

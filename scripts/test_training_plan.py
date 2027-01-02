@@ -106,6 +106,18 @@ class PlanTests(unittest.TestCase):
         optional = text.replace("哥本哈根支撑 | 工作", "哥本哈根支撑 | 选做")
         self.assertIn("内收", self.check(optional)[2])
 
+    def test_single_leg_hinge_is_accessory_only(self):
+        text = sample().replace("俯卧撑 | 工作 | 1/3", "双腿 RDL | 工作 | 1/2")
+        text = text.replace("俯卧撑 | 工作 | 2/3", "双腿 RDL | 工作 | 2/2")
+        text = text.replace("俯卧撑 | 工作 | 3/3", "单腿哑铃硬拉 | 工作 | 1/1")
+        text = text.replace("胸=9", "胸=6 腘绳肌=3")
+        errors, warnings, _, counts, _ = self.check(text)
+        self.assertFalse(errors)
+        self.assertEqual(counts["腘绳肌"], 3)
+        self.assertNotIn("主拉频率", warnings)
+        self.assertNotIn("主要髋铰链", warnings)
+        self.assertIn("主要髋铰链", self.check(text.replace("双腿 RDL", "杠铃单腿硬拉"))[1])
+
     def test_summary(self):
         errors, _, pending, counts, done = self.check(sample())
         self.assertEqual(errors, [])

@@ -1,21 +1,6 @@
 {
   "documents": [
     {
-      "path": "README.md",
-      "title": "训练方法与证据索引",
-      "scope": "local",
-      "sections": [
-        "主题导航",
-        "排课前先读",
-        "规则维护位置",
-        "按问题查资料",
-        "怎样读一篇训练研究"
-      ],
-      "sources": [
-        "PMID-36199287"
-      ]
-    },
-    {
       "path": "evidence/grading.md",
       "title": "证据评价与引用",
       "scope": "candidate",
@@ -33,6 +18,7 @@
       "sections": [
         "动作与排课参考书籍",
         "系统综述、荟萃分析和立场声明",
+        "晚间运动与睡眠",
         "胸背同日与上肢三日波动",
         "公开课表实例",
         "研究与局限",
@@ -46,6 +32,7 @@
         "哥本哈根支撑与髋内收",
         "篮球与膝髋踝训练",
         "肘部活动与伸肘负荷",
+        "单侧与双侧训练",
         "渐进超负荷与加重时机",
         "教材查阅提示",
         "证据边界"
@@ -120,6 +107,8 @@
         "PMID-39401870",
         "PMID-39446750",
         "PMID-39647778",
+        "PMID-39794667",
+        "PMID-40234380",
         "PMID-40791980",
         "PMID-40981044",
         "PMID-41343037",
@@ -161,6 +150,7 @@
         "膝髋踝长期训练与单腿起跳",
         "常规篮球准备与辅助动作",
         "哥本哈根支撑",
+        "单侧训练与轮换",
         "功能辅项与后链轮换"
       ],
       "sources": [
@@ -213,12 +203,17 @@
       "title": "功能热身与恢复动作",
       "scope": "local",
       "sections": [
+        "换动作时要不要重新热身",
+        "专项热身的证据边界",
         "动作怎么做",
         "证据能支持到哪一步",
         "后续筛选"
       ],
       "sources": [
+        "DOI-10.6063/motricidade.21143",
         "PMID-16476915",
+        "PMID-25153744",
+        "PMID-25694615",
         "PMID-26491608",
         "PMID-27313171",
         "PMID-29891614",
@@ -230,6 +225,7 @@
         "PMID-35724360",
         "PMID-37949605",
         "PMID-38706660",
+        "PMID-39593476",
         "PMID-41035524",
         "PMID-41850271"
       ]
@@ -372,6 +368,7 @@
         "写计划",
         "合并打卡",
         "时间和依据",
+        "晚训与睡眠",
         "排课与渐进",
         "上肢三日波动",
         "修改后的一致性复核",
@@ -426,9 +423,7 @@
         "疲劳与恢复",
         "怎样评估一种训练方法"
       ],
-      "sources": [
-        "PMID-30374942"
-      ]
+      "sources": []
     },
     {
       "path": "models/selection.md",
@@ -523,6 +518,21 @@
         "复盘时主动核对"
       ],
       "sources": []
+    },
+    {
+      "path": "README.md",
+      "title": "训练方法与证据索引",
+      "scope": "local",
+      "sections": [
+        "主题导航",
+        "排课前先读",
+        "规则维护位置",
+        "按问题查资料",
+        "怎样读一篇训练研究"
+      ],
+      "sources": [
+        "PMID-36199287"
+      ]
     }
   ],
   "questions": [
@@ -675,6 +685,34 @@
       ]
     },
     {
+      "question": "晚上能否练重，离入睡多久合适",
+      "links": [
+        "methods/programming-rules.md#晚训与睡眠",
+        "evidence/references.md#晚间运动与睡眠"
+      ]
+    },
+    {
+      "question": "单腿硬拉和单臂哑铃划船怎么安排",
+      "links": [
+        "exercises/accessory-selection.md#单侧训练与轮换",
+        "evidence/references.md#单侧与双侧训练"
+      ]
+    },
+    {
+      "question": "卧推回退先加次数还是加重量",
+      "links": [
+        "methods/weekly-review.md#卧推双课分工",
+        "evidence/references.md#渐进超负荷与加重时机"
+      ]
+    },
+    {
+      "question": "每个动作都要热身吗，哪些辅项可省略",
+      "links": [
+        "function/functional-warmups.md#换动作时要不要重新热身",
+        "function/functional-warmups.md#专项热身的证据边界"
+      ]
+    },
+    {
       "question": "热身如何加入脊柱、肩胛和单腿控制",
       "links": [
         "function/functional-warmups.md",
@@ -754,7 +792,14 @@
       {
         "file": "evidence/references.md",
         "section": "直臂下压",
-        "line": 169
+        "line": 175
+      }
+    ],
+    "DOI-10.6063/motricidade.21143": [
+      {
+        "file": "function/functional-warmups.md",
+        "section": "专项热身的证据边界",
+        "line": 27
       }
     ],
     "PMID-10912892": [
@@ -768,35 +813,35 @@
       {
         "file": "function/functional-warmups.md",
         "section": "证据能支持到哪一步",
-        "line": 27
+        "line": 49
       }
     ],
     "PMID-17762369": [
       {
         "file": "evidence/references.md",
         "section": "减载与疲劳管理",
-        "line": 124
+        "line": 130
       }
     ],
     "PMID-18691376": [
       {
         "file": "evidence/references.md",
         "section": "高位下拉的把手与握法",
-        "line": 161
+        "line": 167
       }
     ],
     "PMID-19204579": [
       {
         "file": "evidence/references.md",
         "section": "渐进超负荷与加重时机",
-        "line": 222
+        "line": 232
       }
     ],
     "PMID-19967584": [
       {
         "file": "evidence/references.md",
         "section": "研究与局限",
-        "line": 72
+        "line": 78
       }
     ],
     "PMID-20300012": [
@@ -810,7 +855,7 @@
       {
         "file": "evidence/references.md",
         "section": "高位下拉的把手与握法",
-        "line": 158
+        "line": 164
       },
       {
         "file": "exercises/selection.md",
@@ -822,21 +867,28 @@
       {
         "file": "evidence/references.md",
         "section": "研究与局限",
-        "line": 73
+        "line": 79
       }
     ],
     "PMID-23247672": [
       {
         "file": "evidence/references.md",
         "section": "减载与疲劳管理",
-        "line": 126
+        "line": 132
       }
     ],
     "PMID-24662157": [
       {
         "file": "evidence/references.md",
         "section": "高位下拉的把手与握法",
-        "line": 157
+        "line": 163
+      }
+    ],
+    "PMID-25153744": [
+      {
+        "file": "function/functional-warmups.md",
+        "section": "专项热身的证据边界",
+        "line": 28
       }
     ],
     "PMID-25546444": [
@@ -850,26 +902,31 @@
       {
         "file": "evidence/references.md",
         "section": "肘部活动与伸肘负荷",
-        "line": 209
+        "line": 215
       },
       {
         "file": "exercises/accessory-selection.md",
         "section": "常规篮球准备与辅助动作",
         "line": 239
+      },
+      {
+        "file": "function/functional-warmups.md",
+        "section": "专项热身的证据边界",
+        "line": 27
       }
     ],
     "PMID-25704110": [
       {
         "file": "evidence/references.md",
         "section": "功能测试与伤病风险",
-        "line": 177
+        "line": 183
       }
     ],
     "PMID-26176615": [
       {
         "file": "evidence/references.md",
         "section": "每周一次的证据有多强",
-        "line": 110
+        "line": 116
       }
     ],
     "PMID-26423706": [
@@ -893,28 +950,28 @@
       {
         "file": "function/functional-warmups.md",
         "section": "证据能支持到哪一步",
-        "line": 32
+        "line": 54
       }
     ],
     "PMID-26589483": [
       {
         "file": "evidence/references.md",
         "section": "哥本哈根支撑与髋内收",
-        "line": 184
+        "line": 190
       }
     ],
     "PMID-27095747": [
       {
         "file": "evidence/references.md",
         "section": "功能测试与伤病风险",
-        "line": 179
+        "line": 185
       }
     ],
     "PMID-27313171": [
       {
         "file": "function/functional-warmups.md",
         "section": "证据能支持到哪一步",
-        "line": 29
+        "line": 51
       }
     ],
     "PMID-27433992": [
@@ -947,7 +1004,7 @@
       {
         "file": "evidence/references.md",
         "section": "功能测试与伤病风险",
-        "line": 178
+        "line": 184
       }
     ],
     "PMID-29470825": [
@@ -961,12 +1018,12 @@
       {
         "file": "evidence/references.md",
         "section": "哥本哈根支撑与髋内收",
-        "line": 185
+        "line": 191
       },
       {
         "file": "function/functional-warmups.md",
         "section": "证据能支持到哪一步",
-        "line": 32
+        "line": 54
       },
       {
         "file": "function/selection.md",
@@ -978,12 +1035,12 @@
       {
         "file": "evidence/references.md",
         "section": "篮球与膝髋踝训练",
-        "line": 198
+        "line": 204
       },
       {
         "file": "function/functional-warmups.md",
         "section": "证据能支持到哪一步",
-        "line": 27
+        "line": 49
       },
       {
         "file": "function/selection.md",
@@ -998,9 +1055,9 @@
         "line": 36
       },
       {
-        "file": "methods/weekly-review.md",
-        "section": "疲劳与恢复",
-        "line": 114
+        "file": "evidence/references.md",
+        "section": "晚间运动与睡眠",
+        "line": 56
       },
       {
         "file": "personal/strength-hypertrophy-function.md",
@@ -1012,7 +1069,7 @@
       {
         "file": "evidence/references.md",
         "section": "高位下拉的把手与握法",
-        "line": 161
+        "line": 167
       }
     ],
     "PMID-30558493": [
@@ -1031,7 +1088,7 @@
       {
         "file": "evidence/references.md",
         "section": "教材查阅提示",
-        "line": 228
+        "line": 238
       },
       {
         "file": "personal/strength-hypertrophy-function.md",
@@ -1062,7 +1119,7 @@
       {
         "file": "function/functional-warmups.md",
         "section": "证据能支持到哪一步",
-        "line": 28
+        "line": 50
       },
       {
         "file": "function/selection.md",
@@ -1091,7 +1148,7 @@
       {
         "file": "evidence/references.md",
         "section": "研究与局限",
-        "line": 70
+        "line": 76
       },
       {
         "file": "knowledge/principles.md",
@@ -1108,14 +1165,14 @@
       {
         "file": "evidence/references.md",
         "section": "减载与疲劳管理",
-        "line": 125
+        "line": 131
       }
     ],
     "PMID-32341799": [
       {
         "file": "function/functional-warmups.md",
         "section": "证据能支持到哪一步",
-        "line": 30
+        "line": 52
       },
       {
         "file": "function/selection.md",
@@ -1127,14 +1184,14 @@
       {
         "file": "evidence/references.md",
         "section": "每周一次的证据有多强",
-        "line": 108
+        "line": 114
       }
     ],
     "PMID-32818059": [
       {
         "file": "evidence/references.md",
         "section": "肘部活动与伸肘负荷",
-        "line": 210
+        "line": 216
       },
       {
         "file": "exercises/accessory-selection.md",
@@ -1153,7 +1210,7 @@
       {
         "file": "evidence/references.md",
         "section": "每周一次的证据有多强",
-        "line": 109
+        "line": 115
       },
       {
         "file": "knowledge/principles.md",
@@ -1208,7 +1265,7 @@
       {
         "file": "evidence/references.md",
         "section": "篮球与膝髋踝训练",
-        "line": 199
+        "line": 205
       },
       {
         "file": "exercises/accessory-selection.md",
@@ -1263,21 +1320,21 @@
       {
         "file": "evidence/references.md",
         "section": "肘部活动与伸肘负荷",
-        "line": 212
+        "line": 218
       }
     ],
     "PMID-34527944": [
       {
         "file": "evidence/references.md",
         "section": "每周一次的证据有多强",
-        "line": 106
+        "line": 112
       }
     ],
     "PMID-34529179": [
       {
         "file": "evidence/references.md",
         "section": "篮球与膝髋踝训练",
-        "line": 196
+        "line": 202
       },
       {
         "file": "exercises/accessory-selection.md",
@@ -1287,26 +1344,26 @@
       {
         "file": "function/functional-warmups.md",
         "section": "证据能支持到哪一步",
-        "line": 33
+        "line": 55
       }
     ],
     "PMID-34542869": [
       {
         "file": "evidence/references.md",
         "section": "估算最大力量与反向配重",
-        "line": 85
+        "line": 91
       },
       {
         "file": "evidence/references.md",
         "section": "每周一次的证据有多强",
-        "line": 107
+        "line": 113
       }
     ],
     "PMID-34631241": [
       {
         "file": "evidence/references.md",
         "section": "功能测试与伤病风险",
-        "line": 179
+        "line": 185
       }
     ],
     "PMID-34639599": [
@@ -1349,7 +1406,7 @@
       {
         "file": "evidence/references.md",
         "section": "渐进超负荷与加重时机",
-        "line": 218
+        "line": 228
       },
       {
         "file": "personal/strength-hypertrophy-function.md",
@@ -1378,7 +1435,7 @@
       {
         "file": "evidence/references.md",
         "section": "渐进超负荷与加重时机",
-        "line": 220
+        "line": 230
       },
       {
         "file": "methods/readiness.md",
@@ -1400,7 +1457,7 @@
       {
         "file": "evidence/references.md",
         "section": "渐进超负荷与加重时机",
-        "line": 219
+        "line": 229
       },
       {
         "file": "models/selection.md",
@@ -1412,7 +1469,7 @@
       {
         "file": "function/functional-warmups.md",
         "section": "证据能支持到哪一步",
-        "line": 31
+        "line": 53
       },
       {
         "file": "function/selection.md",
@@ -1431,7 +1488,7 @@
       {
         "file": "function/functional-warmups.md",
         "section": "证据能支持到哪一步",
-        "line": 26
+        "line": 48
       },
       {
         "file": "function/selection.md",
@@ -1462,7 +1519,7 @@
       {
         "file": "evidence/references.md",
         "section": "估算最大力量与反向配重",
-        "line": 83
+        "line": 89
       },
       {
         "file": "methods/load-prescription.md",
@@ -1472,19 +1529,19 @@
     ],
     "PMID-36199287": [
       {
-        "file": "README.md",
-        "section": "怎样读一篇训练研究",
-        "line": 78
-      },
-      {
         "file": "evidence/references.md",
         "section": "渐进超负荷与加重时机",
-        "line": 221
+        "line": 231
       },
       {
         "file": "knowledge/principles.md",
         "section": "",
         "line": 11
+      },
+      {
+        "file": "README.md",
+        "section": "怎样读一篇训练研究",
+        "line": 82
       }
     ],
     "PMID-36334240": [
@@ -1503,7 +1560,7 @@
       {
         "file": "evidence/references.md",
         "section": "每周一次的证据有多强",
-        "line": 104
+        "line": 110
       },
       {
         "file": "knowledge/principles.md",
@@ -1527,7 +1584,7 @@
       {
         "file": "evidence/references.md",
         "section": "估算最大力量与反向配重",
-        "line": 84
+        "line": 90
       },
       {
         "file": "methods/load-prescription.md",
@@ -1551,14 +1608,14 @@
       {
         "file": "function/functional-warmups.md",
         "section": "证据能支持到哪一步",
-        "line": 26
+        "line": 48
       }
     ],
     "PMID-37967832": [
       {
         "file": "evidence/references.md",
         "section": "估算最大力量与反向配重",
-        "line": 85
+        "line": 91
       },
       {
         "file": "methods/load-prescription.md",
@@ -1577,21 +1634,21 @@
       {
         "file": "evidence/references.md",
         "section": "减载与疲劳管理",
-        "line": 120
+        "line": 126
       }
     ],
     "PMID-38499934": [
       {
         "file": "evidence/references.md",
         "section": "减载与疲劳管理",
-        "line": 122
+        "line": 128
       }
     ],
     "PMID-38595233": [
       {
         "file": "evidence/references.md",
         "section": "研究与局限",
-        "line": 71
+        "line": 77
       },
       {
         "file": "knowledge/principles.md",
@@ -1608,14 +1665,14 @@
       {
         "file": "function/functional-warmups.md",
         "section": "证据能支持到哪一步",
-        "line": 28
+        "line": 50
       }
     ],
     "PMID-38802121": [
       {
         "file": "evidence/references.md",
         "section": "肘部活动与伸肘负荷",
-        "line": 211
+        "line": 217
       },
       {
         "file": "exercises/accessory-selection.md",
@@ -1644,7 +1701,7 @@
       {
         "file": "evidence/references.md",
         "section": "每周一次的证据有多强",
-        "line": 105
+        "line": 111
       },
       {
         "file": "knowledge/hip-extension-and-effort.md",
@@ -1671,14 +1728,21 @@
       {
         "file": "evidence/references.md",
         "section": "篮球与膝髋踝训练",
-        "line": 197
+        "line": 203
       }
     ],
     "PMID-39446750": [
       {
         "file": "evidence/references.md",
         "section": "减载与疲劳管理",
-        "line": 123
+        "line": 129
+      }
+    ],
+    "PMID-39593476": [
+      {
+        "file": "function/functional-warmups.md",
+        "section": "专项热身的证据边界",
+        "line": 29
       }
     ],
     "PMID-39647778": [
@@ -1693,11 +1757,25 @@
         "line": 79
       }
     ],
+    "PMID-39794667": [
+      {
+        "file": "evidence/references.md",
+        "section": "单侧与双侧训练",
+        "line": 222
+      }
+    ],
     "PMID-39809454": [
       {
         "file": "exercises/accessory-selection.md",
         "section": "增肌候选",
         "line": 27
+      }
+    ],
+    "PMID-40234380": [
+      {
+        "file": "evidence/references.md",
+        "section": "晚间运动与睡眠",
+        "line": 57
       }
     ],
     "PMID-40276368": [
@@ -1723,21 +1801,21 @@
       {
         "file": "evidence/references.md",
         "section": "渐进超负荷与加重时机",
-        "line": 220
+        "line": 230
       }
     ],
     "PMID-40981044": [
       {
         "file": "evidence/references.md",
         "section": "高位下拉的把手与握法",
-        "line": 159
+        "line": 165
       }
     ],
     "PMID-41035524": [
       {
         "file": "function/functional-warmups.md",
         "section": "证据能支持到哪一步",
-        "line": 29
+        "line": 51
       }
     ],
     "PMID-41343037": [
@@ -1749,12 +1827,12 @@
       {
         "file": "evidence/references.md",
         "section": "渐进超负荷与加重时机",
-        "line": 224
+        "line": 234
       },
       {
         "file": "evidence/references.md",
         "section": "教材查阅提示",
-        "line": 233
+        "line": 243
       },
       {
         "file": "exercises/accessory-selection.md",
@@ -1810,7 +1888,7 @@
       {
         "file": "evidence/references.md",
         "section": "减载与疲劳管理",
-        "line": 121
+        "line": 127
       }
     ],
     "PMID-41824225": [
@@ -1834,12 +1912,12 @@
       {
         "file": "evidence/references.md",
         "section": "每周一次的证据有多强",
-        "line": 97
+        "line": 103
       },
       {
         "file": "evidence/references.md",
         "section": "渐进超负荷与加重时机",
-        "line": 218
+        "line": 228
       },
       {
         "file": "exercises/accessory-selection.md",
@@ -1866,7 +1944,7 @@
       {
         "file": "function/functional-warmups.md",
         "section": "证据能支持到哪一步",
-        "line": 30
+        "line": 52
       }
     ],
     "PMID-42289715": [
@@ -1880,14 +1958,14 @@
       {
         "file": "evidence/references.md",
         "section": "高位下拉的把手与握法",
-        "line": 161
+        "line": 167
       }
     ],
     "WEB-01": [
       {
         "file": "evidence/references.md",
         "section": "公开课表实例",
-        "line": 62
+        "line": 68
       },
       {
         "file": "models/selection.md",
@@ -1899,7 +1977,7 @@
       {
         "file": "evidence/references.md",
         "section": "公开课表实例",
-        "line": 63
+        "line": 69
       },
       {
         "file": "models/selection.md",
@@ -1911,7 +1989,7 @@
       {
         "file": "evidence/references.md",
         "section": "篮球与膝髋踝训练",
-        "line": 201
+        "line": 207
       }
     ],
     "WEB-04": [
@@ -1932,26 +2010,26 @@
       {
         "file": "evidence/references.md",
         "section": "功能测试与伤病风险",
-        "line": 180
+        "line": 186
       },
       {
         "file": "evidence/references.md",
         "section": "篮球与膝髋踝训练",
-        "line": 201
+        "line": 207
       }
     ],
     "WEB-07": [
       {
         "file": "evidence/references.md",
         "section": "公开课表实例",
-        "line": 64
+        "line": 70
       }
     ],
     "WEB-08": [
       {
         "file": "evidence/references.md",
         "section": "功能测试与伤病风险",
-        "line": 180
+        "line": 186
       }
     ]
   },

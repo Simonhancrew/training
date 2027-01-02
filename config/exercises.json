@@ -411,6 +411,30 @@
     "equipment": "fixed_machine"
   },
   {
+    "name": "单腿髋铰链",
+    "match": [
+      "单腿哑铃硬拉",
+      "杠铃单腿硬拉",
+      "单腿硬拉",
+      "单腿 RDL",
+      "单腿RDL",
+      "单腿罗马尼亚硬拉",
+      "单腿哑铃罗马尼亚硬拉"
+    ],
+    "primary": "腘绳肌",
+    "secondary": [
+      "臀"
+    ],
+    "pattern": "单腿髋铰链",
+    "watch": [
+      "髋",
+      "膝",
+      "下背",
+      "腕"
+    ],
+    "equipment": "rdl"
+  },
+  {
     "name": "主要髋铰链",
     "match": [
       "RDL",

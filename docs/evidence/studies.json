@@ -955,10 +955,41 @@
     "design": "meta-analysis",
     "topics": [
       "晚练",
-      "睡眠"
+      "睡眠",
+      "晚训"
     ],
-    "status": "metadata",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/30374942/"
+    "status": "reviewed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30374942/",
+    "certainty": "未正式评价",
+    "reviewed_on": "2027-01-02",
+    "review_scope": "摘要核对，未作全文偏倚评价",
+    "population": "健康成人",
+    "comparison": "单次晚间运动与不运动",
+    "outcome": "入睡潜伏期、睡眠时长和效率",
+    "finding": "总体未见损害，睡前一小时内结束剧烈运动可能不利。",
+    "limitations": "不能给出个人或具体力量动作的统一截止时间。"
+  },
+  {
+    "id": "PMID-40234380",
+    "title": "Dose-response relationship between evening exercise and sleep.",
+    "year": 2025,
+    "doi": "10.1038/s41467-025-58271-x",
+    "design": "observational",
+    "topics": [
+      "晚练",
+      "睡眠",
+      "晚训"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40234380/",
+    "status": "reviewed",
+    "certainty": "未正式评价",
+    "reviewed_on": "2027-01-02",
+    "review_scope": "摘要核对，未作全文偏倚评价",
+    "population": "14,689 名有运动习惯的可穿戴设备使用者",
+    "comparison": "不同结束时间和运动负荷",
+    "outcome": "入睡时间、睡眠时长及夜间自主神经指标",
+    "finding": "越晚结束且负荷越高，与更晚入睡、更短睡眠及更高夜间静息心率相关。",
+    "limitations": "观察性关联，不能确定因果或单项抗阻训练的影响。"
   },
   {
     "id": "PMID-30558493",
@@ -1205,10 +1236,19 @@
     "design": "systematic-review",
     "topics": [
       "热身",
-      "上肢"
+      "上肢",
+      "专项热身"
     ],
-    "status": "metadata",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/25694615/"
+    "status": "reviewed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25694615/",
+    "population": "上肢运动与表现研究的参与者",
+    "comparison": "不同上肢热身方式及对照",
+    "outcome": "力量、爆发力和伤病",
+    "finding": "较高负荷动态热身可改善部分力量和爆发力表现。",
+    "limitations": "未找到直接检验上肢防伤结局的研究。",
+    "certainty": "未正式评价",
+    "reviewed_on": "2027-01-02",
+    "review_scope": "核对发表摘要，未作全文偏倚评价"
   },
   {
     "id": "PMID-24662157",
@@ -1682,5 +1722,102 @@
     ],
     "status": "metadata",
     "url": "https://www.nhs.uk/symptoms/hand-pain/wrist-pain/"
+  },
+  {
+    "id": "DOI-10.6063/motricidade.21143",
+    "title": "The effect of warm-up in resistance training and strength performance: a systematic review",
+    "year": 2021,
+    "doi": "10.6063/motricidade.21143",
+    "pmcid": null,
+    "design": "systematic-review",
+    "topics": [
+      "热身",
+      "专项热身",
+      "抗阻训练",
+      "辅项"
+    ],
+    "status": "reviewed",
+    "url": "https://revistas.rcaap.pt/motricidade/article/view/21143",
+    "population": "抗阻训练研究参与者",
+    "comparison": "不同热身策略或不热身",
+    "outcome": "最大与次最大力量表现",
+    "finding": "部分研究支持专项热身改善最大力量，结果不一致。",
+    "limitations": "方案差异较大，不能确定逐项热身的必要性。",
+    "certainty": "未正式评价",
+    "reviewed_on": "2027-01-02",
+    "review_scope": "核对发表摘要，未作全文偏倚评价"
+  },
+  {
+    "id": "PMID-25153744",
+    "title": "Effect of different warm-up procedures on the performance of resistance training exercises.",
+    "year": 2014,
+    "doi": "10.2466/25.29.PMS.119c17z7",
+    "pmcid": null,
+    "design": "randomized-crossover",
+    "topics": [
+      "热身",
+      "专项热身",
+      "抗阻训练",
+      "辅项"
+    ],
+    "status": "reviewed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25153744/",
+    "population": "15 名男性",
+    "comparison": "对照、专项、有氧和组合热身",
+    "outcome": "卧推、深蹲和弯举总次数与疲劳指数",
+    "finding": "各条件间无显著差异。",
+    "limitations": "小样本，不能证明等效，未单独检验末项省略热身。",
+    "certainty": "未正式评价",
+    "reviewed_on": "2027-01-02",
+    "review_scope": "核对发表摘要，未作全文偏倚评价"
+  },
+  {
+    "id": "PMID-39593476",
+    "title": "High-load and low-volume warm-up increases performance in a resistance training session.",
+    "year": 2024,
+    "doi": "10.1016/j.jbmt.2024.08.004",
+    "pmcid": null,
+    "design": "within-subject",
+    "topics": [
+      "热身",
+      "专项热身",
+      "抗阻训练",
+      "辅项"
+    ],
+    "status": "reviewed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39593476/",
+    "population": "15 名至少有半年抗阻训练经验的男性",
+    "comparison": "10RM 重量的 40%×15、60%×10、80%×5",
+    "outcome": "卧推、上斜腿举与宽握下拉的总训练量",
+    "finding": "80%×5 条件下总训练量高于另两种方案。",
+    "limitations": "未设不热身组，重量和次数同时变化，未测长期适应。",
+    "certainty": "未正式评价",
+    "reviewed_on": "2027-01-02",
+    "review_scope": "核对发表摘要，未作全文偏倚评价"
+  },
+  {
+    "id": "PMID-39794667",
+    "title": "Comparison of Muscle Growth and Dynamic Strength Adaptations Induced by Unilateral and Bilateral Resistance Training: A Systematic Review and Meta-analysis.",
+    "year": 2025,
+    "doi": "10.1007/s40279-024-02169-z",
+    "design": "meta-analysis",
+    "topics": [
+      "单侧训练",
+      "双侧训练",
+      "单腿硬拉",
+      "单臂哑铃划船",
+      "力量专项性",
+      "肌肥大"
+    ],
+    "status": "reviewed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39794667/",
+    "population": "9 项单侧与双侧抗阻训练对照研究的参与者",
+    "comparison": "单侧与双侧抗阻训练",
+    "outcome": "肌肥大及单侧、双侧动态力量",
+    "finding": "力量增益呈训练方式专项性，肌肥大未见显著组间差异。",
+    "limitations": "肌肥大估计不精确，不能据此确认等效或特定动作的防伤效果。",
+    "certainty": "未正式评价",
+    "reviewed_on": "2027-01-02",
+    "review_scope": "PubMed 摘要，未作全文偏倚评价"
   }
 ]

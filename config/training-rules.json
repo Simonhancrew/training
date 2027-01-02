@@ -160,6 +160,10 @@
     "举腿": {
       "min_sets": 0,
       "min_days": 0
+    },
+    "单腿髋铰链": {
+      "min_sets": 0,
+      "min_days": 0
     }
   },
   "main_lifts": [

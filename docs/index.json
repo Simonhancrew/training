@@ -32,6 +32,7 @@
         "哥本哈根支撑与髋内收",
         "篮球与膝髋踝训练",
         "肘部活动与伸肘负荷",
+        "久坐与屈髋功能",
         "单侧与双侧训练",
         "渐进超负荷与加重时机",
         "教材查阅提示",
@@ -51,6 +52,7 @@
         "PMID-25546444",
         "PMID-25694615",
         "PMID-25704110",
+        "PMID-25796586",
         "PMID-26176615",
         "PMID-26423706",
         "PMID-26589483",
@@ -73,6 +75,7 @@
         "PMID-32681399",
         "PMID-32818059",
         "PMID-32917000",
+        "PMID-33188982",
         "PMID-33246163",
         "PMID-33359798",
         "PMID-33433148",
@@ -90,6 +93,7 @@
         "PMID-35038063",
         "PMID-35044672",
         "PMID-35065297",
+        "PMID-35147898",
         "PMID-35853460",
         "PMID-36196346",
         "PMID-36199287",
@@ -106,6 +110,7 @@
         "PMID-38970765",
         "PMID-39401870",
         "PMID-39446750",
+        "PMID-39462416",
         "PMID-39647778",
         "PMID-39794667",
         "PMID-40234380",
@@ -205,6 +210,7 @@
       "sections": [
         "换动作时要不要重新热身",
         "专项热身的证据边界",
+        "周日屈髋与下肢功能恢复",
         "动作怎么做",
         "证据能支持到哪一步",
         "后续筛选"
@@ -692,6 +698,13 @@
       ]
     },
     {
+      "question": "久坐后如何练屈髋和下肢控制",
+      "links": [
+        "function/functional-warmups.md#周日屈髋与下肢功能恢复",
+        "evidence/references.md#久坐与屈髋功能"
+      ]
+    },
+    {
       "question": "单腿硬拉和单臂哑铃划船怎么安排",
       "links": [
         "exercises/accessory-selection.md#单侧训练与轮换",
@@ -813,7 +826,7 @@
       {
         "file": "function/functional-warmups.md",
         "section": "证据能支持到哪一步",
-        "line": 49
+        "line": 66
       }
     ],
     "PMID-17762369": [
@@ -834,7 +847,7 @@
       {
         "file": "evidence/references.md",
         "section": "渐进超负荷与加重时机",
-        "line": 232
+        "line": 239
       }
     ],
     "PMID-19967584": [
@@ -922,6 +935,13 @@
         "line": 183
       }
     ],
+    "PMID-25796586": [
+      {
+        "file": "evidence/references.md",
+        "section": "久坐与屈髋功能",
+        "line": 223
+      }
+    ],
     "PMID-26176615": [
       {
         "file": "evidence/references.md",
@@ -950,7 +970,7 @@
       {
         "file": "function/functional-warmups.md",
         "section": "证据能支持到哪一步",
-        "line": 54
+        "line": 71
       }
     ],
     "PMID-26589483": [
@@ -971,7 +991,7 @@
       {
         "file": "function/functional-warmups.md",
         "section": "证据能支持到哪一步",
-        "line": 51
+        "line": 68
       }
     ],
     "PMID-27433992": [
@@ -1023,7 +1043,7 @@
       {
         "file": "function/functional-warmups.md",
         "section": "证据能支持到哪一步",
-        "line": 54
+        "line": 71
       },
       {
         "file": "function/selection.md",
@@ -1040,7 +1060,7 @@
       {
         "file": "function/functional-warmups.md",
         "section": "证据能支持到哪一步",
-        "line": 49
+        "line": 66
       },
       {
         "file": "function/selection.md",
@@ -1088,7 +1108,7 @@
       {
         "file": "evidence/references.md",
         "section": "教材查阅提示",
-        "line": 238
+        "line": 245
       },
       {
         "file": "personal/strength-hypertrophy-function.md",
@@ -1119,7 +1139,7 @@
       {
         "file": "function/functional-warmups.md",
         "section": "证据能支持到哪一步",
-        "line": 50
+        "line": 67
       },
       {
         "file": "function/selection.md",
@@ -1172,7 +1192,7 @@
       {
         "file": "function/functional-warmups.md",
         "section": "证据能支持到哪一步",
-        "line": 52
+        "line": 69
       },
       {
         "file": "function/selection.md",
@@ -1247,6 +1267,13 @@
         "file": "methods/readiness.md",
         "section": "证据边界",
         "line": 73
+      }
+    ],
+    "PMID-33188982": [
+      {
+        "file": "evidence/references.md",
+        "section": "久坐与屈髋功能",
+        "line": 222
       }
     ],
     "PMID-33246163": [
@@ -1344,7 +1371,7 @@
       {
         "file": "function/functional-warmups.md",
         "section": "证据能支持到哪一步",
-        "line": 55
+        "line": 72
       }
     ],
     "PMID-34542869": [
@@ -1406,7 +1433,7 @@
       {
         "file": "evidence/references.md",
         "section": "渐进超负荷与加重时机",
-        "line": 228
+        "line": 235
       },
       {
         "file": "personal/strength-hypertrophy-function.md",
@@ -1435,7 +1462,7 @@
       {
         "file": "evidence/references.md",
         "section": "渐进超负荷与加重时机",
-        "line": 230
+        "line": 237
       },
       {
         "file": "methods/readiness.md",
@@ -1457,7 +1484,7 @@
       {
         "file": "evidence/references.md",
         "section": "渐进超负荷与加重时机",
-        "line": 229
+        "line": 236
       },
       {
         "file": "models/selection.md",
@@ -1469,7 +1496,7 @@
       {
         "file": "function/functional-warmups.md",
         "section": "证据能支持到哪一步",
-        "line": 53
+        "line": 70
       },
       {
         "file": "function/selection.md",
@@ -1484,11 +1511,18 @@
         "line": 32
       }
     ],
+    "PMID-35147898": [
+      {
+        "file": "evidence/references.md",
+        "section": "久坐与屈髋功能",
+        "line": 225
+      }
+    ],
     "PMID-35724360": [
       {
         "file": "function/functional-warmups.md",
         "section": "证据能支持到哪一步",
-        "line": 48
+        "line": 65
       },
       {
         "file": "function/selection.md",
@@ -1531,7 +1565,7 @@
       {
         "file": "evidence/references.md",
         "section": "渐进超负荷与加重时机",
-        "line": 231
+        "line": 238
       },
       {
         "file": "knowledge/principles.md",
@@ -1541,7 +1575,7 @@
       {
         "file": "README.md",
         "section": "怎样读一篇训练研究",
-        "line": 82
+        "line": 83
       }
     ],
     "PMID-36334240": [
@@ -1608,7 +1642,7 @@
       {
         "file": "function/functional-warmups.md",
         "section": "证据能支持到哪一步",
-        "line": 48
+        "line": 65
       }
     ],
     "PMID-37967832": [
@@ -1665,7 +1699,7 @@
       {
         "file": "function/functional-warmups.md",
         "section": "证据能支持到哪一步",
-        "line": 50
+        "line": 67
       }
     ],
     "PMID-38802121": [
@@ -1738,6 +1772,13 @@
         "line": 129
       }
     ],
+    "PMID-39462416": [
+      {
+        "file": "evidence/references.md",
+        "section": "久坐与屈髋功能",
+        "line": 224
+      }
+    ],
     "PMID-39593476": [
       {
         "file": "function/functional-warmups.md",
@@ -1761,7 +1802,7 @@
       {
         "file": "evidence/references.md",
         "section": "单侧与双侧训练",
-        "line": 222
+        "line": 229
       }
     ],
     "PMID-39809454": [
@@ -1801,7 +1842,7 @@
       {
         "file": "evidence/references.md",
         "section": "渐进超负荷与加重时机",
-        "line": 230
+        "line": 237
       }
     ],
     "PMID-40981044": [
@@ -1815,7 +1856,7 @@
       {
         "file": "function/functional-warmups.md",
         "section": "证据能支持到哪一步",
-        "line": 51
+        "line": 68
       }
     ],
     "PMID-41343037": [
@@ -1827,12 +1868,12 @@
       {
         "file": "evidence/references.md",
         "section": "渐进超负荷与加重时机",
-        "line": 234
+        "line": 241
       },
       {
         "file": "evidence/references.md",
         "section": "教材查阅提示",
-        "line": 243
+        "line": 250
       },
       {
         "file": "exercises/accessory-selection.md",
@@ -1917,7 +1958,7 @@
       {
         "file": "evidence/references.md",
         "section": "渐进超负荷与加重时机",
-        "line": 228
+        "line": 235
       },
       {
         "file": "exercises/accessory-selection.md",
@@ -1944,7 +1985,7 @@
       {
         "file": "function/functional-warmups.md",
         "section": "证据能支持到哪一步",
-        "line": 52
+        "line": 69
       }
     ],
     "PMID-42289715": [

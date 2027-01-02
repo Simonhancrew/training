@@ -1819,5 +1819,93 @@
     "certainty": "未正式评价",
     "reviewed_on": "2027-01-02",
     "review_scope": "PubMed 摘要，未作全文偏倚评价"
+  },
+  {
+    "id": "PMID-33188982",
+    "title": "Prolonged sitting and physical inactivity are associated with limited hip extension: A cross-sectional study.",
+    "year": 2021,
+    "doi": "10.1016/j.msksp.2020.102282",
+    "design": "cross-sectional",
+    "topics": [
+      "久坐",
+      "屈髋",
+      "髋伸"
+    ],
+    "status": "reviewed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33188982/",
+    "population": "98 名参与者",
+    "comparison": "不同久坐时间与活动量组合",
+    "outcome": "被动髋伸角度",
+    "finding": "高活动少坐组比低活动久坐组多约 6.1°。",
+    "limitations": "横断面资料，不能分离久坐的因果作用。",
+    "certainty": "未正式评价",
+    "reviewed_on": "2027-01-02",
+    "review_scope": "发表摘要，未作全文偏倚评价"
+  },
+  {
+    "id": "PMID-25796586",
+    "title": "Large strengthening effect of a hip-flexor training programme: a randomized controlled trial.",
+    "year": 2016,
+    "doi": "10.1007/s00167-015-3583-y",
+    "design": "rct",
+    "topics": [
+      "久坐",
+      "屈髋",
+      "髋屈肌"
+    ],
+    "status": "reviewed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25796586/",
+    "population": "33 名健康受试者",
+    "comparison": "6 周弹力带重阻力屈髋与无力量训练",
+    "outcome": "等长屈髋力量",
+    "finding": "训练侧组内提高 17%，组间变化差异有利于训练。",
+    "limitations": "不能外推至每周一次轻量活动。",
+    "certainty": "未正式评价",
+    "reviewed_on": "2027-01-02",
+    "review_scope": "发表摘要，未作全文偏倚评价"
+  },
+  {
+    "id": "PMID-39462416",
+    "title": "Comparison of two different stretching strategies to improve hip extension mobility in healthy and active adults: a crossover clinical trial.",
+    "year": 2024,
+    "doi": "10.1186/s12891-024-07988-9",
+    "design": "randomized-crossover",
+    "topics": [
+      "久坐",
+      "屈髋",
+      "髋屈肌拉伸"
+    ],
+    "status": "reviewed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39462416/",
+    "population": "26 名健康活跃成人",
+    "comparison": "半跪拉伸有无骨盆后倾",
+    "outcome": "髋屈肌被动阻力",
+    "finding": "加入骨盆后倾后即刻阻力下降更多。",
+    "limitations": "短期测试，不能推断防伤效果。",
+    "certainty": "未正式评价",
+    "reviewed_on": "2027-01-02",
+    "review_scope": "发表摘要，未作全文偏倚评价"
+  },
+  {
+    "id": "PMID-35147898",
+    "title": "The Acute Effects of Interrupting Prolonged Sitting Time in Adults with Standing and Light-Intensity Walking on Biomarkers of Cardiometabolic Health in Adults: A Systematic Review and Meta-analysis.",
+    "year": 2022,
+    "doi": "10.1007/s40279-022-01649-4",
+    "design": "meta-analysis",
+    "topics": [
+      "久坐",
+      "屈髋",
+      "轻走"
+    ],
+    "status": "reviewed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35147898/",
+    "population": "7 项成人单日交叉试验",
+    "comparison": "持续坐与间歇站立或轻走",
+    "outcome": "餐后血糖与胰岛素",
+    "finding": "轻走间歇较持续坐有利于降低餐后血糖与胰岛素反应。",
+    "limitations": "无长期髋功能结论。",
+    "certainty": "未正式评价",
+    "reviewed_on": "2027-01-02",
+    "review_scope": "发表摘要，未作全文偏倚评价"
   }
 ]

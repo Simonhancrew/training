@@ -60,6 +60,7 @@
 | 哪个动作适合我 | [按肌群选辅项](exercises/accessory-selection.md#增肌候选) | [历年实练动作](personal/training-exercises.md) |
 | 下拉换把手或换轨迹会怎样 | [高位下拉](exercises/accessory-selection.md#高位下拉的把手与握法)和[直臂下压](exercises/accessory-selection.md#直臂下压) | [握法实测与解剖](evidence/references.md#高位下拉的把手与握法) |
 | 晚上能否练重，离入睡多久合适 | [晚训与睡眠](methods/programming-rules.md#晚训与睡眠) | [晚间运动研究](evidence/references.md#晚间运动与睡眠) |
+| 久坐后如何练屈髋和下肢控制 | [周日功能恢复与办公间歇](function/functional-warmups.md#周日屈髋与下肢功能恢复) | [久坐与屈髋功能](evidence/references.md#久坐与屈髋功能) |
 | 单腿硬拉和单臂哑铃划船怎么安排 | [单侧训练与轮换](exercises/accessory-selection.md#单侧训练与轮换) | [力量专项性与肌肥大](evidence/references.md#单侧与双侧训练) |
 | 卧推回退先加次数还是加重量 | [卧推双课分工](methods/weekly-review.md#卧推双课分工) | [双重渐进与加重时机](evidence/references.md#渐进超负荷与加重时机) |
 | 每个动作都要热身吗，哪些辅项可省略 | [主项递增与换项判断](function/functional-warmups.md#换动作时要不要重新热身) | [专项热身的证据边界](function/functional-warmups.md#专项热身的证据边界) |

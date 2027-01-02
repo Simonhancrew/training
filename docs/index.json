@@ -1,6 +1,21 @@
 {
   "documents": [
     {
+      "path": "README.md",
+      "title": "训练方法与证据索引",
+      "scope": "local",
+      "sections": [
+        "主题导航",
+        "排课前先读",
+        "规则维护位置",
+        "按问题查资料",
+        "怎样读一篇训练研究"
+      ],
+      "sources": [
+        "PMID-36199287"
+      ]
+    },
+    {
       "path": "evidence/grading.md",
       "title": "证据评价与引用",
       "scope": "candidate",
@@ -508,21 +523,6 @@
         "复盘时主动核对"
       ],
       "sources": []
-    },
-    {
-      "path": "README.md",
-      "title": "训练方法与证据索引",
-      "scope": "local",
-      "sections": [
-        "主题导航",
-        "排课前先读",
-        "规则维护位置",
-        "按问题查资料",
-        "怎样读一篇训练研究"
-      ],
-      "sources": [
-        "PMID-36199287"
-      ]
     }
   ],
   "questions": [
@@ -1472,6 +1472,11 @@
     ],
     "PMID-36199287": [
       {
+        "file": "README.md",
+        "section": "怎样读一篇训练研究",
+        "line": 78
+      },
+      {
         "file": "evidence/references.md",
         "section": "渐进超负荷与加重时机",
         "line": 221
@@ -1480,11 +1485,6 @@
         "file": "knowledge/principles.md",
         "section": "",
         "line": 11
-      },
-      {
-        "file": "README.md",
-        "section": "怎样读一篇训练研究",
-        "line": 78
       }
     ],
     "PMID-36334240": [

@@ -192,7 +192,10 @@
   {
     "name": "引体",
     "match": [
-      "引体向上"
+      "引体向上",
+      "负重引体",
+      "宽距引体",
+      "正手引体"
     ],
     "primary": "背",
     "secondary": [
@@ -599,6 +602,60 @@
     "watch": [
       "膝",
       "髋"
+    ],
+    "equipment": "fixed_machine"
+  },
+  {
+    "name": "高翻",
+    "match": [
+      "高翻"
+    ],
+    "primary": "后链",
+    "secondary": [
+      "臀",
+      "背"
+    ],
+    "pattern": "爆发高翻",
+    "watch": [
+      "腰",
+      "腕",
+      "肘"
+    ],
+    "equipment": "free_weights"
+  },
+  {
+    "name": "地雷杆甩",
+    "match": [
+      "地雷杆甩"
+    ],
+    "primary": "后链",
+    "secondary": [
+      "臀"
+    ],
+    "pattern": "髋伸爆发",
+    "watch": [
+      "腰",
+      "肩"
+    ],
+    "equipment": "free_weights"
+  },
+  {
+    "name": "举腿",
+    "match": [
+      "悬垂举腿",
+      "悬挂抬腿",
+      "双杠垂直举腿",
+      "仰卧抬腿",
+      "抬腿",
+      "仰卧举腿收腹",
+      "反向卷腹"
+    ],
+    "primary": "核心",
+    "secondary": [],
+    "pattern": "髋屈躯干",
+    "watch": [
+      "下背",
+      "肩"
     ],
     "equipment": "fixed_machine"
   }
